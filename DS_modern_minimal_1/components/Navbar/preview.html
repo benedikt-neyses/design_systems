@@ -1,0 +1,44 @@
+<!-- @dsCard group="Navigation" height=260 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script><meta charset="utf-8"><title>Navbar</title>
+<style>
+.pv { font-family: var(--font-mono); }
+.pv-bar { display:flex; gap:12px; align-items:center; justify-content:flex-end; padding: 0 30px 12px; }
+.pv-btn { font: 400 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing:.02em; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--glass-dark); background: var(--paper); color: var(--ink); cursor: pointer; }
+.pv-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pv-note { font: 400 11px/14px var(--font-mono); text-transform: uppercase; color: var(--ink); opacity:.55; }
+</style>
+</head>
+<body class="mm-root">
+
+<div class="mm-on-blue" style="padding:0 0 20px">
+<nav class="mm-nav" aria-label="Main">
+  <div class="mm-nav__logo">M O D<br>E R N<br>&nbsp;&nbsp;O N E</div>
+  <div class="mm-lockup mm-lockup--small">
+    <div class="mm-chip mm-chip--a"><div class="mm-chip__sans">Modern</div></div><div class="mm-chip mm-chip--pill"><div class="mm-chip__serif">One</div></div><div class="mm-chip mm-chip--b"><div class="mm-chip__sans">Minimal</div></div>
+  </div>
+  <div class="mm-nav__right">
+    <a class="mm-glass-pill" href="#">Download full report</a>
+    <button class="mm-menu-btn" aria-label="Open menu" aria-expanded="false"><span class="mm-burger"></span></button>
+  </div>
+</nav></div>
+<div style="padding:0 0 20px;background:var(--paper)">
+<nav class="mm-nav" aria-label="Main">
+  <div class="mm-nav__logo">M O D<br>E R N<br>&nbsp;&nbsp;O N E</div>
+  <div class="mm-lockup mm-lockup--small mm-lockup--light">
+    <div class="mm-chip mm-chip--a"><div class="mm-chip__sans">Modern</div></div><div class="mm-chip mm-chip--pill"><div class="mm-chip__serif">One</div></div><div class="mm-chip mm-chip--b"><div class="mm-chip__sans">Minimal</div></div>
+  </div>
+  <div class="mm-nav__right">
+    <a class="mm-glass-pill mm-glass-pill--light" href="#">Download full report</a>
+    <button class="mm-menu-btn mm-menu-btn--light" aria-label="Open menu" aria-expanded="false"><span class="mm-burger"></span></button>
+  </div>
+</nav></div>
+
+<script>
+
+document.querySelectorAll('.mm-menu-btn').forEach(function(b){ b.addEventListener('click',function(){ b.classList.toggle('is-open'); b.setAttribute('aria-expanded', b.classList.contains('is-open')); }); });
+
+</script>
+</body>
+</html>

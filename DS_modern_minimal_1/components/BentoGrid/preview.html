@@ -1,0 +1,60 @@
+<!-- @dsCard group="Layout" height=820 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script><meta charset="utf-8"><title>BentoGrid</title>
+<style>
+.pv { font-family: var(--font-mono); }
+.pv-bar { display:flex; gap:12px; align-items:center; justify-content:flex-end; padding: 0 30px 12px; }
+.pv-btn { font: 400 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing:.02em; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--glass-dark); background: var(--paper); color: var(--ink); cursor: pointer; }
+.pv-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pv-note { font: 400 11px/14px var(--font-mono); text-transform: uppercase; color: var(--ink); opacity:.55; }
+</style>
+</head>
+<body class="mm-root">
+
+<div class="pv-bar" style="position:relative;z-index:3"><span class="pv-note">Move the pointer across the grid</span><button class="pv-btn" id="replay">Replay load</button></div>
+<section class="mm-sheet" style="height:56vw">
+  <div class="mm-bento" id="bento" style="height:100%;padding:6px 30px 6px">
+    <div class="mm-bento__col mm-bento__left" style="width:40vw">
+      <div class="mm-cell" style="border-radius:var(--radius-23)"></div>
+      <div class="mm-bento__row mm-bento__dl" style="height:50%">
+        <div class="mm-cell mm-cell--dl1" style="width:34%;flex:0 auto;border-radius:var(--radius-12)"></div>
+        <div class="mm-cell" style="border-radius:var(--radius-90)"></div>
+      </div>
+    </div>
+    <div class="mm-bento__col" style="flex:1">
+      <div class="mm-bento__row mm-bento__tr" style="height:13vh">
+        <div class="mm-cell" style="border-radius:var(--radius-100)"></div>
+        <div class="mm-cell mm-cell--tr2" style="width:34%;flex:0 auto;border-radius:var(--radius-21)"></div>
+      </div>
+      <div class="mm-bento__row mm-bento__mr" style="height:40vh;flex:1">
+        <div class="mm-cell" style="border-radius:var(--radius-20)"></div>
+        <div class="mm-cell mm-cell--mr2" style="width:47%;flex:0 auto;border-radius:var(--radius-80)"></div>
+      </div>
+      <div class="mm-cell mm-cell--dr" style="flex:0 auto;height:14vw;border-radius:var(--radius-27)"></div>
+    </div>
+  </div>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 30px;pointer-events:none">
+    <span class="mm-meta" style="color:var(--white)">Modern one</span>
+    <div class="mm-lockup">
+      <div class="mm-chip mm-chip--a"><div class="mm-chip__sans">Modern</div></div><div class="mm-chip mm-chip--pill"><div class="mm-chip__serif">One</div></div><div class="mm-chip mm-chip--b"><div class="mm-chip__sans">Minimal</div></div>
+    </div>
+    <span class="mm-meta" style="color:var(--white)">2026 edition</span>
+  </div>
+</section>
+<div style="display:flex;gap:6px;padding:6px 30px">
+  <div class="mm-cell mm-cell--title" style="width:31.7vw;background:var(--blue)">Introduction</div>
+  <div class="mm-cell mm-cell--title mm-cell--light" style="flex:1;color:var(--ink);border-radius:var(--radius-14)">Methodology</div>
+  <div class="mm-cell mm-cell--light" style="flex:0 0 13vw;height:var(--vw-cell-h);border-radius:var(--radius-320)"></div>
+</div>
+
+<script>
+
+var b=document.getElementById('bento');
+ModernMinimal.bentoMouse(b);
+function go(){ b.getAnimations().forEach(function(a){a.cancel()}); ModernMinimal.bentoIntro(b); }
+document.getElementById('replay').addEventListener('click', go); go();
+
+</script>
+</body>
+</html>

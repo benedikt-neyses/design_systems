@@ -1,0 +1,36 @@
+<!-- @dsCard group="Navigation" height=760 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script><meta charset="utf-8"><title>FullscreenMenu</title>
+<style>
+.pv { font-family: var(--font-mono); }
+.pv-bar { display:flex; gap:12px; align-items:center; justify-content:flex-end; padding: 0 30px 12px; }
+.pv-btn { font: 400 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing:.02em; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--glass-dark); background: var(--paper); color: var(--ink); cursor: pointer; }
+.pv-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pv-note { font: 400 11px/14px var(--font-mono); text-transform: uppercase; color: var(--ink); opacity:.55; }
+</style>
+</head>
+<body class="mm-root">
+
+<div style="position:relative;height:52vw;overflow:hidden;background:var(--blue);border-radius:12px;transform:translateZ(0)">
+  <div style="padding:20px 30px;display:flex;justify-content:flex-end;position:relative;z-index:9"><button class="mm-menu-btn" id="tog" aria-label="Toggle menu" aria-expanded="false"><span class="mm-burger"></span></button></div>
+  <div class="mm-menu" id="menu" style="position:absolute">
+    <div class="mm-menu__cols"><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div><div class="mm-menu__col"></div></div>
+    <div class="mm-menu__main">
+      <div class="mm-menu__head mm-index" style="color:var(--white)">[ menu ]</div>
+      <a class="mm-menu__row " href="#"><span class="mm-menu__fill"></span><span class="mm-menu__info">2026</span><span class="mm-menu__title"><span class="mm-menu__word"><span>Modern</span><span>Modern</span></span><span class="mm-menu__word"><span>one</span><span>one</span></span><span class="mm-menu__word"><span>minimal</span><span>minimal</span></span></span><span class="mm-menu__info mm-menu__info--right">[ explore ]</span></a>
+      <a class="mm-menu__row mm-menu__row--yellow" href="#"><span class="mm-menu__fill"></span><span class="mm-menu__info">2025</span><span class="mm-menu__title"><span class="mm-menu__word"><span>Second</span><span>Second</span></span><span class="mm-menu__word"><span>edition</span><span>edition</span></span></span><span class="mm-menu__info mm-menu__info--right">[ explore ]</span></a>
+      <a class="mm-menu__row mm-menu__row--rose" href="#"><span class="mm-menu__fill"></span><span class="mm-menu__info">2024</span><span class="mm-menu__title"><span class="mm-menu__word"><span>Collectors</span><span>Collectors</span></span><span class="mm-menu__word"><span>edition</span><span>edition</span></span></span><span class="mm-menu__info mm-menu__info--right">[ explore ]</span></a>
+      <a class="mm-menu__row mm-menu__row--glass" href="#"><span class="mm-menu__fill"></span><span class="mm-menu__info">Learn more</span><span class="mm-menu__title"><span class="mm-menu__word"><span>About</span><span>About</span></span></span><span class="mm-menu__info mm-menu__info--right">[ explore ]</span></a>
+    </div>
+  </div>
+</div>
+
+<script>
+
+var m=ModernMinimal.menu(document.getElementById('menu'),[document.getElementById('tog')]);
+setTimeout(m.open, 400);
+
+</script>
+</body>
+</html>
