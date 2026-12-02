@@ -1,0 +1,57 @@
+<!-- @dsCard group="Forms" height=900 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ContactPrompt</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.mm2-contact{height:860px}
+</style>
+</head>
+<body class="mm2-root">
+<section class="mm2-contact" id="ct">
+  <canvas class="mm2-contact__field" id="fx"></canvas><div class="mm2-contact__veil"></div>
+  <div class="mm2-contact__content mm2-w">
+    <div>
+      <h2 class="mm2-contact__title mm2-heading-xl" id="tt"><span data-split="chars">Ready to put your Op</span><span class="mm2-slash" aria-hidden="true"><span>/</span></span><span data-split="chars">Data to work?</span></h2>
+      <form onsubmit="return false"><div class="mm2-email"><svg class="mm2-email__paren" viewBox="0 0 35 144" fill="currentColor"><path d="M34.36 0c-9.6 13.227-16.373 25.173-20.32 35.84C10.094 46.507 8.12 58.56 8.12 72c0 13.44 1.974 25.493 5.92 36.16 3.947 10.56 10.72 22.507 20.32 35.84h-8.64c-9.066-12.373-15.626-24.107-19.68-35.2C2.093 97.707.12 85.44.12 72c0-13.44 1.973-25.653 5.92-36.64C10.094 24.267 16.654 12.48 25.72 0h8.64Z"/></svg><label class="sr" for="em" style="position:absolute;left:-9999px">Email</label><input class="mm2-email__input" id="em" type="email" placeholder="Enter your email" required><svg class="mm2-email__paren" viewBox="0 0 35 144" fill="currentColor"><path d="M8.72 0c9.067 12.48 15.573 24.267 19.52 35.36 4.053 10.987 6.08 23.2 6.08 36.64 0 13.44-2.027 25.707-6.08 36.8-3.947 11.093-10.453 22.827-19.52 35.2H.08c9.6-13.333 16.373-25.28 20.32-35.84 3.947-10.667 5.92-22.72 5.92-36.16 0-13.44-1.973-25.493-5.92-36.16C16.453 25.173 9.68 13.227.08 0h8.64Z"/></svg></div>
+      <button class="mm2-pill" id="go" disabled>Continue</button></form>
+    </div>
+    <div class="mm2-contact-info"><span class="mm2-line mm2-line--top" data-line="x" style="border-color:var(--ink)"></span>
+      <p class="mm2-contact-info__label mm2-mono">Get in touch to learn more.</p>
+      <div class="mm2-contact-info__block"><div class="mm2-contact-info__item"><p class="mm2-mono">Phone</p><p class="mm2-lead">+1 000 000 0000</p></div></div>
+      <div class="mm2-contact-info__block"><div class="mm2-contact-info__item"><p class="mm2-mono">General enquiries</p><p class="mm2-lead">hello@example.com</p></div><div class="mm2-contact-info__item"><p class="mm2-mono">Press</p><p class="mm2-lead">press@example.com</p></div></div>
+    </div>
+  </div>
+  <div class="mm2-modal" id="md" role="dialog" aria-modal="true" aria-label="Contact details">
+    <h3 class="mm2-modal__title mm2-lead">Perfect. A few more questions so we can route your enquiry.</h3>
+    <input class="mm2-input mm2-modal__half mm2-mono" placeholder="First name"><input class="mm2-input mm2-modal__half mm2-mono" placeholder="Last name">
+    <input class="mm2-input mm2-modal__half mm2-mono" placeholder="Company"><input class="mm2-input mm2-modal__half mm2-mono" placeholder="Job title">
+    <div class="mm2-modal__full"><select class="mm2-input mm2-mono"><option>Reason for enquiry</option><option>Demo request</option><option>Meeting request</option></select><svg class="mm2-modal__select-icon" viewBox="0 0 7 6" fill="currentColor"><path d="M3.5 6 0 0h7z"/></svg></div>
+    <textarea class="mm2-input mm2-modal__full mm2-mono" placeholder="Optional message"></textarea>
+    <button class="mm2-pill mm2-pill--orange" id="sub">Submit</button>
+  </div>
+  <div class="mm2-close-follow" id="cl" role="button" aria-label="Close"><svg viewBox="0 0 14 14"><path d="M2.05 13.364.636 11.95 5.586 7 7 8.414l-4.95 4.95ZM5.586 7 .636 2.05 2.05.636 7 5.586 5.586 7Zm6.364 6.364L7 8.414 8.414 7l4.95 4.95-1.414 1.414ZM8.414 7 7 5.586l4.95-4.95 1.414 1.414L8.414 7Z"/></svg></div>
+  <div class="mm2-success" id="ok"><span class="mm2-success__message mm2-lead">Thanks. We'll be in touch shortly.</span><p class="mm2-success__closing mm2-mono">This box closes in <span id="cd">5</span>...</p><button class="mm2-pill mm2-pill--orange" id="okc">Close</button></div>
+</section>
+<p class="pv-note" style="background:var(--ink)">Type an email, press Continue. The ink blots in the field dissolve as the section scrolls into place (drag the slider to scrub).<br><input type="range" min="0" max="100" value="70" id="rg" aria-label="Scrub field" style="width:300px;accent-color:var(--orange)"></p>
+<script>
+var M=ModernMinimal2,ct=document.getElementById('ct'),md=document.getElementById('md'),cl=document.getElementById('cl'),go=document.getElementById('go'),em=document.getElementById('em');
+var f=M.perlinField(document.getElementById('fx'));f&&f.set('strength',3.2*.3);document.getElementById('rg').oninput=function(){f&&f.set('strength',3.2*(1-this.value/100))};
+var p=document.querySelectorAll('.mm2-email__paren');M.revealText(document.querySelectorAll('#tt [data-split]'),{yPercent:30});
+p[0].animate([{transform:'translateX(200%)',opacity:0},{transform:'none',opacity:1}],{duration:1600,easing:M.token('ease-expo-out'),fill:'both'});
+p[1].animate([{transform:'translateX(-200%)',opacity:0},{transform:'none',opacity:1}],{duration:1600,easing:M.token('ease-expo-out'),fill:'both'});
+M.drawLines(document.querySelectorAll('.mm2-contact-info [data-line]'),{duration:2200,easing:M.token('ease-expo-out')});
+em.onkeyup=function(){go.disabled=!(em.value&&em.checkValidity())};
+function open(){ct.classList.add('is-open');cl.classList.add('is-active');M.modal(md,true)}function close(){ct.classList.remove('is-open');cl.classList.remove('is-active');M.modal(md,false)}
+go.onclick=open;cl.onclick=close;M.cursorFollow(cl,ct);
+var ok=document.getElementById('ok'),t;document.getElementById('sub').onclick=function(){M.modal(md,false);setTimeout(function(){ok.classList.add('is-visible')},500);var n=5;clearInterval(t);t=setInterval(function(){n--;document.getElementById('cd').textContent=n;if(!n){clearInterval(t);ok.classList.remove('is-visible');ct.classList.remove('is-open');cl.classList.remove('is-active');document.getElementById('cd').textContent=5}},1000)};
+document.getElementById('okc').onclick=function(){clearInterval(t);ok.classList.remove('is-visible');ct.classList.remove('is-open');cl.classList.remove('is-active')};
+</script>
+</body>
+</html>

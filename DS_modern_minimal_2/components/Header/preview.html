@@ -1,0 +1,31 @@
+<!-- @dsCard group="Navigation" height=170 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Header</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.pv-stage{position:relative;height:150px;background:linear-gradient(90deg,var(--orange) 0 75%,var(--concrete) 75%);overflow:hidden}.pv-stage .mm2-header{position:absolute}
+</style>
+</head>
+<body class="mm2-root">
+<div class="pv-stage">
+  <header class="mm2-header" id="hd"><div class="mm2-w mm2-header__bar">
+    <a class="mm2-header__logo" href="#"><span class="mm2-header__logo-slot">Logo slot</span></a>
+    <button class="mm2-burger mm2-mono" id="bg" aria-label="Open navigation" aria-expanded="false"><span class="mm2-burger__lines"><span class="mm2-burger__line"></span><span class="mm2-burger__line"></span></span><span class="mm2-burger__label mm2-burger__label--open">Menu</span><span class="mm2-burger__label mm2-burger__label--close">Close</span></button>
+  </div></header>
+</div>
+<div class="pv-bar"><button class="pv-btn" id="replay">Replay entrance</button><button class="pv-btn" id="hide">Toggle hide</button></div>
+<script>
+var hd=document.getElementById('hd');ModernMinimal2.header(hd,{delay:200});
+document.getElementById('bg').onclick=function(){this.classList.toggle('is-active');this.setAttribute('aria-expanded',this.classList.contains('is-active'))};
+document.getElementById('replay').onclick=function(){ModernMinimal2.header(hd,{delay:0})};
+document.getElementById('hide').onclick=function(){hd.classList.toggle('is-hidden')};
+</script>
+</body>
+</html>

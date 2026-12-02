@@ -1,0 +1,27 @@
+<!-- @dsCard group="Actions" height=360 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Buttons</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.pv-row{display:flex;gap:6px}.pv-row>div{flex:1;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;padding:40px 20px}
+</style>
+</head>
+<body class="mm2-root">
+<div class="pv-row">
+  <div class="mm2-on-concrete"><a class="mm2-pill" href="#">Explore</a><button class="mm2-pill" disabled>Continue</button><button class="mm2-circle" aria-label="Previous"><svg viewBox="0 0 16 12"><path d="M1.115 4.648 0 5.761l5.76 5.76 1.113-1.115-3.86-3.86H16V4.972H3.02l3.856-3.857L5.763.001 1.115 4.648Z"/></svg></button><button class="mm2-circle" aria-label="Next"><svg viewBox="0 0 16 12"><path d="M14.885 4.648 16 5.761l-5.76 5.76-1.113-1.115 3.86-3.86H0V4.972h12.98L9.124 1.115 10.237.001l4.648 4.647Z"/></svg></button><button class="mm2-burger mm2-mono" onclick="this.classList.toggle('is-active')"><span class="mm2-burger__lines"><span class="mm2-burger__line"></span><span class="mm2-burger__line"></span></span><span class="mm2-burger__label mm2-burger__label--open">Menu</span><span class="mm2-burger__label mm2-burger__label--close">Close</span></button></div>
+  <div class="mm2-on-ink"><a class="mm2-pill mm2-pill--concrete" href="#">Read more</a><a class="mm2-pill mm2-pill--on-ink" href="#">Explore</a><button class="mm2-pill mm2-pill--ghost-concrete">Submit</button><button class="mm2-circle mm2-circle--concrete" aria-label="Next"><svg viewBox="0 0 16 12"><path d="M14.885 4.648 16 5.761l-5.76 5.76-1.113-1.115 3.86-3.86H0V4.972h12.98L9.124 1.115 10.237.001l4.648 4.647Z"/></svg></button><div style="width:240px"><button class="mm2-pill mm2-pill--orange">Submit</button></div></div>
+  <div class="mm2-on-orange"><button class="mm2-pill mm2-pill--ink">Subscribe</button><a class="mm2-pill" href="#">Continue</a></div>
+</div>
+<p class="pv-note">Hover each. Click the burger.</p>
+<script>
+
+</script>
+</body>
+</html>

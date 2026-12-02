@@ -1,0 +1,802 @@
+{
+  "color": {
+    "orange": {
+      "$value": "#ff5841",
+      "$type": "color",
+      "$description": "Signal orange, the brand. Hero sheet, Explore tile, contact section, footer ground, card hover fill. Carries ink text (5.22:1). On ink it becomes the text colour of footer and modal (5.22:1). Never put concrete or white text on it (1.6:1 / 3.1:1)."
+    },
+    "ink": {
+      "$value": "#202020",
+      "$type": "color",
+      "$description": "Near-black. Body text everywhere, status panel, insight feature, footer block, modal, slider controls, every filled pill. On concrete 8.3:1."
+    },
+    "concrete": {
+      "$value": "#b9b9b9",
+      "$type": "color",
+      "$description": "Neutral grey ground: hero aside, news row, solutions slider, insight list, menu panel, burger pill. Also the text colour on ink (8.3:1)."
+    },
+    "steel": {
+      "$value": "#8b8b8b",
+      "$type": "color",
+      "$description": "Hairlines on concrete (slider and insight cell borders), binary readout text, secondary text on ink (4.78:1)."
+    },
+    "graphite": {
+      "$value": "#4d4d4d",
+      "$type": "color",
+      "$description": "Hairlines on ink and between news cells; form placeholder on ink. As placeholder text it is 1.93:1 on ink, below WCAG: the source's own value, keep for fidelity, use steel for an accessible variant."
+    },
+    "panel": {
+      "$value": "#2c2c2c",
+      "$type": "color",
+      "$description": "Raised card on ink (status overlay message). One step above ink, never used for text."
+    },
+    "cream": {
+      "$value": "#f8f4eb",
+      "$type": "color",
+      "$description": "Warm off-white: custom scrollbar track, no-JS and rotate-device screens. Ink on cream 14.84:1."
+    },
+    "white": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "Only ::selection background (with ink text). Not a surface colour."
+    },
+    "black": {
+      "$value": "#000000",
+      "$type": "color",
+      "$description": "Pure black hairlines in partner-logo grids. Prefer ink everywhere else."
+    },
+    "scrim": {
+      "$value": "rgba(32, 32, 32, 0.6)",
+      "$type": "color",
+      "$description": "Menu overlay: ink faded to 0.6 over the page while the menu panel is open (fades in 250ms)."
+    },
+    "orange-veil": {
+      "$value": "rgba(255, 88, 65, 0.5)",
+      "$type": "color",
+      "$description": "Wash over the contact section when its modal form is open, together with blur-title on the headline."
+    },
+    "grain": {
+      "$value": "rgba(255, 255, 255, 0.5)",
+      "$type": "color",
+      "$description": "Pixel colour of the film-grain canvas (white at 128/255 alpha), drawn at grain-opacity and the canvas at grain-canvas-opacity."
+    }
+  },
+  "fontFamily": {
+    "sans": {
+      "$value": "\"NON Sans\", \"NonSans\", \"Inter Tight\", Arial, sans-serif",
+      "$type": "fontFamily",
+      "$description": "NON Sans Medium (Non Foundry, commercial) on the source. Ships with Inter Tight 500 (SIL OFL), which matches its width and tight grotesque shapes. Everything sans is one weight: 500."
+    },
+    "mono": {
+      "$value": "\"Aux Mono\", \"AuxMono\", \"Azeret Mono\", ui-monospace, monospace",
+      "$type": "fontFamily",
+      "$description": "Aux Mono (ATK Studio, commercial). Ships with Azeret Mono 400 (SIL OFL), the closest free width and squared geometry. Always uppercase, -0.02em."
+    },
+    "serif": {
+      "$value": "\"PP Editorial New\", \"PPEditorialNew\", \"Newsreader\", \"Times New Roman\", serif",
+      "$type": "fontFamily",
+      "$description": "PP Editorial New Light (Pangram Pangram, commercial). Article pull quotes only, uppercase. Ships with Newsreader 300 at opsz 72 (SIL OFL)."
+    }
+  },
+  "spacing": {
+    "space-4": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Footer sup offset, dot size."
+    },
+    "space-8": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "0.8rem. Icon-to-label gap in burger, small stack gap."
+    },
+    "space-12": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "1.2rem. Logo-grid cell side padding."
+    },
+    "space-16": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "1.6rem. Gap between slider controls and form columns; phone page gutter; stats-title bottom."
+    },
+    "space-24": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "2.4rem. Card padding (insight list), title-to-copy gap, form row gap, menu panel inset from the viewport."
+    },
+    "space-32": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "3.2rem. Slider card padding, section header bottom, submenu indent."
+    },
+    "space-40": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$description": "4rem. THE page gutter (desktop), panel padding (status, explore, news, footer block), header top."
+    },
+    "space-48": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$description": "4.8rem. Image-to-text gap in the featured insight; quote padding."
+    },
+    "space-56": {
+      "$value": "56px",
+      "$type": "dimension",
+      "$description": "5.6rem. Footer block top padding."
+    },
+    "space-64": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$description": "6.4rem. Contact content top; status padding on tablets."
+    },
+    "space-80": {
+      "$value": "80px",
+      "$type": "dimension",
+      "$description": "8rem. Section padding top/bottom (slider, statement), footer block-content bottom, icon-to-title gap in slider cards."
+    },
+    "space-100": {
+      "$value": "100px",
+      "$type": "dimension",
+      "$description": "10rem. Contact headline bottom margin."
+    },
+    "space-230": {
+      "$value": "230px",
+      "$type": "dimension",
+      "$description": "23rem. Hero title top offset (room for the header)."
+    },
+    "space-250": {
+      "$value": "250px",
+      "$type": "dimension",
+      "$description": "25rem. Hero subline / aside label top."
+    }
+  },
+  "radius": {
+    "radius-4": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Inputs inside the contact modal."
+    },
+    "radius-8": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Every panel: menu panel, footer block, contact modal, success box, lazy images."
+    },
+    "radius-16": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Filter drop-down (insights page) top corners."
+    },
+    "radius-pill": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "Every button: 40px burger, 48px pills (Explore, Read more, Continue, Submit, Subscribe)."
+    },
+    "radius-round": {
+      "$value": "50%",
+      "$type": "dimension",
+      "$description": "Circle controls (48px slider arrows, 64px cursor-follow close), status dots (4px)."
+    }
+  },
+  "layout": {
+    "rem-base": {
+      "$value": "calc(10 * 100vw / 1440)",
+      "$type": "other",
+      "$description": "Px values in this file are at 1440px. The whole layout is rem-based with html font-size = 10px at 1440px (clamp(1px, 100px, 10 * 100vw / var(--desktop, 1440))) and 10px at 390px on phones. Set this on html to get the source's fluid scaling; every rem token then scales with the viewport."
+    },
+    "design-width": {
+      "$value": "1440",
+      "$type": "other",
+      "$description": "Desktop reference canvas (--desktop)."
+    },
+    "design-width-mobile": {
+      "$value": "390",
+      "$type": "other",
+      "$description": "Phone reference canvas (--mobile)."
+    },
+    "col-count": {
+      "$value": "36",
+      "$type": "other",
+      "$description": "Desktop grid: 36 columns, no gutters, no outer margin (40px each at 1440). Toggle the overlay with Cmd/Ctrl+G in the runtime."
+    },
+    "col-count-mobile": {
+      "$value": "9",
+      "$type": "other",
+      "$description": "Phone grid: 9 columns, 15px outer margin, no gutters."
+    },
+    "aside-width": {
+      "$value": "360px",
+      "$type": "other",
+      "$description": "36rem. Right-hand hero/aside column (300px between 1025 and 1279)."
+    },
+    "card-width": {
+      "$value": "480px",
+      "$type": "other",
+      "$description": "48rem. Solutions slider card width."
+    },
+    "panel-width": {
+      "$value": "720px",
+      "$type": "other",
+      "$description": "72rem. Sticky insight panel and list widths (half the canvas)."
+    },
+    "menu-width": {
+      "$value": "540px",
+      "$type": "other",
+      "$description": "54rem. Menu panel width (min 420px), height 50rem (min 380px)."
+    },
+    "form-width": {
+      "$value": "680px",
+      "$type": "other",
+      "$description": "68rem. Default form and post-quote measure."
+    },
+    "modal-width": {
+      "$value": "880px",
+      "$type": "other",
+      "$description": "88rem. Contact modal width."
+    }
+  },
+  "border": {
+    "hairline": {
+      "$value": "1px",
+      "$type": "dimension",
+      "$description": "Every rule is 1px solid. Drawn lines are 1.5-2px boxes with a 1px border so they can scale from 0."
+    },
+    "hairline-on-concrete": {
+      "$value": "1px solid #8b8b8b",
+      "$type": "other",
+      "$description": "Steel lines around slider and insight cells on concrete."
+    },
+    "hairline-on-ink": {
+      "$value": "1px solid #4d4d4d",
+      "$type": "other",
+      "$description": "Graphite lines between news cells, form rows and statement rules on ink."
+    },
+    "hairline-ink": {
+      "$value": "1px solid #202020",
+      "$type": "other",
+      "$description": "Outline pills on concrete/orange; quote rules; contact-info rule."
+    }
+  },
+  "easing": {
+    "ease-default": {
+      "$value": [
+        0.25,
+        0.1,
+        0.25,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "The site's GSAP default (CustomEase 'M0,0 C0.1,0 0.148,0.034 0.182,0.136 0.216,0.238 0.239,0.685 0.448,0.886 0.55,0.984 0.704,1 1,1'): a slow 15% wind-up, a hard surge, then a soft settle. Any tween without an explicit ease uses it (menu scrim, header hide/fade, form fades). Exact curve: linear(0, 0.0105 7.81%, 0.0373 12.5%, 0.0767 15.62%, 0.1087 17.19%, 0.1557 18.75%, 0.407 23.44%, 0.4765 25%, 0.5882 28.12%, 0.6738 31.25%, 0.77 35.94%, 0.8397 40.62%, 0.9042 46.88%, 0.9501 54.69%, 0.9833 67.19%, 0.9993 90.62%, 1)"
+    },
+    "ease-expo-out": {
+      "$value": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP expo.out (1 - 2^-10t). The signature: text reveals, line draws on long forms, footer wipe, CTA arrow draw, header drop-in. 45 of 110 tweens. Exact curve: linear(0, 0.1026 1.56%, 0.1948 3.12%, 0.2774 4.69%, 0.4181 7.81%, 0.5315 10.94%, 0.6227 14.06%, 0.7274 18.75%, 0.803 23.44%, 0.8723 29.69%, 0.9257 37.5%, 0.9652 48.44%, 0.9894 65.62%, 1)"
+    },
+    "ease-expo-in-out": {
+      "$value": [
+        0.87,
+        0,
+        0.13,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP expo.inOut. Masked panel reveals (clip-path), loader exit wipe, programmatic scrollTo. Exact curve: linear(0, 0.0101 21.88%, 0.0299 29.69%, 0.0573 34.38%, 0.1098 39.06%, 0.1693 42.19%, 0.2102 43.75%, 0.2611 45.31%, 0.3242 46.88%, 0.4026 48.44%, 0.5974 51.56%, 0.6758 53.12%, 0.7389 54.69%, 0.7898 56.25%, 0.8637 59.38%, 0.9116 62.5%, 0.9538 67.19%, 0.9806 73.44%, 0.9972 87.5%, 1)"
+    },
+    "ease-expo-in": {
+      "$value": [
+        0.7,
+        0,
+        0.84,
+        0
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP expo.in. Rare exits. Exact curve: linear(0, 0.0146 39.06%, 0.0432 54.69%, 0.0828 64.06%, 0.1423 71.88%, 0.197 76.56%, 0.2726 81.25%, 0.3773 85.94%, 0.4685 89.06%, 0.5819 92.19%, 0.7226 95.31%, 0.8052 96.88%, 0.8974 98.44%, 1)"
+    },
+    "ease-power2-out": {
+      "$value": [
+        0.33,
+        1,
+        0.68,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP power2.out (cubic out). Slider track move, contact modal in/out, slider controls entrance. Exact curve: linear(0, 0.176 6.25%, 0.3653 14.06%, 0.5232 21.88%, 0.6524 29.69%, 0.7559 37.5%, 0.8501 46.88%, 0.9163 56.25%, 0.9647 67.19%, 0.9934 81.25%, 1)"
+    },
+    "ease-power3-out": {
+      "$value": [
+        0.25,
+        1,
+        0.5,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP power3.out (quart out). Hairline draws (scaleX/scaleY from 0), image inner zoom-out. Exact curve: linear(0, 0.1747 4.69%, 0.3255 9.38%, 0.4546 14.06%, 0.5642 18.75%, 0.6836 25%, 0.7766 31.25%, 0.8621 39.06%, 0.9203 46.88%, 0.9634 56.25%, 0.9905 68.75%, 1 95.31%, 1)"
+    },
+    "ease-power4-out": {
+      "$value": [
+        0.22,
+        1,
+        0.36,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP power4.out (quint out). Menu panel scale-in and its links, insight image entrance, dates and buttons. Exact curve: linear(0, 0.1468 3.12%, 0.2758 6.25%, 0.4396 10.94%, 0.5724 15.62%, 0.6787 20.31%, 0.7627 25%, 0.8464 31.25%, 0.9046 37.5%, 0.9511 45.31%, 0.984 56.25%, 0.999 75%, 1)"
+    },
+    "ease-power4-in-out": {
+      "$value": [
+        0.83,
+        0,
+        0.17,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP power4.inOut (quint in-out). Menu panel close, submenu height accordion. Exact curve: linear(0, 0.0055 20.31%, 0.0282 28.12%, 0.0609 32.81%, 0.1187 37.5%, 0.177 40.62%, 0.2565 43.75%, 0.3621 46.88%, 0.4266 48.44%, 0.5734 51.56%, 0.6379 53.12%, 0.7435 56.25%, 0.823 59.38%, 0.8813 62.5%, 0.9391 67.19%, 0.9718 71.88%, 0.9945 79.69%, 1)"
+    },
+    "ease-sine-in-out": {
+      "$value": [
+        0.37,
+        0,
+        0.63,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "GSAP sine.inOut. The status graph bars breathing (yoyo, infinite). Exact curve: linear(0, 0.015 7.81%, 0.059 15.62%, 0.1295 23.44%, 0.2429 32.81%, 0.451 46.88%, 0.7138 64.06%, 0.8358 73.44%, 0.9157 81.25%, 0.9708 89.06%, 0.9976 96.88%, 1)"
+    },
+    "ease-circ-out": {
+      "$value": [
+        0.075,
+        0.82,
+        0.165,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "CSS easeOutCirc. Cursor-follow close button transform (600ms). Exact curve: cubic-bezier(0.075, 0.82, 0.165, 1)"
+    },
+    "ease-ui": {
+      "$value": [
+        0.42,
+        0,
+        0.58,
+        1
+      ],
+      "$type": "cubicBezier",
+      "$description": "CSS ease-in-out. All hover transitions (fills 200ms, cells 400ms, controls scale 300ms, header hide 300ms). Exact curve: ease-in-out"
+    }
+  },
+  "duration": {
+    "duration-200": {
+      "$value": "200ms",
+      "$type": "duration",
+      "$description": "Hover fills and colour swaps on pills, slider cards, form submit. Page fade-in finish."
+    },
+    "duration-250": {
+      "$value": "250ms",
+      "$type": "duration",
+      "$description": "Menu scrim in/out."
+    },
+    "duration-300": {
+      "$value": "300ms",
+      "$type": "duration",
+      "$description": "Header hide, slider control scale, page transition fade out/in."
+    },
+    "duration-400": {
+      "$value": "400ms",
+      "$type": "duration",
+      "$description": "Insight-cell hover (bg + text), menu links fade on close."
+    },
+    "duration-450": {
+      "$value": "450ms",
+      "$type": "duration",
+      "$description": "Slider track move; header fade on close."
+    },
+    "duration-500": {
+      "$value": "500ms",
+      "$type": "duration",
+      "$description": "Burger lines morph; modal in/out; success box; close button fade."
+    },
+    "duration-600": {
+      "$value": "600ms",
+      "$type": "duration",
+      "$description": "Status graph bar half-cycle; date fade in lists; close-button follow."
+    },
+    "duration-800": {
+      "$value": "800ms",
+      "$type": "duration",
+      "$description": "Menu panel scale-in; submenu accordion."
+    },
+    "duration-1000": {
+      "$value": "1000ms",
+      "$type": "duration",
+      "$description": "Menu links rise; slider controls slide in; insight date/button; scrollTo."
+    },
+    "duration-1150": {
+      "$value": "1150ms",
+      "$type": "duration",
+      "$description": "Hairline draw (scaleX/scaleY 0 to 1)."
+    },
+    "duration-1400": {
+      "$value": "1400ms",
+      "$type": "duration",
+      "$description": "Explore arrow stroke draw; slider illustrations pop in."
+    },
+    "duration-1600": {
+      "$value": "1600ms",
+      "$type": "duration",
+      "$description": "THE reveal duration: text chars/lines, header drop-in, footer wipe, loader exit, form fields, mask reveals."
+    },
+    "duration-2000": {
+      "$value": "2000ms",
+      "$type": "duration",
+      "$description": "Hero mask reveals (page load); insight image entrance."
+    },
+    "duration-2200": {
+      "$value": "2200ms",
+      "$type": "duration",
+      "$description": "Long hairline draws in the contact info."
+    }
+  },
+  "delay": {
+    "stagger-char": {
+      "$value": "25ms",
+      "$type": "duration",
+      "$description": "Between characters of a char-split title."
+    },
+    "stagger-char-in-line": {
+      "$value": "20ms",
+      "$type": "duration",
+      "$description": "Between characters fading inside a rising line (lines then step by 5 x this = 100ms)."
+    },
+    "stagger-word": {
+      "$value": "40ms",
+      "$type": "duration",
+      "$description": "Between words of a multi-element split."
+    },
+    "stagger-line": {
+      "$value": "60ms",
+      "$type": "duration",
+      "$description": "Between lines of a line-split paragraph and between hairlines."
+    },
+    "stagger-menu": {
+      "$value": "50ms",
+      "$type": "duration",
+      "$description": "Between menu links rising."
+    },
+    "stagger-item": {
+      "$value": "100ms",
+      "$type": "duration",
+      "$description": "Between slider illustrations and between slider controls."
+    },
+    "delay-hero-text": {
+      "$value": "1000ms",
+      "$type": "duration",
+      "$description": "Hero text starts 1s into the load timeline (masks start at 0)."
+    },
+    "delay-header": {
+      "$value": "1000ms",
+      "$type": "duration",
+      "$description": "Header drops in after the loader."
+    },
+    "delay-menu-links": {
+      "$value": "400ms",
+      "$type": "duration",
+      "$description": "Menu links start after the panel has begun to scale."
+    },
+    "binary-interval": {
+      "$value": "200ms",
+      "$type": "duration",
+      "$description": "The status binary readout re-randomises every 200ms while on screen."
+    }
+  },
+  "reveal": {
+    "rise-chars": {
+      "$value": "45%",
+      "$type": "other",
+      "$description": "Chars start translateY(45%) and opacity 0 (titles split by chars)."
+    },
+    "rise-lines": {
+      "$value": "100%",
+      "$type": "other",
+      "$description": "Single line-split paragraphs start at translateY(100%)."
+    },
+    "rise-multi": {
+      "$value": "80%",
+      "$type": "other",
+      "$description": "Lines in multi-target groups start at translateY(80%)."
+    },
+    "rise-soft": {
+      "$value": "30%",
+      "$type": "other",
+      "$description": "Insights and contact titles: translateY(30%)."
+    },
+    "rise-field": {
+      "$value": "45%",
+      "$type": "other",
+      "$description": "Form label and input rise from translateY(45%), 200ms apart."
+    },
+    "rise-date": {
+      "$value": "20%",
+      "$type": "other",
+      "$description": "Dates and buttons: translateY(20%) with autoAlpha."
+    }
+  },
+  "blur": {
+    "blur-title": {
+      "$value": "blur(5px)",
+      "$type": "other",
+      "$description": "Contact headline while the modal is open."
+    }
+  },
+  "effects": {
+    "grain-density": {
+      "$value": 0.65,
+      "$type": "number",
+      "$description": "Share of pixels lit in each grain frame."
+    },
+    "grain-fps": {
+      "$value": 24.0,
+      "$type": "number",
+      "$description": "Grain redraws at 24 frames per second (film cadence)."
+    },
+    "grain-tile": {
+      "$value": 800.0,
+      "$type": "number",
+      "$description": "Grain tile size in px, stretched over the viewport without smoothing."
+    },
+    "grain-opacity": {
+      "$value": 0.08,
+      "$type": "number",
+      "$description": "globalAlpha of each grain frame."
+    },
+    "grain-canvas-opacity": {
+      "$value": 0.5,
+      "$type": "number",
+      "$description": "Opacity of the fixed grain canvas (class -noise)."
+    },
+    "field-noise-strength": {
+      "$value": 3.2,
+      "$type": "number",
+      "$description": "Perlin field (contact background) noise strength at the section's top; scrubs to 0 as the section reaches the bottom of the viewport."
+    },
+    "field-noise-scale": {
+      "$value": 5.2,
+      "$type": "number",
+      "$description": "Perlin field UV scale (fine layer at 2x, time x0.7, amplitude 0.3)."
+    },
+    "field-time": {
+      "$value": 14.4,
+      "$type": "number",
+      "$description": "Perlin field start time; animates at 0.3 per second."
+    },
+    "image-zoom": {
+      "$value": 1.15,
+      "$type": "number",
+      "$description": "Inner image starts scaled 1.15 and settles to 1."
+    },
+    "image-in-scale": {
+      "$value": 1.2,
+      "$type": "number",
+      "$description": "Featured image wrapper starts at scale 1.2, rotate 1deg, opacity 0."
+    },
+    "control-hover-scale": {
+      "$value": 1.08,
+      "$type": "number",
+      "$description": "Circle controls grow on hover."
+    }
+  },
+  "breakpoint": {
+    "bp-tablet": {
+      "$value": "750px",
+      "$type": "dimension",
+      "$description": "min-width 750px: rem scaling switches to the 1440 canvas, gutters 4rem, vw type."
+    },
+    "bp-laptop": {
+      "$value": "1025px",
+      "$type": "dimension",
+      "$description": "min-width 1025px: hero gets its sticky aside column (300px), news in three columns."
+    },
+    "bp-desktop": {
+      "$value": "1280px",
+      "$type": "dimension",
+      "$description": "min-width 1280px: aside column 36rem, text sizes switch to rem."
+    },
+    "bp-wide": {
+      "$value": "1440px",
+      "$type": "dimension",
+      "$description": "min-width 1440px: display-xxl reaches 16.67vw."
+    }
+  },
+  "zIndex": {
+    "z-loader": {
+      "$value": 9996,
+      "$type": "number",
+      "$description": "Loader curtain."
+    },
+    "z-header": {
+      "$value": 10,
+      "$type": "number",
+      "$description": "Fixed header."
+    },
+    "z-menu": {
+      "$value": 5,
+      "$type": "number",
+      "$description": "Menu panel."
+    },
+    "z-modal": {
+      "$value": 3,
+      "$type": "number",
+      "$description": "Contact modal (success box 5, close button 2)."
+    },
+    "z-grain": {
+      "$value": 1,
+      "$type": "number",
+      "$description": "Grain canvas, pointer-events none."
+    }
+  },
+  "scroll": {
+    "scroll-lerp": {
+      "$value": 0.115,
+      "$type": "number",
+      "$description": "Virtual smooth scroll: current += (target - current) x 0.115 each frame (desktop only; touch devices scroll natively)."
+    },
+    "scroll-wheel": {
+      "$value": 0.45,
+      "$type": "number",
+      "$description": "Wheel delta multiplier on macOS/Linux (1.1 on Windows, 3.5 touch, 90 Firefox)."
+    },
+    "scroll-to-duration": {
+      "$value": "1000ms",
+      "$type": "duration",
+      "$description": "Programmatic scrollTo, on ease-expo-in-out."
+    }
+  },
+  "typography": {
+    "display-xxl": {
+      "$type": "typography",
+      "$description": "-t1. 16.67vw / 0.92 at 1440+, 12.5vw / 0.92 from 750, 22vw below. Section openers on inner pages.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "240px",
+        "lineHeight": "220.8px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "display-xl": {
+      "$type": "typography",
+      "$description": "-t3. The hero title: 13.89vw / 0.96 at 1280+, 11.11vw at 1025, 12.5vw from 750, 16.4vw on phone. Chars rise in on load.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "200px",
+        "lineHeight": "192px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "display-l": {
+      "$type": "typography",
+      "$description": "-t2. 11.11vw / 1 from 750, 20.5vw on phone.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "160px",
+        "lineHeight": "160px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "heading-xl": {
+      "$type": "typography",
+      "$description": "-t4. 5.56vw / 1 from 750, 10.26vw on phone. Contact headline, centred, two lines.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "80px",
+        "lineHeight": "80px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "heading-l": {
+      "$type": "typography",
+      "$description": "-t6. 3.33vw / 1 from 750, 10.26vw phone. Menu panel links, with a sup count.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "48px",
+        "lineHeight": "48px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "heading-m": {
+      "$type": "typography",
+      "$description": "-t5 / -t7 / -t8. 2.78vw / 1 from 750, 7.18vw phone. Section titles (two lines, 40rem wide), featured insight title.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "40px",
+        "lineHeight": "40px",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      }
+    },
+    "lead": {
+      "$type": "typography",
+      "$description": "-p1 / -p2 / -p3. 24px (2.4rem at 1280+) / 1. Hero subline, card titles, news titles, aside label, input text. Phone 16-20px.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "24px",
+        "lineHeight": "24px",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      }
+    },
+    "lead-loose": {
+      "$type": "typography",
+      "$description": "-p2 at line height 1.33 with -0.04em: submenu lists and multi-line card titles.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "24px",
+        "lineHeight": "31.92px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.04em"
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$description": "-p4. 16px / 1. Small sans copy, footer sup counts.",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "16px",
+        "lineHeight": "16px",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      }
+    },
+    "mono": {
+      "$type": "typography",
+      "$description": "-p. 12px / 1.33, -0.24px, uppercase. Body copy of cards, dates, every button label, status list, form labels.",
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "12px",
+        "lineHeight": "15.96px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.24px"
+      }
+    },
+    "mono-s": {
+      "$type": "typography",
+      "$description": "-p5. 11px / 1.45, uppercase. Loader caption, legal line.",
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "11px",
+        "lineHeight": "15.95px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      }
+    },
+    "slash": {
+      "$type": "typography",
+      "$description": "The mono face set at display size for one glyph: the '/' in 'Op/'. Mark it with .mm2-slash; the component swaps in the kink-slash SVG when Aux Mono is not installed.",
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "200px",
+        "lineHeight": "192px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "quote": {
+      "$type": "typography",
+      "$description": "Post quote: uppercase, line height 1, between 1px ink rules (68rem wide, 4.8rem padding). Size follows the heading-m step on article pages.",
+      "$value": {
+        "fontFamily": "{fontFamily.serif}",
+        "fontSize": "40px",
+        "lineHeight": "40px",
+        "fontWeight": 300,
+        "letterSpacing": "-0.02em"
+      }
+    }
+  }
+}

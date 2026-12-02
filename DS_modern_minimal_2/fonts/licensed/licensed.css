@@ -1,0 +1,5 @@
+/* Optional: the source's commercial faces. Only load this if you hold licences and have put the files in this folder
+   (they are git-ignored on purpose; never commit them). tokens.css already lists these families first in every stack. */
+@font-face{font-family:"NON Sans";src:url(NON-Sans-Medium.woff2) format("woff2"),url(NON-Sans-Medium.woff) format("woff");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Aux Mono";src:url(AuxMono.woff2) format("woff2"),url(AuxMono.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"PP Editorial New";src:url(PPEditorialNew-Light.woff2) format("woff2"),url(PPEditorialNew-Light.woff) format("woff");font-weight:300;font-style:normal;font-display:swap}
