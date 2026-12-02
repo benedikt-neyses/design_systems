@@ -1,0 +1,47 @@
+<!-- @dsCard group="Navigation" height=200 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Header</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite);margin:0}
+.pv-k{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite)}
+.hw{padding:var(--page-inset);height:calc(18*var(--u))}
+</style>
+</head>
+<body class="m1-root">
+<div class="hw"><header class="m1-header m1-header--static"><div class="m1-header__inner"><i class="m1-line m1-line--h m1-line--bot"></i>
+<div class="m1-header__brand"><span class="m1-header__slot"><i></i>Your mark</span></div>
+<nav class="m1-nav" aria-label="Main">
+<div class="m1-nav__wrap"><a class="m1-nav__item" href="#">Product<span class="m1-nav__tick m1-nav__tick--top"><svg viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6.5V0.5H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span><span class="m1-nav__tick m1-nav__tick--bot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6" fill="none">
+<path d="M5.46686 0V5.33333H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span></a><div class="m1-dropdown"><div><a href="#">Chat widget</a><a href="#">Model review</a><a href="#">Integrations</a></div></div></div>
+<a class="m1-nav__item" href="#">Pricing<span class="m1-nav__tick m1-nav__tick--top"><svg viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6.5V0.5H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span><span class="m1-nav__tick m1-nav__tick--bot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6" fill="none">
+<path d="M5.46686 0V5.33333H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span></a>
+<div class="m1-nav__wrap"><a class="m1-nav__item" href="#">Resources<span class="m1-nav__tick m1-nav__tick--top"><svg viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6.5V0.5H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span><span class="m1-nav__tick m1-nav__tick--bot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6" fill="none">
+<path d="M5.46686 0V5.33333H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span></a><div class="m1-dropdown"><div><a href="#">Blog</a><a href="#">Guides</a></div></div></div>
+<a class="m1-nav__item is-current" href="#">About<span class="m1-nav__tick m1-nav__tick--top"><svg viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6.5V0.5H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span><span class="m1-nav__tick m1-nav__tick--bot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6" fill="none">
+<path d="M5.46686 0V5.33333H0" stroke="currentColor" stroke-linejoin="round"></path>
+</svg></span></a>
+<a class="m1-nav__item m1-nav__item--cta" href="#"><span>Contact us</span><span class="m1-nav__arrow"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.002 10L12.4629 15.0234L11.2871 13.7266L14.4316 10.875H2V9.125H14.4316L11.2871 6.27344L12.4629 4.97656L18.002 10Z" fill="currentColor"></path>
+</svg></span></a>
+</nav></div></header></div>
+<p class="pv-note" style="padding:0 calc(3.2*var(--u))">Hover nav cells: corner ticks travel in (0.4s ease-ui). Product and Resources open a dropdown (grid rows 0fr to 1fr, 0.4s). The square marks the current page. On scroll down the bar lifts away (-101%).</p>
+<script>
+Modern1.auto();
+</script>
+</body>
+</html>

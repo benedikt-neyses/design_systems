@@ -1,0 +1,49 @@
+<!-- @dsCard group="Actions" height=200 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ButtonFill</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite);margin:0}
+.pv-k{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite)}
+.bw{display:flex;flex-wrap:wrap;gap:calc(4.8*var(--u)) calc(4.8*var(--u));padding:calc(4.8*var(--u)) calc(4.8*var(--u)) calc(3.2*var(--u));align-items:flex-end}
+.col{display:grid;gap:calc(1.2*var(--u));justify-items:start}
+.navbox{height:var(--header-height);border:var(--border-line);display:flex}
+.frames{padding:0 calc(4.8*var(--u)) calc(3.2*var(--u));display:grid;gap:calc(1.2*var(--u))}
+.strip{display:grid;grid-template-columns:repeat(20,1fr);gap:calc(.4*var(--u))}
+.strip i{display:block;aspect-ratio:4/1;background:var(--primary);-webkit-mask:var(--m1-tex-pixel) calc(var(--f) * 100% / 19) 0/2000% 100% no-repeat;mask:var(--m1-tex-pixel) calc(var(--f) * 100% / 19) 0/2000% 100% no-repeat;outline:var(--border-line)}
+</style>
+</head>
+<body class="m1-root">
+<div class="bw">
+<div class="col"><span class="pv-k">fill</span><a class="m1-btn" href="#"><span class="m1-btn__bg"></span><span class="m1-btn__label"><span class="m1-btn__roll">Discover more</span><span class="m1-btn__roll m1-btn__roll--bot" aria-hidden="true">Discover more</span></span><span class="m1-btn__icon"><span class="m1-btn__ico"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span><span class="m1-btn__ico m1-btn__ico--bot"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span></span></a></div>
+<div class="col"><span class="pv-k">outline</span><a class="m1-btn m1-btn--outline" href="#"><span class="m1-btn__bg"></span><span class="m1-btn__label"><span class="m1-btn__roll">Learn more</span><span class="m1-btn__roll m1-btn__roll--bot" aria-hidden="true">Learn more</span></span><span class="m1-btn__icon"><span class="m1-btn__ico"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span><span class="m1-btn__ico m1-btn__ico--bot"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span></span></a></div>
+<div class="col"><span class="pv-k">outline-2</span><a class="m1-btn m1-btn--outline-2" href="#"><span class="m1-btn__bg"></span><span class="m1-btn__label"><span class="m1-btn__roll">Book a demo</span><span class="m1-btn__roll m1-btn__roll--bot" aria-hidden="true">Book a demo</span></span><span class="m1-btn__icon"><span class="m1-btn__ico"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span><span class="m1-btn__ico m1-btn__ico--bot"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span></span></a></div>
+<div class="col"><span class="pv-k">small</span><a class="m1-btn m1-btn--small" href="#"><span class="m1-btn__bg"></span><span class="m1-btn__label"><span class="m1-btn__roll">Review</span><span class="m1-btn__roll m1-btn__roll--bot" aria-hidden="true">Review</span></span></a></div>
+<div class="col"><span class="pv-k">nav (no icon)</span><div class="navbox"><a class="m1-btn m1-btn--nav" href="#"><span class="m1-btn__bg"></span><span class="m1-btn__label"><span class="m1-btn__roll">Pricing</span><span class="m1-btn__roll m1-btn__roll--bot" aria-hidden="true">Pricing</span></span></a></div></div>
+<div class="col"><span class="pv-k">block</span><div style="width:calc(32*var(--u))"><a class="m1-btn m1-btn--block" href="#"><span class="m1-btn__bg"></span><span class="m1-btn__label"><span class="m1-btn__roll">Get started</span><span class="m1-btn__roll m1-btn__roll--bot" aria-hidden="true">Get started</span></span><span class="m1-btn__icon"><span class="m1-btn__ico"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span><span class="m1-btn__ico m1-btn__ico--bot"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.375L16.25 9.93818L11.875 5.625M16.25 9.93818H2.5" stroke="currentColor" stroke-width="1.5"></path>
+</svg></span></span></a></div></div>
+</div>
+<div class="frames"><span class="pv-k">The sprite: 20 frames, 10px pixels, walked with steps(19) over 580ms. In with ink, out with the rest colour.</span><div class="strip"><i style="--f:0"></i><i style="--f:1"></i><i style="--f:2"></i><i style="--f:3"></i><i style="--f:4"></i><i style="--f:5"></i><i style="--f:6"></i><i style="--f:7"></i><i style="--f:8"></i><i style="--f:9"></i><i style="--f:10"></i><i style="--f:11"></i><i style="--f:12"></i><i style="--f:13"></i><i style="--f:14"></i><i style="--f:15"></i><i style="--f:16"></i><i style="--f:17"></i><i style="--f:18"></i><i style="--f:19"></i></div></div>
+<script>
+Modern1.auto();
+</script>
+</body>
+</html>

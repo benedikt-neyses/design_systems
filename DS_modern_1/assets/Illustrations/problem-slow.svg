@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" class="slow-svg">
+<!-- Dashed connections -->
+<path class="slow-dash" d="
+M13.5 146.5L100.733 94.982
+M100.733 94.982L186.5 146.5
+M100.733 94.982V62.8343
+M38 100L100.733 62.8343L163.5 99.5
+M100.733 33.609V0
+M100.733 33.609L13.5 85.5
+M100.733 33.609L186.5 85
+" stroke="#B3B3AF" stroke-width="1" stroke-dasharray="0.78 2.34 7.81 2.34"></path>
+<!-- Upper left roof -->
+<path class="slow-draw slow-upper-left" d="M100.298 0.878906L14.5264 53.1299" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper right roof -->
+<path class="slow-draw slow-upper-right" d="M100.298 0.878906L186.139 53.0859" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper left side -->
+<path class="slow-draw slow-upper-left-side" d="M14.5264 53.1299L13.75 85.3008" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper right side -->
+<path class="slow-draw slow-upper-right-side" d="M186.139 53.0859L186.843 85.3008" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper left bottom edge -->
+<path class="slow-draw slow-upper-left-bottom" d="M13.75 85.3008L38.1035 99.8418L99.9121 137" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper right bottom edge -->
+<path class="slow-draw slow-upper-right-bottom" d="M186.843 85.3008L163.549 99.209L99.9121 137" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper center left diagonal -->
+<path class="slow-draw slow-upper-center-left" d="M100.296 104.338L14.5264 53.1299" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper center right diagonal -->
+<path class="slow-draw slow-upper-center-right" d="M100.296 104.338L186.139 53.0859" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper center vertical -->
+<path class="slow-draw slow-upper-center-line" d="M99.9121 137L100.296 104.338" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower left top edge -->
+<path class="slow-draw slow-lower-left-top" d="M38.1035 99.8418L13.75 115.786" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower right top edge -->
+<path class="slow-draw slow-lower-right-top" d="M163.549 99.209L186.843 113.98" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower left side -->
+<path class="slow-draw slow-lower-left-side" d="M13.75 115.786V146.674L100 198.356" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower right side -->
+<path class="slow-draw slow-lower-right-side" d="M186.843 113.98V146.674L100 198.356" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower left diagonal -->
+<path class="slow-draw slow-lower-left-diagonal" d="M13.75 115.786L100 166.5" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower right diagonal -->
+<path class="slow-draw slow-lower-right-diagonal" d="M186.843 113.98L100 166.5" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower center vertical -->
+<path class="slow-draw slow-lower-center-line" d="M100 166.5V198.356" stroke="currentColor" stroke-width="1.5"></path>
+</svg>

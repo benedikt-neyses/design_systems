@@ -1,0 +1,1090 @@
+{
+  "color": {
+    "brand": {
+      "$value": "#fa3600",
+      "$type": "color",
+      "$description": "Heron orange, the only loud colour. Primary button fill (white text 3.76:1, so labels on it are 14px+ mono at weight 500, never body copy), the \"Contact us\" nav cell text, violation markers, review buttons, active accordion numbers, the focus border on inputs. Never a section background."
+    },
+    "brand-alt": {
+      "$value": "#f15534",
+      "$type": "color",
+      "$description": "Softer orange for drawn details: the x-mark in checked boxes, the active ruler tick, violation outlines on plans."
+    },
+    "primary": {
+      "$value": "#282828",
+      "$type": "color",
+      "$description": "Ink. Headings, button fill after the pixel dissolve, dark card headers and the black bar under cards, icon strokes on hover. 13.5:1 on paper."
+    },
+    "tertiary": {
+      "$value": "#282828b8",
+      "$type": "color",
+      "$description": "Body text: ink at 72% so paragraphs sit one step behind headings (5.7:1 on paper)."
+    },
+    "secondary": {
+      "$value": "#414140",
+      "$type": "color",
+      "$description": "Secondary text and footer links on paper (9.3:1)."
+    },
+    "granite": {
+      "$value": "#626260",
+      "$type": "color",
+      "$description": "Mono captions, dashed tick marks (ic-dash), muted labels (5.6:1)."
+    },
+    "surface": {
+      "$value": "#72726f",
+      "$type": "color",
+      "$description": "Floor-plan walls and map icons: drawn line work, not text (4.4:1)."
+    },
+    "border": {
+      "$value": "#b3b3af",
+      "$type": "color",
+      "$description": "Every hairline, the dashed rules, resting illustration strokes, and the starting colour of the scrubbed statement text. Lines only; 1.9:1 is too weak for text."
+    },
+    "disable": {
+      "$value": "#b4b4b0",
+      "$type": "color",
+      "$description": "Disabled labels and the [01] index numbers at rest."
+    },
+    "line-anim": {
+      "$value": "#c0c5c4",
+      "$type": "color",
+      "$description": "Underline track behind hover-underlined links."
+    },
+    "cursor-line": {
+      "$value": "#e0e0da",
+      "$type": "color",
+      "$description": "Crosshair cursor lines, drawn with mix-blend-mode difference at 20% opacity."
+    },
+    "paper": {
+      "$value": "#f5f5ef",
+      "$type": "color",
+      "$description": "The ground: average of the paper-grain tile (most common pixel 245,245,239). Use the tile (--bg-paper) on large surfaces, this flat colour where an image cannot go."
+    },
+    "paper-exit": {
+      "$value": "#f5f5ed",
+      "$type": "color",
+      "$description": "Pixel fill colour while an outline button dissolves back out to paper."
+    },
+    "tick": {
+      "$value": "#d9d9d9",
+      "$type": "color",
+      "$description": "Ruler ticks along framed sections (tick-horizontal / tick-vertical tiles)."
+    },
+    "selection": {
+      "$value": "#e15c46",
+      "$type": "color",
+      "$description": "Text selection background, with white text."
+    },
+    "cursor-dot": {
+      "$value": "#dd6013",
+      "$type": "color",
+      "$description": "The small round cursor dot."
+    },
+    "white": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "Text on brand and on ink; the inner square of the point marker."
+    },
+    "black": {
+      "$value": "#000000",
+      "$type": "color",
+      "$description": "The solid offset bar under dark cards (shadow-bar)."
+    }
+  },
+  "spacing": {
+    "space-2": {
+      "$value": {
+        "value": 2.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "0.2rem (2px at 1728)."
+    },
+    "space-4": {
+      "$value": {
+        "value": 4.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "0.4rem (4px at 1728)."
+    },
+    "space-6": {
+      "$value": {
+        "value": 6.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Inner gap of the dashed icon divider and corner-mark offsets."
+    },
+    "space-8": {
+      "$value": {
+        "value": 8.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Page inset: body padding and the header offset from every edge."
+    },
+    "space-10": {
+      "$value": {
+        "value": 10.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "1rem (10px at 1728)."
+    },
+    "space-12": {
+      "$value": {
+        "value": 12.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Cell padding in nav cells, labels, small cards."
+    },
+    "space-15": {
+      "$value": {
+        "value": 15.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "1.5rem (15px at 1728)."
+    },
+    "space-16": {
+      "$value": {
+        "value": 16.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Input left padding, mobile grid gap."
+    },
+    "space-20": {
+      "$value": {
+        "value": 20.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Grid column gap (12 columns)."
+    },
+    "space-24": {
+      "$value": {
+        "value": 24.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "2.4rem (24px at 1728)."
+    },
+    "space-32": {
+      "$value": {
+        "value": 32.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Padding of framed cells (.bg-global) and hero text blocks."
+    },
+    "space-40": {
+      "$value": {
+        "value": 40.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "4rem (40px at 1728)."
+    },
+    "space-48": {
+      "$value": {
+        "value": 48.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "4.8rem (48px at 1728)."
+    },
+    "space-64": {
+      "$value": {
+        "value": 64.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Grid row gap between stacked sections."
+    },
+    "space-80": {
+      "$value": {
+        "value": 80.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "8rem (80px at 1728)."
+    },
+    "space-120": {
+      "$value": {
+        "value": 120.0,
+        "unit": "px"
+      },
+      "$type": "dimension",
+      "$description": "Top margin of large section grids."
+    }
+  },
+  "layout": {
+    "u": {
+      "$value": "0.5787037037vw",
+      "$description": "The fluid root: 10px at a 1728px viewport. Becomes 1.1990407674vw at max-width 991 (10px at 834) and 2.5445292621vw at max-width 767 (10px at 393). Every rem value in this system is calc(n * var(--u))."
+    },
+    "design-width": {
+      "$value": "1728",
+      "$description": "Desktop reference width."
+    },
+    "design-width-tablet": {
+      "$value": "834",
+      "$description": "Tablet reference width."
+    },
+    "design-width-mobile": {
+      "$value": "393",
+      "$description": "Mobile reference width."
+    },
+    "grid-columns": {
+      "$value": "12",
+      "$description": "Desktop and tablet columns (minmax(1px,1fr))."
+    },
+    "grid-columns-mobile": {
+      "$value": "4",
+      "$description": "Mobile columns."
+    },
+    "grid-gap": {
+      "$value": "20px",
+      "$description": "20px at 1728."
+    },
+    "grid-gap-mobile": {
+      "$value": "16px",
+      "$description": "16px at 393."
+    },
+    "page-inset": {
+      "$value": "8px",
+      "$description": "body-inner padding and fixed header offset."
+    },
+    "header-height": {
+      "$value": "44px",
+      "$description": "Header row height."
+    },
+    "padding-hero": {
+      "$value": "64px",
+      "$description": "Top padding of the hero: calc(4.4rem + 1rem * 2), the header height plus two insets."
+    },
+    "max-screen-height": {
+      "$value": "calc(100dvh - 1.6 * var(--u))",
+      "$description": "Hero and framed sections fill the viewport minus the page inset."
+    },
+    "header-cta-width": {
+      "$value": "200px",
+      "$description": "The last header cell (Contact us)."
+    },
+    "control-size": {
+      "$value": "48px",
+      "$description": "Input height and square icon buttons."
+    },
+    "paper-tile": {
+      "$value": "124px",
+      "$description": "Paper-grain tile size (a 248px PNG at 2x)."
+    },
+    "grid-tile": {
+      "$value": "64px",
+      "$description": "Size of the corner-frame tile that fills hovered cards."
+    }
+  },
+  "radius": {
+    "radius-0": {
+      "$value": "0",
+      "$description": "Everything: cells, buttons, inputs, cards, images."
+    },
+    "radius-round": {
+      "$value": "50%",
+      "$description": "Only the cursor dot and status dots."
+    }
+  },
+  "border": {
+    "border-hairline": {
+      "$value": "max(1px, 1px)",
+      "$description": "Width of every line."
+    },
+    "border-line": {
+      "$value": "max(1px, 1px) solid #b3b3af",
+      "$description": "The frame and cell grid."
+    },
+    "border-line-ink": {
+      "$value": "max(1px, 1px) solid #282828",
+      "$description": "Hovered outline buttons and inputs."
+    },
+    "border-line-brand": {
+      "$value": "max(1px, 1px) solid #fa3600",
+      "$description": "Focused or invalid input."
+    },
+    "border-line-heavy": {
+      "$value": "max(1.5px, 1.5px) solid #282828",
+      "$description": "Dark product cards (chat widget)."
+    },
+    "dash": {
+      "$value": "1 3 10 3",
+      "$description": "stroke-dasharray of UI dashed rules, tiled every 1.6rem (16px tile, 52px path). Long dash, gap, dot, gap."
+    },
+    "dash-illustration": {
+      "$value": "0.93 2.8 9.35 2.8",
+      "$description": "stroke-dasharray inside the line illustrations (the same rhythm at 0.93 scale)."
+    },
+    "dash-network": {
+      "$value": "4 4",
+      "$description": "The orange dashed network lines."
+    }
+  },
+  "shadow": {
+    "shadow-soft": {
+      "$value": "6px 6px 0 #0000000f",
+      "$description": "Hard 6px offset at 6% black: floating cards over plans."
+    },
+    "shadow-soft-s": {
+      "$value": "4px 4px 0 #0000000f",
+      "$description": "Smaller offset for tooltips and small cards."
+    },
+    "shadow-bar": {
+      "$value": "0 8px 0 -2px #000",
+      "$description": "The black bar that sits under dark-header cards (8px down, inset 2px each side)."
+    },
+    "shadow-block": {
+      "$value": "0 8px 0 #000",
+      "$description": "Full-width solid black block under a card."
+    },
+    "shadow-block-s": {
+      "$value": "0 6px 0 #000",
+      "$description": "Smaller solid block."
+    }
+  },
+  "easing": {
+    "ease-power1-out": {
+      "$value": "linear(0, 0.2344 12.5%, 0.4375 25%, 0.6094 37.5%, 0.75 50%, 0.8594 62.5%, 0.9375 75%, 0.9844 87.5%, 1)",
+      "$description": "GSAP power1.out: dashed rules growing in width (1.2s), page transition second half (0.8s). Exact curve as linear(); nearest cubic-bezier in ease-power1-out-bezier."
+    },
+    "ease-power1-out-bezier": {
+      "$value": [
+        0.5,
+        1.0,
+        0.89,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fallback for ease-power1-out."
+    },
+    "ease-power1-in": {
+      "$value": "linear(0, 0.0156 12.5%, 0.0625 25%, 0.1406 37.5%, 0.25 50%, 0.3906 62.5%, 0.5625 75%, 0.7656 87.5%, 1)",
+      "$description": "GSAP power1.in: page transition first half (0.8s). Exact curve as linear(); nearest cubic-bezier in ease-power1-in-bezier."
+    },
+    "ease-power1-in-bezier": {
+      "$value": [
+        0.11,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fallback for ease-power1-in."
+    },
+    "ease-power2-out": {
+      "$value": "linear(0, 0.1553 5.47%, 0.2935 10.94%, 0.4159 16.41%, 0.5232 21.88%, 0.6165 27.34%, 0.6967 32.81%, 0.7649 38.28%, 0.822 43.75%, 0.8743 49.9%, 0.9151 56.05%, 0.9683 68.36%, 0.9944 82.2%, 1)",
+      "$description": "GSAP power2.out: word reveals (0.8s, 0.02s stagger). Exact curve as linear(); nearest cubic-bezier in ease-power2-out-bezier."
+    },
+    "ease-power2-out-bezier": {
+      "$value": [
+        0.33,
+        1.0,
+        0.68,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fallback for ease-power2-out."
+    },
+    "ease-power3-out": {
+      "$value": "linear(0, 0.1542 4.1%, 0.2899 8.2%, 0.4086 12.3%, 0.5117 16.41%, 0.6237 21.68%, 0.7153 26.95%, 0.789 32.23%, 0.8474 37.5%, 0.8916 42.63%, 0.9255 47.75%, 0.9566 54.35%, 0.9767 60.94%, 0.9964 75.59%, 1)",
+      "$description": "GSAP power3 (out): fade-ups (1s, 32px) and frame tick fades (1s). Exact curve as linear(); nearest cubic-bezier in ease-power3-out-bezier."
+    },
+    "ease-power3-out-bezier": {
+      "$value": [
+        0.25,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fallback for ease-power3-out."
+    },
+    "ease-expo-out": {
+      "$value": "linear(0, 0.1528 2.39%, 0.2823 4.79%, 0.4201 7.86%, 0.5315 10.94%, 0.6214 14.01%, 0.6941 17.09%, 0.7675 21.04%, 0.8232 25%, 0.8761 30.13%, 0.9132 35.25%, 0.9652 48.44%, 0.9909 67.77%, 1)",
+      "$description": "GSAP expo.out: image reveal from scale 1.3 (1.6s). Exact curve as linear(); nearest cubic-bezier in ease-expo-out-bezier."
+    },
+    "ease-expo-out-bezier": {
+      "$value": [
+        0.16,
+        1.0,
+        0.3,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fallback for ease-expo-out."
+    },
+    "ease-circ-in": {
+      "$value": "linear(0, 0.0189 19.34%, 0.0778 38.67%, 0.1565 53.71%, 0.2738 68.75%, 0.4267 81.93%, 0.5195 87.7%, 0.6125 92.19%, 0.7029 95.48%, 0.8033 98.05%, 0.9013 99.51%, 0.9506 99.88%, 0.9753 99.97%, 1)",
+      "$description": "GSAP circ.in: label colour swap while pixels fill (0.15s). Exact curve as linear(); nearest cubic-bezier in ease-circ-in-bezier."
+    },
+    "ease-circ-in-bezier": {
+      "$value": [
+        0.55,
+        0.0,
+        1.0,
+        0.45
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fallback for ease-circ-in."
+    },
+    "ease-ui": {
+      "$value": [
+        0.23,
+        1.0,
+        0.32,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "The UI curve: hover fills and slides (0.5s), dropdowns, toggles. Equal to easeOutQuint."
+    },
+    "ease-roll": {
+      "$value": [
+        0.625,
+        0.05,
+        0.0,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Label and icon roll inside the pixel button (0.48s), button border/colour (0.3s)."
+    },
+    "ease-draw": {
+      "$value": [
+        0.22,
+        1.0,
+        0.36,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Stroke draw-on of the line illustrations; also the \"smooth\" ease of the looping network."
+    },
+    "ease-open": {
+      "$value": [
+        0.16,
+        1.0,
+        0.3,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Boxes popping open in the looping dashboard (expo-out-like)."
+    },
+    "ease-close": {
+      "$value": [
+        0.64,
+        0.0,
+        0.78,
+        0.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Elements leaving at the end of a loop."
+    },
+    "ease-exit": {
+      "$value": [
+        0.4,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fades out before a loop restarts."
+    },
+    "ease-border": {
+      "$value": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Border colour of hover-fill buttons (0.7s)."
+    },
+    "ease-css": {
+      "$value": "ease",
+      "$description": "Plain CSS ease: underline hover (0.6s), accordion plus/minus (0.4s), header dropdown (0.4s)."
+    },
+    "ease-none": {
+      "$value": "linear",
+      "$description": "GSAP \"none\": hairlines drawing (scaleX/scaleY 0 to 1 over 1.2s), marquee, dash flow."
+    }
+  },
+  "duration": {
+    "duration-150": {
+      "$value": {
+        "value": 150.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Label colour swap at the start of the pixel fill (circ.in)."
+    },
+    "duration-200": {
+      "$value": {
+        "value": 200.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Nav button colour."
+    },
+    "duration-250": {
+      "$value": {
+        "value": 250.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Divider colour while the pixel button resets."
+    },
+    "duration-300": {
+      "$value": {
+        "value": 300.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Button border and colour, link colour."
+    },
+    "duration-350": {
+      "$value": {
+        "value": 350.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Dashed strokes appearing in illustrations."
+    },
+    "duration-400": {
+      "$value": {
+        "value": 400.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Default UI transition: dropdown, accordion icon, header hide, card hover, problem-card grid."
+    },
+    "duration-480": {
+      "$value": {
+        "value": 480.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Label and icon roll in the pixel button."
+    },
+    "duration-500": {
+      "$value": {
+        "value": 500.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Hover fills sliding in (ease-ui)."
+    },
+    "duration-580": {
+      "$value": {
+        "value": 580.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "One pixel-dissolve pass (19 steps)."
+    },
+    "duration-600": {
+      "$value": {
+        "value": 600.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Underline hover; spinner cycle."
+    },
+    "duration-700": {
+      "$value": {
+        "value": 700.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Border colour of hover-fill buttons."
+    },
+    "duration-800": {
+      "$value": {
+        "value": 800.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Word reveal, each half of the page transition, illustration circles."
+    },
+    "duration-1000": {
+      "$value": {
+        "value": 1000.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Fade-up, frame fade, dash flow cycle."
+    },
+    "duration-1200": {
+      "$value": {
+        "value": 1200.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Hairline draw (scaleX / scaleY) and dashed rules growing."
+    },
+    "duration-1500": {
+      "$value": {
+        "value": 1500.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "fade-loop pulse."
+    },
+    "duration-1600": {
+      "$value": {
+        "value": 1600.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Image reveal (scale 1.3 to 1, expo.out)."
+    },
+    "duration-why-cycle": {
+      "$value": {
+        "value": 5000.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "One loop of the dashboard illustrations (boxes, points, network, check)."
+    },
+    "duration-marquee": {
+      "$value": {
+        "value": 30000.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "One marquee lap (linear, infinite)."
+    }
+  },
+  "delay": {
+    "stagger-word": {
+      "$value": {
+        "value": 20.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between words in a line reveal."
+    },
+    "stagger-char-scrub": {
+      "$value": {
+        "value": 30.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between characters of the scrubbed statement (each char 0.5s, power1.out)."
+    },
+    "offset-group": {
+      "$value": {
+        "value": 100.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between consecutive text blocks in one reveal timeline; also the image-reveal delay."
+    },
+    "stagger-point": {
+      "$value": {
+        "value": 60.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between the 12 network points."
+    },
+    "stagger-network-line": {
+      "$value": {
+        "value": 30.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between the 16 network lines."
+    },
+    "stagger-box": {
+      "$value": {
+        "value": 400.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between the three popping boxes."
+    },
+    "stagger-dot": {
+      "$value": {
+        "value": 200.0,
+        "unit": "ms"
+      },
+      "$type": "duration",
+      "$description": "Between the three loading dots."
+    }
+  },
+  "reveal": {
+    "rise-word": {
+      "$value": "100%",
+      "$description": "Words start one line-height down (yPercent 100) and invisible, inside overflow-hidden line masks."
+    },
+    "rise-fade": {
+      "$value": "32px",
+      "$description": "Fade-up distance (GSAP y: 32, in px)."
+    },
+    "image-scale-from": {
+      "$value": "1.3",
+      "$description": "Images start at scale 1.3 and opacity 0."
+    },
+    "header-hide": {
+      "$value": "-101%",
+      "$description": "Header slides up past its own height when scrolling down."
+    },
+    "roll": {
+      "$value": "100%",
+      "$description": "Label/icon roll distance in buttons."
+    },
+    "fill-slide": {
+      "$value": "102%",
+      "$description": "Start offset of hover fill layers (just beyond the edge so no sliver shows)."
+    }
+  },
+  "trigger": {
+    "trigger-section": {
+      "$value": "top bottom+=50%",
+      "$description": "Sections start their timeline half a screen early (wrapped in clamp())."
+    },
+    "trigger-text": {
+      "$value": "top+=45% bottom",
+      "$description": "Text blocks: once 45% of the block is above the fold. Variants at 40%, 55%, 65%."
+    },
+    "trigger-scrub-start": {
+      "$value": "center bottom+=10%",
+      "$description": "Scrubbed statement starts."
+    },
+    "trigger-scrub-end": {
+      "$value": "center top+=40%",
+      "$description": "Scrubbed statement ends."
+    }
+  },
+  "effects": {
+    "pixel-frames": {
+      "$value": "20",
+      "$description": "Frames in the pixel-mask sprite (each 240x60, 10px pixels)."
+    },
+    "pixel-steps": {
+      "$value": "19",
+      "$description": "steps() used to walk the sprite: mask-position 0% to 100%."
+    },
+    "pixel-mask-size": {
+      "$value": "2000% 100%",
+      "$description": "mask-size for the sprite (20 frames wide)."
+    },
+    "dash-flow-step": {
+      "$value": "-15.88",
+      "$description": "stroke-dashoffset reached per 1s cycle by flowing illustration dashes (one dash period)."
+    },
+    "network-dash-step": {
+      "$value": "-8",
+      "$description": "stroke-dashoffset per 0.8s cycle of the network lines."
+    },
+    "image-filter": {
+      "$value": "saturate(0)",
+      "$description": "All photography is desaturated."
+    },
+    "cursor-line-opacity": {
+      "$value": "0.2",
+      "$description": "Crosshair line opacity (mix-blend-mode difference)."
+    },
+    "fade-loop-from": {
+      "$value": "0.7",
+      "$description": "fade-loop pulse: opacity 0.7 / scale 0.95 to 1 and back."
+    }
+  },
+  "breakpoint": {
+    "bp-tablet": {
+      "$value": "991px",
+      "$description": "max-width: tablet root (10px at 834)."
+    },
+    "bp-mobile": {
+      "$value": "767px",
+      "$description": "max-width: mobile root (10px at 393)."
+    },
+    "bp-small": {
+      "$value": "479px",
+      "$description": "max-width: small phones."
+    }
+  },
+  "zIndex": {
+    "z-cursor": {
+      "$value": "1000",
+      "$description": "Custom cursor."
+    },
+    "z-transition": {
+      "$value": "999",
+      "$description": "Page transition lines."
+    },
+    "z-header": {
+      "$value": "100",
+      "$description": "Fixed header."
+    },
+    "z-line": {
+      "$value": "2",
+      "$description": "Hairlines above cell content."
+    }
+  },
+  "scroll": {
+    "scroll-lerp": {
+      "$value": "0.1",
+      "$description": "Lenis 1.1.5 with defaults: lerp 0.1, wheelMultiplier 1."
+    },
+    "scroll-wheel": {
+      "$value": "1",
+      "$description": "Wheel multiplier."
+    }
+  },
+  "fontFamily": {
+    "sans": {
+      "$value": [
+        "BT Grotesk",
+        "Geist",
+        "Arial",
+        "sans-serif"
+      ],
+      "$type": "fontFamily"
+    },
+    "mono": {
+      "$value": [
+        "Geistmono",
+        "Geist Mono",
+        "ui-monospace",
+        "monospace"
+      ],
+      "$type": "fontFamily"
+    }
+  },
+  "typography": {
+    "h1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 56.0,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "lineHeight": 1.0,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Hero title, bottom-left of the hero frame. Words rise out of line masks on load. Tablet 7.2rem / 1, mobile 4.0rem / 1. Text transform: uppercase."
+    },
+    "h2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 48.0,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.0,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Section titles and the scrubbed statement (\"Right there with you\"). Tablet 4.8rem / 1, mobile 3.2rem / 1. Text transform: uppercase."
+    },
+    "h3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 40.0,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.0,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Large intro paragraphs set as headings, CTA lines. Tablet 3.2rem / 1, mobile 2.4rem / 1.1. Text transform: uppercase."
+    },
+    "h4": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 32.0,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.0,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Problem card titles, product row names. Tablet 3.2rem / 1, mobile 2.0rem / 1.2. Text transform: uppercase."
+    },
+    "h5": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 28.0,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "lineHeight": 1.0,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Card headers, feature names. Tablet 2.8rem / 1, mobile 1.8rem / 1.1. Text transform: uppercase."
+    },
+    "h6": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 24.0,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Small headings inside cards and dashboards. Tablet 2.4rem / 1.2, mobile 1.8rem / 1.1. Text transform: uppercase."
+    },
+    "txt-32": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 32.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.1,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Lead paragraph beside large headings. Tablet 3.2rem / 1.1, mobile 2.0rem / 1.1. Text transform: none."
+    },
+    "txt-24": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 24.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Intro copy, accordion answers. Tablet 2.0rem / 1.3, mobile 2.0rem / 1.3. Text transform: none."
+    },
+    "txt-20": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 20.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.2,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Feature descriptions. Tablet 2.0rem / 1.2, mobile 1.8rem / 1.2. Text transform: none."
+    },
+    "txt-18": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 18.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Section intros on the right column. Tablet 1.8rem / 1.3, mobile 1.8rem / 1.2. Text transform: none."
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 16.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Default paragraph (.body on the site). Tablet 1.6rem / 1.3, mobile 1.6rem / 1.3. Text transform: none."
+    },
+    "txt-14": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 14.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.4,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Card copy, footer text. Tablet 1.4rem / 1.4, mobile 1.4rem / 1.4. Text transform: none."
+    },
+    "txt-12": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": {
+          "value": 12.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.3,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "Legal line, fine print. Tablet 1.2rem / 1.3, mobile 1.2rem / 1.3. Text transform: none."
+    },
+    "mono-14": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": {
+          "value": 14.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.1,
+        "letterSpacing": "0"
+      },
+      "$description": "Buttons, nav cells, card labels, the marquee ticker. Tablet 1.4rem / 1.1, mobile 1.4rem / 1.1. Text transform: uppercase."
+    },
+    "mono-12": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": {
+          "value": 12.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.3,
+        "letterSpacing": "0"
+      },
+      "$description": "Section eyebrows, index numbers, captions. Tablet 1.2rem / 1.3, mobile 1.2rem / 1.3. Text transform: uppercase."
+    },
+    "mono-10": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": {
+          "value": 10.0,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "lineHeight": 1.3,
+        "letterSpacing": "0"
+      },
+      "$description": "Coordinates, ruler labels, tooltip text. Tablet 1.0rem / 1.3, mobile 0.8rem / 1.3. Text transform: uppercase."
+    }
+  }
+}

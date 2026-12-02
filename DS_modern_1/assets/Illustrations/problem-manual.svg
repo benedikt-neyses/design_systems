@@ -1,0 +1,61 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="manual-svg">
+<!-- Dashed top connections -->
+<path class="manual-dash manual-dash-top" d="
+M183.574 121.794L99.787 73.1054
+M16 121.794L99.787 73.1054
+M99.787 39.5125V73.1054
+M124.5 55.5L99.787 39.5125L74.5 55.5
+" stroke="#B3B3AF" stroke-dasharray="0.93 2.8 9.35 2.8"></path>
+<!-- Database top ellipse -->
+<ellipse class="manual-draw manual-database-top" cx="99.0227" cy="18.0954" rx="24.4748" ry="14.0954" stroke="currentColor" stroke-width="1.5"></ellipse>
+<!-- Database inner curve -->
+<path class="manual-draw manual-database-inner" d="
+M123.498 18.0954
+C123.498 19.9583 122.87 21.7368 121.73 23.3646
+C118.106 28.539 109.305 32.1907 99.0227 32.1907
+C88.7404 32.1907 79.939 28.539 76.3154 23.3646
+C75.1754 21.7368 74.5479 19.9583 74.5479 18.0954
+" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper left column -->
+<path class="manual-draw manual-column-upper-left" d="M74.5479 18.0954V94.701" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Upper right column -->
+<path class="manual-draw manual-column-upper-right" d="M123.498 18.0954V94.701" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Middle left dashed line -->
+<line class="manual-dash manual-dash-left" x1="74.5679" y1="97.1006" x2="74.5679" y2="151.809" stroke="#B3B3AF" stroke-dasharray="0.93 2.8 9.35 2.8"></line>
+<!-- Middle right dashed line -->
+<line class="manual-dash manual-dash-right" x1="123.518" y1="97.1006" x2="123.518" y2="153.729" stroke="#B3B3AF" stroke-dasharray="0.93 2.8 9.35 2.8"></line>
+<!-- Lower left column -->
+<path class="manual-draw manual-column-lower-left" d="M74.5479 157.168V180.905" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Lower right column -->
+<path class="manual-draw manual-column-lower-right" d="M123.498 158.128V180.905" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Database bottom curve -->
+<path class="manual-draw manual-database-bottom" d="
+M123.498 180.905
+C123.498 188.689 112.54 195 99.0227 195
+C85.5056 195 74.5479 188.689 74.5479 180.905
+" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package center vertical -->
+<path class="manual-draw manual-package-center" d="M99.787 140.494V171.817" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package top left -->
+<path class="manual-draw manual-package-top-left" d="M99.787 140.494L16 90.4708" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package top right -->
+<path class="manual-draw manual-package-top-right" d="M99.787 140.494L183.574 90.4708" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package upper left outer edge -->
+<path class="manual-draw manual-package-upper-left" d="M16 90.4708C16.254 90.6224 47.2614 71.7089 74.539 55.0002" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package upper right outer edge -->
+<path class="manual-draw manual-package-upper-right" d="M123.5 53.9346L183.574 90.4708" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package right side -->
+<path class="manual-draw manual-package-right-side" d="
+M183.574 90.4708
+V121.794
+L160.865 135.351
+L99.787 171.817
+" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Package left side -->
+<path class="manual-draw manual-package-left-side" d="
+M99.787 171.817
+L38.7086 135.351
+L16 121.794
+V90.4708
+" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
