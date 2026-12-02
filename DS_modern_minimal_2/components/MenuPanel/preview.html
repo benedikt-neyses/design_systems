@@ -1,0 +1,36 @@
+<!-- @dsCard group="Navigation" height=560 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MenuPanel</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.pv-stage{position:relative;height:540px;background:var(--orange);overflow:hidden;transform:translateZ(0)}.pv-stage .mm2-header,.pv-stage .mm2-menu,.pv-stage .mm2-scrim{position:absolute}.pv-stage .mm2-header{z-index:20}.pv-copy{position:absolute;left:40px;top:150px;width:60%}
+</style>
+</head>
+<body class="mm2-root">
+<div class="pv-stage">
+  <p class="pv-copy mm2-heading-xl">Every asset, every fleet, every mission.</p>
+  <div class="mm2-scrim" id="sc"></div>
+  <header class="mm2-header"><div class="mm2-w mm2-header__bar"><span class="mm2-header__logo"><span class="mm2-header__logo-slot">Logo slot</span></span>
+    <button class="mm2-burger mm2-mono" id="bg" aria-expanded="false" aria-controls="mn"><span class="mm2-burger__lines"><span class="mm2-burger__line"></span><span class="mm2-burger__line"></span></span><span class="mm2-burger__label mm2-burger__label--open">Menu</span><span class="mm2-burger__label mm2-burger__label--close">Close</span></button></div></header>
+  <nav class="mm2-menu" id="mn" aria-label="Main"><div class="mm2-menu__bg"></div><div class="mm2-menu__content"><ul class="mm2-menu__nav">
+    <li class="mm2-menu__item mm2-heading-l"><a href="#">Platform</a></li>
+    <li class="mm2-menu__item mm2-heading-l"><button data-submenu aria-expanded="false" class="mm2-heading-l">Solutions<sup>4</sup></button>
+      <ul class="mm2-menu__sub mm2-lead-loose"><li class="mm2-submenu-item">Cyber / EW</li><li class="mm2-submenu-item">Predictive Maintenance</li><li class="mm2-submenu-item">Compliance</li><li class="mm2-submenu-item">Research</li></ul></li>
+    <li class="mm2-menu__item mm2-heading-l"><a href="#">About<sup>2</sup></a></li>
+    <li class="mm2-menu__item mm2-heading-l"><a href="#">Insights</a></li>
+    <li class="mm2-menu__item mm2-heading-l"><a href="#">Contact</a></li>
+  </ul></div></nav>
+</div>
+<p class="pv-note">Click Menu. Click Solutions to open the submenu. Esc or the scrim closes.</p>
+<script>
+var m=ModernMinimal2.menu(document.getElementById('mn'),{scrim:document.getElementById('sc'),toggles:[document.getElementById('bg')]});setTimeout(m.open,600);
+</script>
+</body>
+</html>

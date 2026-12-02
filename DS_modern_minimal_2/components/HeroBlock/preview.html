@@ -1,0 +1,46 @@
+<!-- @dsCard group="Sections" height=940 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HeroBlock</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.pv-media{position:relative;height:100%}.pv-media canvas{position:absolute;inset:0;width:100%;height:100%}
+</style>
+</head>
+<body class="mm2-root">
+<section class="mm2-hero">
+  <div>
+    <div class="mm2-hero__sheet"><div class="mm2-hero__sheet-bg" data-mask="y"></div>
+      <h1 class="mm2-hero__title mm2-display-xl" id="t"><span data-split="chars">Op</span><span class="mm2-slash" aria-hidden="true"><span>/</span></span><br><span data-split="chars">Readiness</span></h1>
+      <p class="mm2-hero__sub mm2-lead" data-split="lines" id="s">Operational data for every asset, every fleet, every mission.</p>
+    </div>
+    <div class="mm2-hero__media"><div class="pv-media"><canvas id="fx"></canvas><canvas class="mm2-grain mm2-grain--inline" id="gr"></canvas></div></div>
+  </div>
+  <aside class="mm2-hero__aside">
+    <div class="mm2-aside-label" data-mask="y"><p class="mm2-lead" data-split="lines" id="al">Turning raw machine data into decisions for defense and transport.</p></div>
+    <div data-mask="y" data-mask-delay="0.2"><div class="mm2-status" data-reveal="top bottom">
+  <p class="mm2-status__title mm2-lead" data-split="chars">System Status</p>
+  <ul class="mm2-status__list" data-rise="100"><li class="mm2-status__item mm2-mono">01. GPS</li><li class="mm2-status__item mm2-mono">02. Radar</li><li class="mm2-status__item mm2-mono">03. Engines</li><li class="mm2-status__item mm2-mono">04. Electrical</li><li class="mm2-status__item mm2-mono">05. Fuel</li><li class="mm2-status__item mm2-mono is-alert">06. Electronic Warfare</li><li class="mm2-status__item mm2-mono">07. Countermeasures</li><li class="mm2-status__item mm2-mono">08. Environmental</li><li class="mm2-status__item mm2-mono">09. Communications</li><li class="mm2-status__item mm2-mono">10. Data Links</li></ul>
+  <div class="mm2-status__graph"><svg class="mm2-status__side" viewBox="0 0 8 187" preserveAspectRatio="none" fill="none"><path class="mm2-graph-bar" fill="#8B8B8B" d="M0 6h5v40H0z"/><path stroke="#8B8B8B" d="M7.5 3.1v182.9"/><path fill="#8B8B8B" d="M8 184H0v3h8v-3ZM8 0H0v3h8V0Z"/></svg><div class="mm2-status__binary"><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div><div class="mm2-mono" data-binary>00000000 00000000 00000000</div></div></div>
+</div></div>
+    <a class="mm2-explore" href="#" data-reveal="top bottom"><svg class="mm2-explore__arrow" viewBox="0 0 132 132" fill="none" stroke-width="20"><path d="M112.967 19.8906L19.9668 111.891"/><path d="M110 27L110 106"/><path d="M106.498 23L26.9993 23.4458"/></svg><p class="mm2-lead" data-split="chars">Explore<br>the platform.</p></a>
+  </aside>
+</section>
+<div class="pv-bar" style="background:var(--ink);padding:14px 0"><button class="pv-btn" id="replay">Replay load</button></div>
+<script>
+var M=ModernMinimal2;
+M.perlinField(document.getElementById('fx'),{colorA:M.token('concrete'),colorB:M.token('ink'),strength:2.2,animate:true});M.grain(document.getElementById('gr'));
+M.binary(document.querySelectorAll('[data-binary]'));M.graphBars(document.querySelectorAll('.mm2-graph-bar'));
+function load(){M.revealMask(document.querySelectorAll('.mm2-hero [data-mask]'),{duration:2000});
+M.revealText(document.querySelectorAll('#t [data-split]'),{delay:1000});M.revealText(document.getElementById('s'),{delay:1000});M.revealText(document.getElementById('al'),{delay:1000});
+M.rise(document.querySelectorAll('.mm2-status__title,.mm2-status__item'),{yPercent:100,stagger:40,delay:1000});M.drawStroke(document.querySelector('.mm2-explore__arrow'));M.revealText(document.querySelector('.mm2-explore [data-split]'),{delay:1000});}
+load();document.getElementById('replay').onclick=load;
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!-- @dsCard group="Content" height=920 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>InsightsBlock</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.pv-scroll{height:900px;overflow:auto}.mm2-insights{min-height:1400px}.mm2-feature{height:900px}
+</style>
+</head>
+<body class="mm2-root">
+<div class="pv-scroll" id="sc"><section class="mm2-insights">
+  <article class="mm2-feature"><figure class="mm2-feature__image" id="fi" style="margin:0"><canvas id="fx" style="position:absolute;inset:0;width:100%;height:100%"></canvas></figure>
+    <div class="mm2-feature__content" id="fc"><h2 class="mm2-feature__title mm2-heading-m" data-split="lines">Five-year contract to support next-generation command and control</h2><p class="mm2-feature__date mm2-mono">October 15, 2026</p><p class="mm2-feature__desc mm2-mono">The agreement moves the platform from prototype to programme component.</p><a class="mm2-pill mm2-pill--concrete" href="#">Read more</a></div></article>
+  <div class="mm2-insights__list"><a class="mm2-insight" href="#" data-reveal="bottom bottom"><span class="mm2-line mm2-line--bottom" data-line="x"></span><span class="mm2-line mm2-line--right" data-line="y" style="border-right:0;border-left:1px solid var(--line)"></span>
+  <div><h3 class="mm2-insight__title mm2-lead" data-split="lines">Live weapon-system data now feeds the industrial base</h3><p class="mm2-insight__date mm2-mono" data-rise="20">December 1, 2026</p><p class="mm2-mono" data-split="lines">Telemetry from air, ground and maritime systems joins the readiness platform.</p></div></a><a class="mm2-insight" href="#" data-reveal="bottom bottom"><span class="mm2-line mm2-line--bottom" data-line="x"></span><span class="mm2-line mm2-line--right" data-line="y" style="border-right:0;border-left:1px solid var(--line)"></span>
+  <div><h3 class="mm2-insight__title mm2-lead" data-split="lines">Unlocking the operational data layer</h3><p class="mm2-insight__date mm2-mono" data-rise="20">November 18, 2026</p><p class="mm2-mono" data-split="lines">Weapon systems produce vast amounts of data across complex networks.</p></div></a><a class="mm2-insight" href="#" data-reveal="bottom bottom"><span class="mm2-line mm2-line--bottom" data-line="x"></span><span class="mm2-line mm2-line--right" data-line="y" style="border-right:0;border-left:1px solid var(--line)"></span>
+  <div><h3 class="mm2-insight__title mm2-lead" data-split="lines">Analyst interview: industry transformation</h3><p class="mm2-insight__date mm2-mono" data-rise="20">October 23, 2026</p><p class="mm2-mono" data-split="lines">A conversation on what changes when every asset reports its health.</p></div></a><a class="mm2-insight" href="#" data-reveal="bottom bottom"><span class="mm2-line mm2-line--bottom" data-line="x"></span><span class="mm2-line mm2-line--right" data-line="y" style="border-right:0;border-left:1px solid var(--line)"></span>
+  <div><h3 class="mm2-insight__title mm2-lead" data-split="lines">Maintenance for unsensored systems</h3><p class="mm2-insight__date mm2-mono" data-rise="20">August 21, 2026</p><p class="mm2-mono" data-split="lines">Using the data that already exists to predict failures.</p></div></a><a class="mm2-insight" href="#" data-reveal="bottom bottom"><span class="mm2-line mm2-line--bottom" data-line="x"></span><span class="mm2-line mm2-line--right" data-line="y" style="border-right:0;border-left:1px solid var(--line)"></span>
+  <div><h3 class="mm2-insight__title mm2-lead" data-split="lines">New executive team formalised</h3><p class="mm2-insight__date mm2-mono" data-rise="20">June 23, 2026</p><p class="mm2-mono" data-split="lines">Leadership changes after a record quarter.</p></div></a><a class="mm2-insight" href="#" data-reveal="bottom bottom"><span class="mm2-line mm2-line--bottom" data-line="x"></span><span class="mm2-line mm2-line--right" data-line="y" style="border-right:0;border-left:1px solid var(--line)"></span>
+  <div><h3 class="mm2-insight__title mm2-lead" data-split="lines">Certified for classified data</h3><p class="mm2-insight__date mm2-mono" data-rise="20">June 30, 2026</p><p class="mm2-mono" data-split="lines">Accreditation widens the classified programmes we can serve.</p></div></a></div>
+</section></div>
+<script>
+var M=ModernMinimal2;M.perlinField(document.getElementById('fx'),{colorA:M.token('concrete'),colorB:M.token('ink'),strength:2.6,time:3});
+M.imageIn(document.getElementById('fi'));M.revealText(document.querySelectorAll('#fc [data-split]'),{yPercent:30,stagger:60,delay:300});M.rise(document.querySelectorAll('#fc .mm2-feature__date, #fc .mm2-pill'),{yPercent:20,duration:1000,stagger:100,delay:400,easing:M.token('ease-power4-out')});
+document.getElementById('sc').addEventListener('scroll',function(){window.dispatchEvent(new Event('scroll'))});M.auto();
+</script>
+</body>
+</html>

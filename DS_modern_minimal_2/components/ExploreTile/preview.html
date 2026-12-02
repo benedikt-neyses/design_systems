@@ -1,0 +1,22 @@
+<!-- @dsCard group="Actions" height=420 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ExploreTile</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../../assets/illustrations.js"></script><script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:400 11px/14px var(--font-mono);text-transform:uppercase;color:var(--steel);text-align:center;padding:14px 0;margin:0}
+.pv-bar{display:flex;gap:8px;justify-content:center;padding:0 0 14px}
+.pv-btn{font:400 11px/1 var(--font-mono);text-transform:uppercase;padding:9px 14px;border-radius:24px;border:1px solid var(--graphite);background:var(--ink);color:var(--concrete);cursor:pointer}
+.pv-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.pv-wrap{display:flex;gap:6px;justify-content:center;padding:20px 0;background:var(--concrete)}.pv-wrap>*{width:360px}
+</style>
+</head>
+<body class="mm2-root">
+<div class="pv-wrap"><a class="mm2-explore" href="#" data-reveal="top bottom"><svg class="mm2-explore__arrow" viewBox="0 0 132 132" fill="none" stroke-width="20"><path d="M112.967 19.8906L19.9668 111.891"/><path d="M110 27L110 106"/><path d="M106.498 23L26.9993 23.4458"/></svg><p class="mm2-lead" data-split="chars">Explore<br>the platform.</p></a><a class="mm2-explore" href="#" data-reveal="top bottom" style="background:var(--ink);color:var(--orange)"><svg class="mm2-explore__arrow" style="color:var(--orange)" viewBox="0 0 132 132" fill="none" stroke-width="20"><path d="M112.967 19.8906L19.9668 111.891"/><path d="M110 27L110 106"/><path d="M106.498 23L26.9993 23.4458"/></svg><p class="mm2-lead" data-split="chars">Talk to<br>an engineer.</p></a></div><div class="pv-bar"><button class="pv-btn" onclick="document.querySelectorAll('.mm2-explore__arrow').forEach(function(a){ModernMinimal2.drawStroke(a)})">Redraw arrows</button></div>
+<script>
+ModernMinimal2.auto();
+</script>
+</body>
+</html>
