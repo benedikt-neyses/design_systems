@@ -1,0 +1,28 @@
+<!-- @dsCard group="Actions" height=480 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script><meta charset="utf-8"><title>SplitCTA</title>
+<style>
+.pv { font-family: var(--font-mono); }
+.pv-bar { display:flex; gap:12px; align-items:center; justify-content:flex-end; padding: 0 30px 12px; }
+.pv-btn { font: 400 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing:.02em; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--glass-dark); background: var(--paper); color: var(--ink); cursor: pointer; }
+.pv-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pv-note { font: 400 11px/14px var(--font-mono); text-transform: uppercase; color: var(--ink); opacity:.55; }
+</style>
+</head>
+<body class="mm-root">
+
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:4vw 30px">
+  <form style="width:60vw" onsubmit="event.preventDefault()"><input class="mm-field" id="email" type="email" placeholder="Enter your email" aria-label="Email"></form>
+  <a class="mm-split" href="#">
+    <span class="mm-split__half mm-split__half--pill"><span class="mm-split__text">Download</span><span class="mm-split__icon"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6.99902 8.6943L10.0457 11.741L13.0925 8.6943" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/><path d="M10.0459 3.61644V11.741" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/><path d="M16.4293 11.741V15.8033C16.4293 15.9572 16.3682 16.1048 16.2593 16.2137C16.1505 16.3225 16.0029 16.3836 15.849 16.3836H4.24244C4.08852 16.3836 3.94092 16.3225 3.83208 16.2137C3.72325 16.1048 3.66211 15.9572 3.66211 15.8033V11.741" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg></span></span>
+    <span class="mm-split__half mm-split__half--rect"><span class="mm-split__text" style="transform:none">The full report</span></span>
+  </a>
+</div>
+<p class="pv-note" style="text-align:center;margin:0 0 14px">Hover the pair: both halves grow to 36 x 14vw and turn ink</p>
+
+<script>
+
+</script>
+</body>
+</html>

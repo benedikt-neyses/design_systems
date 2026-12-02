@@ -1,0 +1,31 @@
+<!-- @dsCard group="Data" height=560 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script><meta charset="utf-8"><title>DataPanel</title>
+<style>
+.pv { font-family: var(--font-mono); }
+.pv-bar { display:flex; gap:12px; align-items:center; justify-content:flex-end; padding: 0 30px 12px; }
+.pv-btn { font: 400 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing:.02em; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--glass-dark); background: var(--paper); color: var(--ink); cursor: pointer; }
+.pv-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.pv-note { font: 400 11px/14px var(--font-mono); text-transform: uppercase; color: var(--ink); opacity:.55; }
+</style>
+</head>
+<body class="mm-root">
+
+<div style="display:flex;gap:6px;padding:30px">
+  <div class="mm-panel mm-panel--m" style="height:30vw">
+    <div style="width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;background:var(--paper);border-radius:12px;padding:20px 14px">
+      <div style="display:flex;gap:0;align-items:flex-end;height:100%"><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;border-left:1px solid var(--viz-grey-200);padding:0 10px"><span style="font:400 3vw/1 var(--font-serif);color:var(--viz-grey-500)">86%</span><div class="bar" style="height:206.4px;background:var(--viz-mint-100);border-radius:2px"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;border-left:1px solid var(--viz-grey-200);padding:0 10px"><span style="font:400 3vw/1 var(--font-serif);color:var(--viz-grey-500)">83%</span><div class="bar" style="height:199.2px;background:var(--viz-mint-200);border-radius:2px"></div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;border-left:1px solid var(--viz-grey-200);padding:0 10px"><span style="font:400 3vw/1 var(--font-serif);color:var(--viz-grey-500)">34%</span><div class="bar" style="height:81.6px;background:var(--viz-mint-400);border-radius:2px"></div></div></div>
+      <div style="display:flex;padding-top:10px"><span class="pv-note" style="flex:1;padding:0 10px">Equal significance</span><span class="pv-note" style="flex:1;padding:0 10px">Same value</span><span class="pv-note" style="flex:1;padding:0 10px">Bought more</span></div>
+    </div>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:0 3vw"><div style="display:flex;gap:4px;align-items:center"><span class="pv-note" style="width:60px">mint</span><span title="viz-mint-100" style="flex:1;height:22px;border-radius:3px;background:var(--viz-mint-100)"></span><span title="viz-mint-200" style="flex:1;height:22px;border-radius:3px;background:var(--viz-mint-200)"></span><span title="viz-mint-300" style="flex:1;height:22px;border-radius:3px;background:var(--viz-mint-300)"></span><span title="viz-mint-400" style="flex:1;height:22px;border-radius:3px;background:var(--viz-mint-400)"></span><span title="viz-mint-500" style="flex:1;height:22px;border-radius:3px;background:var(--viz-mint-500)"></span></div><div style="display:flex;gap:4px;align-items:center"><span class="pv-note" style="width:60px">coral</span><span title="viz-coral-100" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-100)"></span><span title="viz-coral-200" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-200)"></span><span title="viz-coral-300" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-300)"></span><span title="viz-coral-400" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-400)"></span><span title="viz-coral-500" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-500)"></span><span title="viz-coral-600" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-600)"></span><span title="viz-coral-700" style="flex:1;height:22px;border-radius:3px;background:var(--viz-coral-700)"></span></div><div style="display:flex;gap:4px;align-items:center"><span class="pv-note" style="width:60px">violet</span><span title="viz-violet-100" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-100)"></span><span title="viz-violet-200" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-200)"></span><span title="viz-violet-300" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-300)"></span><span title="viz-violet-400" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-400)"></span><span title="viz-violet-500" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-500)"></span><span title="viz-violet-600" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-600)"></span><span title="viz-violet-700" style="flex:1;height:22px;border-radius:3px;background:var(--viz-violet-700)"></span></div><div style="display:flex;gap:4px;align-items:center"><span class="pv-note" style="width:60px">grey</span><span title="viz-grey-900" style="flex:1;height:22px;border-radius:3px;background:var(--viz-grey-900)"></span><span title="viz-grey-700" style="flex:1;height:22px;border-radius:3px;background:var(--viz-grey-700)"></span><span title="viz-grey-500" style="flex:1;height:22px;border-radius:3px;background:var(--viz-grey-500)"></span><span title="viz-grey-400" style="flex:1;height:22px;border-radius:3px;background:var(--viz-grey-400)"></span><span title="viz-grey-300" style="flex:1;height:22px;border-radius:3px;background:var(--viz-grey-300)"></span><span title="viz-grey-200" style="flex:1;height:22px;border-radius:3px;background:var(--viz-grey-200)"></span></div></div>
+</div>
+
+<script>
+
+document.querySelectorAll('.bar').forEach(function(b,i){ b.animate([{transform:'scaleY(0)',transformOrigin:'bottom'},{transform:'scaleY(1)',transformOrigin:'bottom'}],{duration:parseFloat(ModernMinimal.token('duration-2000'))||2000,delay:i*120,easing:ModernMinimal.token('ease-reveal'),fill:'both'}); });
+
+</script>
+</body>
+</html>

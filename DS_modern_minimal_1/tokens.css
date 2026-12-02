@@ -1,0 +1,231 @@
+/* DS_modern_minimal_1 — CSS custom properties. Source: arttechreport.com. */
+
+@font-face{font-family:"Instrument Sans Condensed";src:url(fonts/InstrumentSansCondensed-wdth75-Variable.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Instrument Sans Text";src:url(fonts/InstrumentSansText-wdth98-Variable.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/InstrumentSans-Variable-wdth75-100.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/SpaceMono-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/SpaceMono-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(fonts/SpaceMono-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root {
+  /* color */
+  --paper: #ffffff;
+  --blue: #2f23f2;
+  --ink: #171717;
+  --night: #0f0f0f;
+  --body-ink: #1a1b1f;
+  --hover-ink: #32343a;
+  --white: #ffffff;
+  --copy-grey: #919191;
+  --sub-ink: rgba(26, 27, 31, 0.4);
+  --white-40: rgba(255, 255, 255, 0.4);
+  --periwinkle: #5a5aff;
+  --turquoise: #2ffedd;
+  --mint: #2ffec9;
+  --coral: #ff7358;
+  --lilac: #bb94ff;
+  --yellow: #faed26;
+  --plum: #2e0142;
+  --rose: #ffd9d4;
+  --salmon: #fe7061;
+  --glass: rgba(255, 255, 255, 0.1);
+  --stroke-on-blue: rgba(255, 255, 255, 0.17);
+  --fill-on-blue: rgba(255, 255, 255, 0.09);
+  --hover-on-blue: rgba(255, 255, 255, 0.06);
+  --glass-dark: rgba(0, 0, 0, 0.09);
+  --tile: rgba(156, 156, 156, 0.07);
+  --panel: rgba(156, 156, 156, 0.06);
+  --chip-on-tile: rgba(18, 23, 23, 0.07);
+  --field-hover: rgba(0, 0, 0, 0.16);
+  --field-focus: rgba(0, 0, 0, 0.3);
+  --placeholder: rgba(23, 23, 23, 0.36);
+  --viz-mint-100: #2ffec9;
+  --viz-mint-200: #26cba1;
+  --viz-mint-300: #1c9879;
+  --viz-mint-400: #187f65;
+  --viz-mint-500: #136650;
+  --viz-coral-100: #ff7358;
+  --viz-coral-200: #ff8c76;
+  --viz-coral-300: #ff9d8a;
+  --viz-coral-400: #ffd5cd;
+  --viz-coral-500: #ffe3de;
+  --viz-coral-600: #ffeae6;
+  --viz-coral-700: #fff1ee;
+  --viz-violet-100: #b58bfb;
+  --viz-violet-200: #c3a2fd;
+  --viz-violet-300: #d0b5fc;
+  --viz-violet-400: #dac9f8;
+  --viz-violet-500: #e0cefd;
+  --viz-violet-600: #e7e0f5;
+  --viz-violet-700: #ede2fe;
+  --viz-grey-900: #1b1b1b;
+  --viz-grey-700: #3e3e3e;
+  --viz-grey-500: #616161;
+  --viz-grey-400: #8e8e8e;
+  --viz-grey-300: #bebebe;
+  --viz-grey-200: #d7d7d7;
+  /* font families */
+  --font-display: "Instrument Sans Condensed", "Archivo Narrow", "Arial Narrow", sans-serif;
+  --font-text: "Instrument Sans Text", "Instrument Sans", system-ui, sans-serif;
+  --font-var: "Instrument Sans", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", "Times New Roman", serif;
+  --font-mono: "Space Mono", ui-monospace, Menlo, monospace;
+  /* spacing */
+  --space-chip: 1.4px;
+  --space-hair: 2px;
+  --space-gap: 6px;
+  --space-btn-y: 9px;
+  --space-12: 12px;
+  --space-page-sm: 14px;
+  --space-nav-gap: 16px;
+  --space-page-md: 18px;
+  --space-nav-top: 20px;
+  --space-pill-x: 21px;
+  --space-page: 30px;
+  --space-cell-x: 60px;
+  --space-hero-top: 74px;
+  --space-section: 120px;
+  /* radius */
+  --radius-chip: 3.5px;
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-9: 9px;
+  --radius-12: 12px;
+  --radius-14: 14px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-21: 21px;
+  --radius-23: 23px;
+  --radius-27: 27px;
+  --radius-32: 32px;
+  --radius-37: 37px;
+  --radius-40: 40px;
+  --radius-50: 50px;
+  --radius-80: 80px;
+  --radius-90: 90px;
+  --radius-100: 100px;
+  --radius-120: 120px;
+  --radius-140: 140px;
+  --radius-150: 150px;
+  --radius-320: 320px;
+  --radius-pill: 600px;
+  /* easing */
+  --ease-reveal: cubic-bezier(0.047, 0.007, 0.053, 0.995);
+  --ease-wipe: cubic-bezier(0.719, 0.007, 0.035, 0.995);
+  --ease-roll: cubic-bezier(0.52, 0.001, 0.058, 0.995);
+  --ease-tile-in: cubic-bezier(0.07, 0.007, 0.035, 0.989);
+  --ease-tile-out: cubic-bezier(0.041, 0.013, 0.129, 1.001);
+  --ease-arrow-out: cubic-bezier(0.766, 0.001, 0.585, 0.995);
+  --ease-cta: cubic-bezier(0.053, 0.001, 0.07, 0.995);
+  --ease-cta-icon: cubic-bezier(0.053, 0.001, 0.006, 0.995);
+  --ease-cta-text-out: cubic-bezier(0.292, 0.007, 0.041, 0.995);
+  --ease-morph: cubic-bezier(0.058, 0.001, 0.023, 0.995);
+  --ease-link: cubic-bezier(0.076, 0.012, 0.047, 0.995);
+  --ease-lockup: cubic-bezier(0.754, 0.007, 0.094, 0.989);
+  --ease-lockup-phone: cubic-bezier(0.684, 0.007, 0.199, 1.001);
+  --ease-bento: cubic-bezier(0.088, 0.007, 0.035, 1.001);
+  --ease-fade-late: cubic-bezier(0.988, 0.013, 0.667, 0.521);
+  --ease-rise-phone: cubic-bezier(0.023, -0.005, 0.018, 0.995);
+  --ease-burger: ease-in-out;
+  --ease-linear: linear;
+  /* duration */
+  --duration-50: 50ms;
+  --duration-100: 100ms;
+  --duration-150: 150ms;
+  --duration-200: 200ms;
+  --duration-300: 300ms;
+  --duration-400: 400ms;
+  --duration-500: 500ms;
+  --duration-600: 600ms;
+  --duration-800: 800ms;
+  --duration-1000: 1000ms;
+  --duration-1100: 1100ms;
+  --duration-1600: 1600ms;
+  --duration-2000: 2000ms;
+  /* delay */
+  --stagger-col: 30ms;
+  --stagger-line: 100ms;
+  --delay-arrow: 100ms;
+  --delay-lockup: 1000ms;
+  --delay-nav: 2200ms;
+  --delay-menu-items: 600ms;
+  /* blur */
+  --blur-glass: blur(9px);
+  --blur-glass-light: blur(6px);
+  --blur-glass-chip: blur(4px);
+  --blur-load: blur(5px);
+  --blur-headline: blur(14px);
+  --blur-quote: blur(8px);
+  /* breakpoint (reference only; use in @media literally) */
+  --bp-tablet: 991px;
+  --bp-landscape: 767px;
+  --bp-phone: 479px;
+  /* fluid */
+  --vw-display-xl: 9vw;
+  --vw-heading-xl: 5.8vw;
+  --vw-menu-item: 5.5vw;
+  --vw-lockup: 4.8vw;
+  --vw-heading-l: 4vw;
+  --vw-numeral-xl: 3.8vw;
+  --vw-quote: 3.3vw;
+  --vw-cta: 2.4vw;
+  --vw-numeral-tag: 2vw;
+  --vw-heading-s: 1.8vw;
+  --vw-lead: 1.6vw;
+  --vw-tile-title: 1.4vw;
+  --vw-credit: 1.3vw;
+  --vw-body-s: 1.05vw;
+  --vw-copy: 0.98vw;
+  --vw-sub: 0.8vw;
+  --vw-pad-tile: 3.8vw;
+  --vw-pad-text: 2.6vw;
+  --vw-gap-copy: 3vw;
+  --vw-gap-section: 4vw;
+  --vw-section-y: 11vw;
+  --vw-spacer-l: 17vw;
+  --vw-spacer-m: 10.4vw;
+  --vw-quote-y: 7vw;
+  --vw-tile-row: 16.4vw;
+  --vw-cell-h: 7vw;
+  /* z-index */
+  --z-nav: 7;
+  --z-menu: 5;
+  --z-sheet-content: 4;
+  --z-sheet: 2;
+  --z-section: 1;
+  /* scroll */
+  --scroll-lerp: 0.2;
+  --scroll-wheel: 0.5;
+  --scroll-touch: 0;
+}
+
+/* type styles (px at the 1440px reference; components use the vw values) */
+.display-xl{font-family:var(--font-display);font-size:129.6px;line-height:103.68px;font-weight:650;letter-spacing:-0.04em}
+.heading-xl{font-family:var(--font-display);font-size:83.52px;line-height:63.36px;font-weight:680;letter-spacing:-1.44px}
+.menu-item{font-family:var(--font-display);font-size:79.2px;line-height:69.12px;font-weight:630;letter-spacing:-0.01em}
+.lockup{font-family:var(--font-display);font-size:69.12px;line-height:54.72px;font-weight:625;letter-spacing:-0.64px}
+.heading-l{font-family:var(--font-display);font-size:57.6px;line-height:50.4px;font-weight:625;letter-spacing:-1.44px}
+.cta{font-family:var(--font-display);font-size:34.56px;line-height:28.8px;font-weight:560;letter-spacing:0}
+.heading-s{font-family:var(--font-display);font-size:25.92px;line-height:25.92px;font-weight:650;letter-spacing:0}
+.lockup-small{font-family:var(--font-display);font-size:21px;line-height:17px;font-weight:570;letter-spacing:-0.16px}
+.tile-title{font-family:var(--font-display);font-size:20.16px;line-height:19.008px;font-weight:600;letter-spacing:0}
+.about-button{font-family:var(--font-display);font-size:17.28px;line-height:18px;font-weight:560;letter-spacing:0}
+.button{font-family:var(--font-display);font-size:16px;line-height:15px;font-weight:580;letter-spacing:0}
+.lead{font-family:var(--font-text);font-size:23.04px;line-height:31.68px;font-weight:400;letter-spacing:-0.432px}
+.body-s{font-family:var(--font-text);font-size:15.12px;line-height:22.32px;font-weight:400;letter-spacing:-0.144px}
+.copy{font-family:var(--font-text);font-size:14.112px;line-height:21.6px;font-weight:400;letter-spacing:-0.02em}
+.caption{font-family:var(--font-text);font-size:12.96px;line-height:20.16px;font-weight:400;letter-spacing:-0.144px}
+.numeral-xl{font-family:var(--font-serif);font-size:54.72px;line-height:50.4px;font-weight:400;letter-spacing:0}
+.quote{font-family:var(--font-serif);font-size:47.52px;line-height:54.72px;font-weight:400;letter-spacing:-0.02em}
+.numeral-tag{font-family:var(--font-serif);font-size:28.8px;line-height:34.56px;font-weight:400;letter-spacing:0}
+.credit{font-family:var(--font-serif);font-size:18.72px;line-height:25.92px;font-weight:400;letter-spacing:0}
+.lockup-serif{font-family:var(--font-serif);font-size:69.12px;line-height:54.72px;font-weight:400;letter-spacing:0}
+.label{font-family:var(--font-mono);font-size:13px;line-height:12px;font-weight:400;letter-spacing:0.39px}
+.label-s{font-family:var(--font-mono);font-size:12px;line-height:14px;font-weight:400;letter-spacing:0}
+.index{font-family:var(--font-mono);font-size:11px;line-height:28px;font-weight:400;letter-spacing:0}
+.meta{font-family:var(--font-mono);font-size:11px;line-height:10px;font-weight:400;letter-spacing:0.22px}
+.sub{font-family:var(--font-mono);font-size:11.52px;line-height:15.84px;font-weight:400;letter-spacing:0}
+.micro{font-family:var(--font-mono);font-size:9px;line-height:10px;font-weight:400;letter-spacing:0}
+.credit-title{font-family:var(--font-mono);font-size:8.64px;line-height:17.28px;font-weight:400;letter-spacing:0}

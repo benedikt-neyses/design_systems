@@ -1,0 +1,1273 @@
+{
+  "color": {
+    "paper": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "Page ground for every light section (body background). Source: Webflow body / --white."
+    },
+    "blue": {
+      "$value": "#2f23f2",
+      "$type": "color",
+      "$description": "Signature surface: hero, introduction and methodology sheets, the split CTA fill. Carries white text (8.9:1). Source --blue-2023."
+    },
+    "ink": {
+      "$value": "#171717",
+      "$type": "color",
+      "$description": "Display headlines and chapter headings on paper (17.9:1); dark footer surface; split-CTA hover fill. Source --dark-2023."
+    },
+    "night": {
+      "$value": "#0f0f0f",
+      "$type": "color",
+      "$description": "Fullscreen menu: the nine wipe columns and the menu ground. White text 19.4:1."
+    },
+    "body-ink": {
+      "$value": "#1a1b1f",
+      "$type": "color",
+      "$description": "Default running-text colour inherited from body on paper (17.1:1). Source: Webflow body color."
+    },
+    "hover-ink": {
+      "$value": "#32343a",
+      "$type": "color",
+      "$description": "Label colour of glass buttons on their white hover fill (12.6:1). Source: Webflow link hover colour, computed live."
+    },
+    "white": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": "Text, logo chips and strokes on blue, ink and night."
+    },
+    "copy-grey": {
+      "$value": "#919191",
+      "$type": "color",
+      "$description": "Long-form key-finding copy (`copy` style) on paper. 3.2:1 on white: below 4.5:1 for small text — kept exact from the source; use only at the source's sizes or darken for accessibility. Source --kf-copy."
+    },
+    "sub-ink": {
+      "$value": "rgba(26, 27, 31, 0.4)",
+      "$type": "color",
+      "$description": "Mono sub-text under the display heading, on paper. About 2.9:1 — decorative-only in the source; kept exact."
+    },
+    "white-40": {
+      "$value": "rgba(255, 255, 255, 0.4)",
+      "$type": "color",
+      "$description": "Mono credit titles in the footer, on ink (6.1:1)."
+    },
+    "periwinkle": {
+      "$value": "#5a5aff",
+      "$type": "color",
+      "$description": "The arrow glyph inside chapter-tile arrow chips. Source --medium-slate-blue."
+    },
+    "turquoise": {
+      "$value": "#2ffedd",
+      "$type": "color",
+      "$description": "Chapter accent A: hover fill of chapter tiles 01/04/07. Ink text on it (15.6:1). Source --atr-turquoise."
+    },
+    "mint": {
+      "$value": "#2ffec9",
+      "$type": "color",
+      "$description": "Chapter accent A as a number tag and top of the mint data ramp. Ink text on it. Source --atr-turq--green."
+    },
+    "coral": {
+      "$value": "#ff7358",
+      "$type": "color",
+      "$description": "Chapter accent B: tiles 02/05/08 hover fill, number tags, coral data ramp. Ink text on it (7.6:1). Source --atr-23-orange."
+    },
+    "lilac": {
+      "$value": "#bb94ff",
+      "$type": "color",
+      "$description": "Chapter accent C: tiles 03/06/09 hover fill, number tags. Ink text on it (8.2:1). Source --atr-23-purple."
+    },
+    "yellow": {
+      "$value": "#faed26",
+      "$type": "color",
+      "$description": "Menu-row hover fill for the second edition. Plum text on it. Source --nft-yellow."
+    },
+    "plum": {
+      "$value": "#2e0142",
+      "$type": "color",
+      "$description": "Menu-row text colour on yellow during hover (14.6:1). Source --atr-nft-purple-dark."
+    },
+    "rose": {
+      "$value": "#ffd9d4",
+      "$type": "color",
+      "$description": "Menu-row hover fill for the third edition; that row's resting text colour on night. Source --misty-rose."
+    },
+    "salmon": {
+      "$value": "#fe7061",
+      "$type": "color",
+      "$description": "Menu-row text on rose during hover (2.3:1 at 79px display size; source pair, kept exact). Source --salmon."
+    },
+    "glass": {
+      "$value": "rgba(255, 255, 255, 0.1)",
+      "$type": "color",
+      "$description": "Frosted chips and buttons on blue (with blur-glass), footer strokes. Source --transparent-white--blur."
+    },
+    "stroke-on-blue": {
+      "$value": "rgba(255, 255, 255, 0.17)",
+      "$type": "color",
+      "$description": "1px outlines of bento cells on blue. Source --stroke-on-blue."
+    },
+    "fill-on-blue": {
+      "$value": "rgba(255, 255, 255, 0.09)",
+      "$type": "color",
+      "$description": "Filled data cells (morph cells) on blue."
+    },
+    "hover-on-blue": {
+      "$value": "rgba(255, 255, 255, 0.06)",
+      "$type": "color",
+      "$description": "Hover fill of outlined bento buttons on blue and ink."
+    },
+    "glass-dark": {
+      "$value": "rgba(0, 0, 0, 0.09)",
+      "$type": "color",
+      "$description": "Frosted chips and buttons on paper (light navbar); 1px outline of the email field and light bento cells. Source --black-stroke-bento."
+    },
+    "tile": {
+      "$value": "rgba(156, 156, 156, 0.07)",
+      "$type": "color",
+      "$description": "Resting fill of chapter tiles on paper."
+    },
+    "panel": {
+      "$value": "rgba(156, 156, 156, 0.06)",
+      "$type": "color",
+      "$description": "Data panels that frame a chart on paper."
+    },
+    "chip-on-tile": {
+      "$value": "rgba(18, 23, 23, 0.07)",
+      "$type": "color",
+      "$description": "Arrow chip inside a chapter tile."
+    },
+    "field-hover": {
+      "$value": "rgba(0, 0, 0, 0.16)",
+      "$type": "color",
+      "$description": "Email-field border on hover."
+    },
+    "field-focus": {
+      "$value": "rgba(0, 0, 0, 0.3)",
+      "$type": "color",
+      "$description": "Email-field border on focus and active."
+    },
+    "placeholder": {
+      "$value": "rgba(23, 23, 23, 0.36)",
+      "$type": "color",
+      "$description": "Email-field placeholder text on paper."
+    },
+    "viz-mint-100": {
+      "$value": "#2ffec9",
+      "$type": "color",
+      "$description": "Data ramp mint, lightest/primary bar (Lottie KF-01, KF-04, KF-07)."
+    },
+    "viz-mint-200": {
+      "$value": "#26cba1",
+      "$type": "color",
+      "$description": "Data ramp mint, step 2."
+    },
+    "viz-mint-300": {
+      "$value": "#1c9879",
+      "$type": "color",
+      "$description": "Data ramp mint, step 3."
+    },
+    "viz-mint-400": {
+      "$value": "#187f65",
+      "$type": "color",
+      "$description": "Data ramp mint, step 4."
+    },
+    "viz-mint-500": {
+      "$value": "#136650",
+      "$type": "color",
+      "$description": "Data ramp mint, darkest."
+    },
+    "viz-coral-100": {
+      "$value": "#ff7358",
+      "$type": "color",
+      "$description": "Data ramp coral, primary (Lottie KF-02, KF-05, KF-08)."
+    },
+    "viz-coral-200": {
+      "$value": "#ff8c76",
+      "$type": "color",
+      "$description": "Data ramp coral, step 2."
+    },
+    "viz-coral-300": {
+      "$value": "#ff9d8a",
+      "$type": "color",
+      "$description": "Data ramp coral, step 3."
+    },
+    "viz-coral-400": {
+      "$value": "#ffd5cd",
+      "$type": "color",
+      "$description": "Data ramp coral, step 4."
+    },
+    "viz-coral-500": {
+      "$value": "#ffe3de",
+      "$type": "color",
+      "$description": "Data ramp coral, step 5."
+    },
+    "viz-coral-600": {
+      "$value": "#ffeae6",
+      "$type": "color",
+      "$description": "Data ramp coral, step 6 (inactive dots)."
+    },
+    "viz-coral-700": {
+      "$value": "#fff1ee",
+      "$type": "color",
+      "$description": "Data ramp coral, lightest."
+    },
+    "viz-violet-100": {
+      "$value": "#b58bfb",
+      "$type": "color",
+      "$description": "Data ramp violet, primary (Lottie KF-03, KF-06, KF-09)."
+    },
+    "viz-violet-200": {
+      "$value": "#c3a2fd",
+      "$type": "color",
+      "$description": "Data ramp violet, step 2."
+    },
+    "viz-violet-300": {
+      "$value": "#d0b5fc",
+      "$type": "color",
+      "$description": "Data ramp violet, step 3."
+    },
+    "viz-violet-400": {
+      "$value": "#dac9f8",
+      "$type": "color",
+      "$description": "Data ramp violet, step 4."
+    },
+    "viz-violet-500": {
+      "$value": "#e0cefd",
+      "$type": "color",
+      "$description": "Data ramp violet, step 5."
+    },
+    "viz-violet-600": {
+      "$value": "#e7e0f5",
+      "$type": "color",
+      "$description": "Data ramp violet, step 6."
+    },
+    "viz-violet-700": {
+      "$value": "#ede2fe",
+      "$type": "color",
+      "$description": "Data ramp violet, lightest."
+    },
+    "viz-grey-900": {
+      "$value": "#1b1b1b",
+      "$type": "color",
+      "$description": "Chart labels and values (Lottie text fills)."
+    },
+    "viz-grey-700": {
+      "$value": "#3e3e3e",
+      "$type": "color",
+      "$description": "Chart secondary labels."
+    },
+    "viz-grey-500": {
+      "$value": "#616161",
+      "$type": "color",
+      "$description": "Chart axis and tick text."
+    },
+    "viz-grey-400": {
+      "$value": "#8e8e8e",
+      "$type": "color",
+      "$description": "Chart guides and inactive marks."
+    },
+    "viz-grey-300": {
+      "$value": "#bebebe",
+      "$type": "color",
+      "$description": "Chart gridlines."
+    },
+    "viz-grey-200": {
+      "$value": "#d7d7d7",
+      "$type": "color",
+      "$description": "Chart hairlines and dividers."
+    }
+  },
+  "spacing": {
+    "space-chip": {
+      "$value": "1.4px",
+      "$type": "dimension",
+      "$description": "Gap between the three chips of the small (navbar) lockup."
+    },
+    "space-hair": {
+      "$value": "2px",
+      "$type": "dimension",
+      "$description": "Gap between the two halves of the split CTA."
+    },
+    "space-gap": {
+      "$value": "6px",
+      "$type": "dimension",
+      "$description": "THE bento gutter: every grid, stack and tile row on the page uses 6px gaps. Phone 4px in the intro."
+    },
+    "space-btn-y": {
+      "$value": "9px",
+      "$type": "dimension",
+      "$description": "Vertical padding of compact buttons and menu rows."
+    },
+    "space-12": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "Pill and chip side padding (lockup chips), small heading padding."
+    },
+    "space-page-sm": {
+      "$value": "14px",
+      "$type": "dimension",
+      "$description": "Page side margin and navbar top on phones (max-width 479px)."
+    },
+    "space-nav-gap": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Gap between navbar groups."
+    },
+    "space-page-md": {
+      "$value": "18px",
+      "$type": "dimension",
+      "$description": "Page side margin and navbar top on tablets (max-width 991px); menu-button side padding 19px."
+    },
+    "space-nav-top": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "Navbar offset from the top on desktop."
+    },
+    "space-pill-x": {
+      "$value": "21px",
+      "$type": "dimension",
+      "$description": "Side padding of the glass pill button."
+    },
+    "space-page": {
+      "$value": "30px",
+      "$type": "dimension",
+      "$description": "Page side margin on desktop; footer padding."
+    },
+    "space-cell-x": {
+      "$value": "60px",
+      "$type": "dimension",
+      "$description": "Side padding inside data cells."
+    },
+    "space-hero-top": {
+      "$value": "74px",
+      "$type": "dimension",
+      "$description": "Hero bento top padding (clears the 40px navbar + 20px offset + gap)."
+    },
+    "space-section": {
+      "$value": "120px",
+      "$type": "dimension",
+      "$description": "Fixed section spacer (footer margin-top in the legacy layout)."
+    }
+  },
+  "radius": {
+    "radius-chip": {
+      "$value": "3.5px",
+      "$type": "dimension",
+      "$description": "Rectangular chips of the small navbar lockup."
+    },
+    "radius-4": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Menu button, number tags, arrow chips, download-icon chip."
+    },
+    "radius-6": {
+      "$value": "6px",
+      "$type": "dimension",
+      "$description": "Fullscreen-menu rows."
+    },
+    "radius-9": {
+      "$value": "9px",
+      "$type": "dimension",
+      "$description": "Footer bento cells and outlined small buttons; phone data panels."
+    },
+    "radius-12": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "Default card: chapter tile 01, data cells, email field, footer top corners, sheet bottoms."
+    },
+    "radius-14": {
+      "$value": "14px",
+      "$type": "dimension",
+      "$description": "Section-title cells and the rectangular half of the split CTA."
+    },
+    "radius-16": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Data panels; hero sheet bottom corners."
+    },
+    "radius-20": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "Bento cell (mid right)."
+    },
+    "radius-21": {
+      "$value": "21px",
+      "$type": "dimension",
+      "$description": "Bento cell (top right small)."
+    },
+    "radius-23": {
+      "$value": "23px",
+      "$type": "dimension",
+      "$description": "Bento cell (top left)."
+    },
+    "radius-27": {
+      "$value": "27px",
+      "$type": "dimension",
+      "$description": "Bento cell (bottom right, the largest)."
+    },
+    "radius-32": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "Chapter tile variant ._03."
+    },
+    "radius-37": {
+      "$value": "37px",
+      "$type": "dimension",
+      "$description": "Chapter tiles 03 and 09."
+    },
+    "radius-40": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$description": "Mid-round bento fill (footer)."
+    },
+    "radius-50": {
+      "$value": "50px",
+      "$type": "dimension",
+      "$description": "Chapter tile 04."
+    },
+    "radius-80": {
+      "$value": "80px",
+      "$type": "dimension",
+      "$description": "Bento cells (mid right, rounded fill)."
+    },
+    "radius-90": {
+      "$value": "90px",
+      "$type": "dimension",
+      "$description": "Chapter tiles 02 and 08, outlined rounded buttons, the bento cell down-left."
+    },
+    "radius-100": {
+      "$value": "100px",
+      "$type": "dimension",
+      "$description": "Bento cell (top right wide)."
+    },
+    "radius-120": {
+      "$value": "120px",
+      "$type": "dimension",
+      "$description": "Chapter tile 06; morph cell resting radius."
+    },
+    "radius-140": {
+      "$value": "140px",
+      "$type": "dimension",
+      "$description": "Glass pill button."
+    },
+    "radius-150": {
+      "$value": "150px",
+      "$type": "dimension",
+      "$description": "Morph cell variant resting radius."
+    },
+    "radius-320": {
+      "$value": "320px",
+      "$type": "dimension",
+      "$description": "Full-round 2-column bento cell."
+    },
+    "radius-pill": {
+      "$value": "600px",
+      "$type": "dimension",
+      "$description": "The pill half of the split CTA."
+    }
+  },
+  "easing": {
+    "ease-reveal": {
+      "$value": [
+        0.047,
+        0.007,
+        0.053,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Headline lines rising into view: translateY(160%) rotate(-2deg) to 0 in duration-800, staggered by stagger-line."
+    },
+    "ease-wipe": {
+      "$value": [
+        0.719,
+        0.007,
+        0.035,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fullscreen-menu column wipe open and close, duration-1000, stagger-col."
+    },
+    "ease-roll": {
+      "$value": [
+        0.52,
+        0.001,
+        0.058,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Menu-row text roll on hover, duration-600 in and duration-500 out, stagger-col between words."
+    },
+    "ease-tile-in": {
+      "$value": [
+        0.07,
+        0.007,
+        0.035,
+        0.989
+      ],
+      "$type": "cubicBezier",
+      "$description": "Chapter-tile hover in: title rises from 100% in duration-600, arrow drops from -140% in duration-800 after 100ms."
+    },
+    "ease-tile-out": {
+      "$value": [
+        0.041,
+        0.013,
+        0.129,
+        1.001
+      ],
+      "$type": "cubicBezier",
+      "$description": "Chapter-tile hover out: title sinks to 100% in duration-300."
+    },
+    "ease-arrow-out": {
+      "$value": [
+        0.766,
+        0.001,
+        0.585,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Chapter-tile hover out: arrow lifts back to -140% in duration-600."
+    },
+    "ease-cta": {
+      "$value": [
+        0.053,
+        0.001,
+        0.07,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Split-CTA grow and shrink (both halves to 36vw x 14vw), duration-500."
+    },
+    "ease-cta-icon": {
+      "$value": [
+        0.053,
+        0.001,
+        0.006,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Split-CTA download icon sliding in from -100% x, duration-600."
+    },
+    "ease-cta-text-out": {
+      "$value": [
+        0.292,
+        0.007,
+        0.041,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Split-CTA icon leaving on hover out, duration-500."
+    },
+    "ease-morph": {
+      "$value": [
+        0.058,
+        0.001,
+        0.023,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Morph cell radius 120/150px to 12px on hover, duration-400 (CSS transition: all)."
+    },
+    "ease-link": {
+      "$value": [
+        0.076,
+        0.012,
+        0.047,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Footer links, duration-400 (CSS transition: all)."
+    },
+    "ease-lockup": {
+      "$value": [
+        0.754,
+        0.007,
+        0.094,
+        0.989
+      ],
+      "$type": "cubicBezier",
+      "$description": "Page load: lockup chips widen from 12vw to their widths in duration-1100 after 1000ms. Phone: ease-lockup-phone in duration-1000."
+    },
+    "ease-lockup-phone": {
+      "$value": [
+        0.684,
+        0.007,
+        0.199,
+        1.001
+      ],
+      "$type": "cubicBezier",
+      "$description": "Page load on phones: lockup chips widen from 22vw x 14vw."
+    },
+    "ease-bento": {
+      "$value": [
+        0.088,
+        0.007,
+        0.035,
+        1.001
+      ],
+      "$type": "cubicBezier",
+      "$description": "Page load: the hero bento scales 0.85 to 1 in duration-1600 after 400ms (0.8 on phones)."
+    },
+    "ease-fade-late": {
+      "$value": [
+        0.988,
+        0.013,
+        0.667,
+        0.521
+      ],
+      "$type": "cubicBezier",
+      "$description": "Page load: the hero corner meta fades in late (duration-600 at 1700ms)."
+    },
+    "ease-rise-phone": {
+      "$value": [
+        0.023,
+        -0.005,
+        0.018,
+        0.995
+      ],
+      "$type": "cubicBezier",
+      "$description": "Phone: chapter content rises 40% / 16% to 0 in duration-1000 / duration-800."
+    },
+    "ease-burger": {
+      "$value": "ease-in-out",
+      "$type": "other",
+      "$description": "Burger icon morphing to a cross (Lottie), duration-1000 open, duration-800 close."
+    },
+    "ease-linear": {
+      "$value": "linear",
+      "$type": "other",
+      "$description": "Every opacity and colour change in the source (Webflow IX2 default): duration-100 to duration-500."
+    }
+  },
+  "duration": {
+    "duration-50": {
+      "$value": "50ms",
+      "$type": "duration",
+      "$description": "Split-CTA icon fade out."
+    },
+    "duration-100": {
+      "$value": "100ms",
+      "$type": "duration",
+      "$description": "Fast fades: menu-row fill appearing, tile background leaving."
+    },
+    "duration-150": {
+      "$value": "150ms",
+      "$type": "duration",
+      "$description": "Split-CTA icon fade in (after 160ms)."
+    },
+    "duration-200": {
+      "$value": "200ms",
+      "$type": "duration",
+      "$description": "Colour swaps (CTA blue to ink, menu text), CSS opacity transitions, hover fills."
+    },
+    "duration-300": {
+      "$value": "300ms",
+      "$type": "duration",
+      "$description": "Tile title out, arrow chip fade in."
+    },
+    "duration-400": {
+      "$value": "400ms",
+      "$type": "duration",
+      "$description": "Morph cell radius, footer links, menu items fading in, navbar fade."
+    },
+    "duration-500": {
+      "$value": "500ms",
+      "$type": "duration",
+      "$description": "Base IX2 step: page-load fades, CTA resize."
+    },
+    "duration-600": {
+      "$value": "600ms",
+      "$type": "duration",
+      "$description": "Tile title in, menu roll, CTA icon slide."
+    },
+    "duration-800": {
+      "$value": "800ms",
+      "$type": "duration",
+      "$description": "Headline line reveal, tile arrow in, bento fade."
+    },
+    "duration-1000": {
+      "$value": "1000ms",
+      "$type": "duration",
+      "$description": "Menu wipe, burger morph."
+    },
+    "duration-1100": {
+      "$value": "1100ms",
+      "$type": "duration",
+      "$description": "Lockup chip widening on load."
+    },
+    "duration-1600": {
+      "$value": "1600ms",
+      "$type": "duration",
+      "$description": "Hero bento scale-in on load."
+    },
+    "duration-2000": {
+      "$value": "2000ms",
+      "$type": "duration",
+      "$description": "Chart (Lottie) play-through when a data panel scrolls into view (1800ms for one)."
+    }
+  },
+  "delay": {
+    "stagger-col": {
+      "$value": "30ms",
+      "$type": "duration",
+      "$description": "Between neighbouring menu columns and between rolling words."
+    },
+    "stagger-line": {
+      "$value": "100ms",
+      "$type": "duration",
+      "$description": "Between headline lines (line 2 at 100ms, line 3 at 200ms)."
+    },
+    "delay-arrow": {
+      "$value": "100ms",
+      "$type": "duration",
+      "$description": "Tile arrow start after the title."
+    },
+    "delay-lockup": {
+      "$value": "1000ms",
+      "$type": "duration",
+      "$description": "Lockup chips start widening."
+    },
+    "delay-nav": {
+      "$value": "2200ms",
+      "$type": "duration",
+      "$description": "Navbar lockup and buttons fade in after the hero intro."
+    },
+    "delay-menu-items": {
+      "$value": "600ms",
+      "$type": "duration",
+      "$description": "First menu row fades in; next rows at 700, 800, 900ms."
+    }
+  },
+  "blur": {
+    "blur-glass": {
+      "$value": "blur(9px)",
+      "$type": "other",
+      "$description": "backdrop-filter of glass chips and buttons."
+    },
+    "blur-glass-light": {
+      "$value": "blur(6px)",
+      "$type": "other",
+      "$description": "backdrop-filter of glass buttons on paper."
+    },
+    "blur-glass-chip": {
+      "$value": "blur(4px)",
+      "$type": "other",
+      "$description": "backdrop-filter of the large hero lockup chips."
+    },
+    "blur-load": {
+      "$value": "blur(5px)",
+      "$type": "other",
+      "$description": "Hero words start at this blur and opacity 0 on page load."
+    },
+    "blur-headline": {
+      "$value": "blur(14px)",
+      "$type": "other",
+      "$description": "Scroll-linked: display-xl blurred at 9% scroll progress, sharp at 24%."
+    },
+    "blur-quote": {
+      "$value": "blur(8px)",
+      "$type": "other",
+      "$description": "Scroll-linked: quotes blurred and at 0.4 opacity on entry, sharp at 32%."
+    }
+  },
+  "breakpoint": {
+    "bp-tablet": {
+      "$value": "991px",
+      "$type": "dimension",
+      "$description": "max-width: 991px. Margins 18px, copy switches to fixed px, data panels turn sticky (top 200px)."
+    },
+    "bp-landscape": {
+      "$value": "767px",
+      "$type": "dimension",
+      "$description": "max-width: 767px. Landscape phone tweaks."
+    },
+    "bp-phone": {
+      "$value": "479px",
+      "$type": "dimension",
+      "$description": "max-width: 479px. Margins 14px, bento hero hidden, chapter tiles to a 2+1 grid, headings in svw."
+    }
+  },
+  "fluid": {
+    "vw-display-xl": {
+      "$value": "9vw",
+      "$type": "other",
+      "$description": "display-xl size; line height 7.2vw."
+    },
+    "vw-heading-xl": {
+      "$value": "5.8vw",
+      "$type": "other",
+      "$description": "heading-xl size; line height 4.4vw."
+    },
+    "vw-menu-item": {
+      "$value": "5.5vw",
+      "$type": "other",
+      "$description": "menu-item size; line height 4.8vw."
+    },
+    "vw-lockup": {
+      "$value": "4.8vw",
+      "$type": "other",
+      "$description": "lockup size; line height 3.8vw."
+    },
+    "vw-heading-l": {
+      "$value": "4vw",
+      "$type": "other",
+      "$description": "heading-l size; line height 3.5vw."
+    },
+    "vw-numeral-xl": {
+      "$value": "3.8vw",
+      "$type": "other",
+      "$description": "numeral-xl size; line height 3.5vw."
+    },
+    "vw-quote": {
+      "$value": "3.3vw",
+      "$type": "other",
+      "$description": "quote size; line height 3.8vw."
+    },
+    "vw-cta": {
+      "$value": "2.4vw",
+      "$type": "other",
+      "$description": "cta size; line height 2vw."
+    },
+    "vw-numeral-tag": {
+      "$value": "2vw",
+      "$type": "other",
+      "$description": "numeral-tag size; line height 2.4vw."
+    },
+    "vw-heading-s": {
+      "$value": "1.8vw",
+      "$type": "other",
+      "$description": "heading-s size and line height."
+    },
+    "vw-lead": {
+      "$value": "1.6vw",
+      "$type": "other",
+      "$description": "lead size; line height 2.2vw."
+    },
+    "vw-tile-title": {
+      "$value": "1.4vw",
+      "$type": "other",
+      "$description": "tile-title size; line height 1.32vw."
+    },
+    "vw-credit": {
+      "$value": "1.3vw",
+      "$type": "other",
+      "$description": "credit size; line height 1.8vw."
+    },
+    "vw-body-s": {
+      "$value": "1.05vw",
+      "$type": "other",
+      "$description": "body-s size; line height 1.55vw."
+    },
+    "vw-copy": {
+      "$value": "0.98vw",
+      "$type": "other",
+      "$description": "copy size; line height 1.5vw."
+    },
+    "vw-sub": {
+      "$value": "0.8vw",
+      "$type": "other",
+      "$description": "sub size; line height 1.1vw."
+    },
+    "vw-pad-tile": {
+      "$value": "3.8vw",
+      "$type": "other",
+      "$description": "Chapter-tile padding (2.8vw for the ._01 variant)."
+    },
+    "vw-pad-text": {
+      "$value": "2.6vw",
+      "$type": "other",
+      "$description": "Text-cell padding inside the intro bento."
+    },
+    "vw-gap-copy": {
+      "$value": "3vw",
+      "$type": "other",
+      "$description": "Row gap between sub-headline and copy."
+    },
+    "vw-gap-section": {
+      "$value": "4vw",
+      "$type": "other",
+      "$description": "Row gap inside section headers."
+    },
+    "vw-section-y": {
+      "$value": "11vw",
+      "$type": "other",
+      "$description": "Vertical padding of blue sheet sections."
+    },
+    "vw-spacer-l": {
+      "$value": "17vw",
+      "$type": "other",
+      "$description": "Large spacer between chapters."
+    },
+    "vw-spacer-m": {
+      "$value": "10.4vw",
+      "$type": "other",
+      "$description": "Medium spacer between chapters."
+    },
+    "vw-quote-y": {
+      "$value": "7vw",
+      "$type": "other",
+      "$description": "Quote block vertical padding (sides 15vw, 12vw long, 22vw short)."
+    },
+    "vw-tile-row": {
+      "$value": "16.4vw",
+      "$type": "other",
+      "$description": "Height of a chapter-tile row (19vw tablet)."
+    },
+    "vw-cell-h": {
+      "$value": "7vw",
+      "$type": "other",
+      "$description": "Height of section-title cells and lockup chips."
+    }
+  },
+  "zIndex": {
+    "z-nav": {
+      "$value": 7,
+      "$type": "number",
+      "$description": "Fixed navbar on dark grounds (6 for the light navbar)."
+    },
+    "z-menu": {
+      "$value": 5,
+      "$type": "number",
+      "$description": "Fullscreen menu."
+    },
+    "z-sheet-content": {
+      "$value": 4,
+      "$type": "number",
+      "$description": "Content inside the hero sheet."
+    },
+    "z-sheet": {
+      "$value": 2,
+      "$type": "number",
+      "$description": "Hero sheet and footer, stacked over the page."
+    },
+    "z-section": {
+      "$value": 1,
+      "$type": "number",
+      "$description": "Blue sections with rounded bottoms that overlap the next section."
+    }
+  },
+  "fontFamily": {
+    "display": {
+      "$value": "\"Instrument Sans Condensed\", \"Archivo Narrow\", \"Arial Narrow\", sans-serif",
+      "$type": "fontFamily",
+      "$description": ""
+    },
+    "text": {
+      "$value": "\"Instrument Sans Text\", \"Instrument Sans\", system-ui, sans-serif",
+      "$type": "fontFamily",
+      "$description": ""
+    },
+    "var": {
+      "$value": "\"Instrument Sans\", system-ui, sans-serif",
+      "$type": "fontFamily",
+      "$description": ""
+    },
+    "serif": {
+      "$value": "\"Instrument Serif\", \"Times New Roman\", serif",
+      "$type": "fontFamily",
+      "$description": ""
+    },
+    "mono": {
+      "$value": "\"Space Mono\", ui-monospace, Menlo, monospace",
+      "$type": "fontFamily",
+      "$description": ""
+    }
+  },
+  "typography": {
+    "display-xl": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "129.6px",
+        "lineHeight": "103.68px",
+        "fontWeight": 650,
+        "letterSpacing": "-0.04em"
+      },
+      "$type": "typography",
+      "$description": "9vw / 7.2vw, wght 650. One per page: the section opener. Tablet 11vw/9vw, phone 18svw/15vw wght 690. Class .ds-display-xl."
+    },
+    "heading-xl": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "83.52px",
+        "lineHeight": "63.36px",
+        "fontWeight": 680,
+        "letterSpacing": "-1.44px"
+      },
+      "$type": "typography",
+      "$description": "5.8vw / 4.4vw, wght 680, -0.09rem. Chapter headings, two lines, beside a number tag. Phone 11svw/9svw wght 700."
+    },
+    "menu-item": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "79.2px",
+        "lineHeight": "69.12px",
+        "fontWeight": 630,
+        "letterSpacing": "-0.01em"
+      },
+      "$type": "typography",
+      "$description": "5.5vw / 4.8vw, wght 630. Fullscreen-menu rows, white on night."
+    },
+    "lockup": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "69.12px",
+        "lineHeight": "54.72px",
+        "fontWeight": 625,
+        "letterSpacing": "-0.64px"
+      },
+      "$type": "typography",
+      "$description": "4.8vw / 3.8vw, wght 625, -0.04rem. Sans words in the chip lockup. Phone 7.5vw wght 620."
+    },
+    "heading-l": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "57.6px",
+        "lineHeight": "50.4px",
+        "fontWeight": 625,
+        "letterSpacing": "-1.44px"
+      },
+      "$type": "typography",
+      "$description": "4vw / 3.5vw, wght 625. Section titles on blue (white)."
+    },
+    "cta": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "34.56px",
+        "lineHeight": "28.8px",
+        "fontWeight": 560,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "2.4vw / 2vw, wght 560 (600 for the email field). Split CTA and email field."
+    },
+    "heading-s": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "25.92px",
+        "lineHeight": "25.92px",
+        "fontWeight": 650,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "1.8vw / 1.8vw, wght 650. Sub-headline above key-finding copy. Phone 6.4vw."
+    },
+    "lockup-small": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "21px",
+        "lineHeight": "17px",
+        "fontWeight": 570,
+        "letterSpacing": "-0.16px"
+      },
+      "$type": "typography",
+      "$description": "Fixed 21/17, wght 570. Sans words in the navbar lockup."
+    },
+    "tile-title": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "20.16px",
+        "lineHeight": "19.008px",
+        "fontWeight": 600,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "1.4vw / 1.32vw, wght 600 at wdth 80 (components use the full variable face). Chapter-tile titles."
+    },
+    "about-button": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "17.28px",
+        "lineHeight": "18px",
+        "fontWeight": 560,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "1.2vw, wght 560. Outlined footer button label."
+    },
+    "button": {
+      "$value": {
+        "fontFamily": "{fontFamily.display}",
+        "fontSize": "16px",
+        "lineHeight": "15px",
+        "fontWeight": 580,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "Fixed 16/15, wght 580. Glass pill button in the navbar."
+    },
+    "lead": {
+      "$value": {
+        "fontFamily": "{fontFamily.text}",
+        "fontSize": "23.04px",
+        "lineHeight": "31.68px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.432px"
+      },
+      "$type": "typography",
+      "$description": "1.6vw / 2.2vw, -0.03vw. Introduction copy, white on blue."
+    },
+    "body-s": {
+      "$value": {
+        "fontFamily": "{fontFamily.text}",
+        "fontSize": "15.12px",
+        "lineHeight": "22.32px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.144px"
+      },
+      "$type": "typography",
+      "$description": "1.05vw / 1.55vw, -0.01vw. Methodology and two-column copy on blue. Tablet 1.4vw/2vw."
+    },
+    "copy": {
+      "$value": {
+        "fontFamily": "{fontFamily.text}",
+        "fontSize": "14.112px",
+        "lineHeight": "21.6px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.02em"
+      },
+      "$type": "typography",
+      "$description": "0.98vw / 1.5vw, -0.02em, copy-grey on paper. Tablet 12/15px, phone 14/20px."
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{fontFamily.text}",
+        "fontSize": "12.96px",
+        "lineHeight": "20.16px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.144px"
+      },
+      "$type": "typography",
+      "$description": "0.9vw / 1.4vw. Footer thanks copy, white on ink."
+    },
+    "numeral-xl": {
+      "$value": {
+        "fontFamily": "{fontFamily.serif}",
+        "fontSize": "54.72px",
+        "lineHeight": "50.4px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "3.8vw / 3.5vw. Chapter-tile numerals. Phone 46/36px."
+    },
+    "quote": {
+      "$value": {
+        "fontFamily": "{fontFamily.serif}",
+        "fontSize": "47.52px",
+        "lineHeight": "54.72px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.02em"
+      },
+      "$type": "typography",
+      "$description": "3.3vw / 3.8vw, centred. Pull quotes."
+    },
+    "numeral-tag": {
+      "$value": {
+        "fontFamily": "{fontFamily.serif}",
+        "fontSize": "28.8px",
+        "lineHeight": "34.56px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "2vw / 2.4vw. Number inside a coloured chapter tag. Phone 5.4vw."
+    },
+    "credit": {
+      "$value": {
+        "fontFamily": "{fontFamily.serif}",
+        "fontSize": "18.72px",
+        "lineHeight": "25.92px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "1.3vw / 1.8vw. Names in the footer credits."
+    },
+    "lockup-serif": {
+      "$value": {
+        "fontFamily": "{fontFamily.serif}",
+        "fontSize": "69.12px",
+        "lineHeight": "54.72px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "4.8vw / 3.8vw, uppercase. The serif word inside the pill chip of the lockup; 21/18px in the navbar."
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "13px",
+        "lineHeight": "12px",
+        "fontWeight": 400,
+        "letterSpacing": "0.39px"
+      },
+      "$type": "typography",
+      "$description": "Section-title cells on blue, tracking 0.03em."
+    },
+    "label-s": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "12px",
+        "lineHeight": "14px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "Data-cell captions on blue."
+    },
+    "index": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "11px",
+        "lineHeight": "28px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "Bracketed indices above quotes and in the menu."
+    },
+    "meta": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "11px",
+        "lineHeight": "10px",
+        "fontWeight": 400,
+        "letterSpacing": "0.22px"
+      },
+      "$type": "typography",
+      "$description": "Corner meta in the hero; menu row years. Tracking 0.02em."
+    },
+    "sub": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "11.52px",
+        "lineHeight": "15.84px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "0.8vw / 1.1vw, sub-ink, centred under display-xl."
+    },
+    "micro": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "9px",
+        "lineHeight": "10px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "Footer small buttons and copyright."
+    },
+    "credit-title": {
+      "$value": {
+        "fontFamily": "{fontFamily.mono}",
+        "fontSize": "8.64px",
+        "lineHeight": "17.28px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$type": "typography",
+      "$description": "0.6vw / 1.2vw, white-40. Footer credit role titles."
+    }
+  }
+}
