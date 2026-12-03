@@ -12,3 +12,5 @@ The source's UI glyphs, copied from its inline SVG. All draw in `currentColor`, 
 | `chevron-down.svg` | 20 x 20 | The disclaimer toggle on phones. |
 
 Not included: the AngelList wordmark and the Facebook, LinkedIn and X logos in the footer (trademarks). Use your own mark, and put social icons inside the same 38px brackets.
+
+Shown as `<img>` they draw in black; inline the SVG so `currentColor` picks up the section accent (coral #fb8569, lavender #9b99ff or lime #f4fcc0).
