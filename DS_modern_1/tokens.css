@@ -1,0 +1,201 @@
+/* DS_modern_1 - CSS custom properties. Source: heronaiapp.com (extracted 2026-12-02). */
+/* Fonts: Geist Mono is the source face (SIL OFL). Geist stands in for BT Grotesk; if you hold a BT Grotesk licence, also load fonts/licensed/licensed.css. */
+
+@font-face{font-family:"Geist";src:url(fonts/Geist-Variable.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/GeistMono-Variable.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root {
+  /* color */
+  --brand: #fa3600;
+  --brand-alt: #f15534;
+  --primary: #282828;
+  --tertiary: #282828b8;
+  --secondary: #414140;
+  --granite: #626260;
+  --surface: #72726f;
+  --border: #b3b3af;
+  --disable: #b4b4b0;
+  --line-anim: #c0c5c4;
+  --cursor-line: #e0e0da;
+  --paper: #f5f5ef;
+  --paper-exit: #f5f5ed;
+  --tick: #d9d9d9;
+  --selection: #e15c46;
+  --cursor-dot: #dd6013;
+  --white: #ffffff;
+  --black: #000000;
+  --bg-paper: url(assets/Textures/paper-tile.png);
+  --bg-grid: url(assets/Textures/corner-frame.svg);
+  /* font families */
+  --font-sans: "BT Grotesk", "Geist", Arial, sans-serif;
+  --font-mono: "Geistmono", "Geist Mono", ui-monospace, monospace;
+  /* spacing (px at 1728 in the name; fluid value) */
+  --space-2: calc(0.2 * var(--u));
+  --space-4: calc(0.4 * var(--u));
+  --space-6: calc(0.6 * var(--u));
+  --space-8: calc(0.8 * var(--u));
+  --space-10: calc(1 * var(--u));
+  --space-12: calc(1.2 * var(--u));
+  --space-15: calc(1.5 * var(--u));
+  --space-16: calc(1.6 * var(--u));
+  --space-20: calc(2 * var(--u));
+  --space-24: calc(2.4 * var(--u));
+  --space-32: calc(3.2 * var(--u));
+  --space-40: calc(4 * var(--u));
+  --space-48: calc(4.8 * var(--u));
+  --space-64: calc(6.4 * var(--u));
+  --space-80: calc(8 * var(--u));
+  --space-120: calc(12 * var(--u));
+  /* layout */
+  --u: 0.5787037037vw;
+  --design-width: 1728;
+  --design-width-tablet: 834;
+  --design-width-mobile: 393;
+  --grid-columns: 12;
+  --grid-columns-mobile: 4;
+  --grid-gap: calc(2 * var(--u));
+  --grid-gap-mobile: calc(1.6 * var(--u));
+  --page-inset: calc(0.8 * var(--u));
+  --header-height: calc(4.4 * var(--u));
+  --padding-hero: calc(6.4 * var(--u));
+  --max-screen-height: calc(100dvh - 1.6 * var(--u));
+  --header-cta-width: calc(20 * var(--u));
+  --control-size: calc(4.8 * var(--u));
+  --paper-tile: 124px;
+  --grid-tile: calc(6.4 * var(--u));
+  /* radius */
+  --radius-0: 0;
+  --radius-round: 50%;
+  /* border */
+  --border-hairline: max(1px, calc(0.1 * var(--u)));
+  --border-line: max(1px, calc(0.1 * var(--u))) solid #b3b3af;
+  --border-line-ink: max(1px, calc(0.1 * var(--u))) solid #282828;
+  --border-line-brand: max(1px, calc(0.1 * var(--u))) solid #fa3600;
+  --border-line-heavy: max(1.5px, calc(0.15 * var(--u))) solid #282828;
+  --dash: 1 3 10 3;
+  --dash-illustration: 0.93 2.8 9.35 2.8;
+  --dash-network: 4 4;
+  /* shadow */
+  --shadow-soft: calc(0.6 * var(--u)) calc(0.6 * var(--u)) 0 #0000000f;
+  --shadow-soft-s: calc(0.4 * var(--u)) calc(0.4 * var(--u)) 0 #0000000f;
+  --shadow-bar: 0 calc(0.8 * var(--u)) 0 calc(-0.2 * var(--u)) #000;
+  --shadow-block: 0 calc(0.8 * var(--u)) 0 #000;
+  --shadow-block-s: 0 calc(0.6 * var(--u)) 0 #000;
+  /* easing: GSAP curves as exact linear(); *-bezier is the nearest cubic-bezier. CSS curves verbatim from the source. */
+  --ease-power1-out: linear(0, 0.2344 12.5%, 0.4375 25%, 0.6094 37.5%, 0.75 50%, 0.8594 62.5%, 0.9375 75%, 0.9844 87.5%, 1);
+  --ease-power1-out-bezier: cubic-bezier(0.5, 1, 0.89, 1);
+  --ease-power1-in: linear(0, 0.0156 12.5%, 0.0625 25%, 0.1406 37.5%, 0.25 50%, 0.3906 62.5%, 0.5625 75%, 0.7656 87.5%, 1);
+  --ease-power1-in-bezier: cubic-bezier(0.11, 0, 0.5, 0);
+  --ease-power2-out: linear(0, 0.1553 5.47%, 0.2935 10.94%, 0.4159 16.41%, 0.5232 21.88%, 0.6165 27.34%, 0.6967 32.81%, 0.7649 38.28%, 0.822 43.75%, 0.8743 49.9%, 0.9151 56.05%, 0.9683 68.36%, 0.9944 82.2%, 1);
+  --ease-power2-out-bezier: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-power3-out: linear(0, 0.1542 4.1%, 0.2899 8.2%, 0.4086 12.3%, 0.5117 16.41%, 0.6237 21.68%, 0.7153 26.95%, 0.789 32.23%, 0.8474 37.5%, 0.8916 42.63%, 0.9255 47.75%, 0.9566 54.35%, 0.9767 60.94%, 0.9964 75.59%, 1);
+  --ease-power3-out-bezier: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-expo-out: linear(0, 0.1528 2.39%, 0.2823 4.79%, 0.4201 7.86%, 0.5315 10.94%, 0.6214 14.01%, 0.6941 17.09%, 0.7675 21.04%, 0.8232 25%, 0.8761 30.13%, 0.9132 35.25%, 0.9652 48.44%, 0.9909 67.77%, 1);
+  --ease-expo-out-bezier: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-circ-in: linear(0, 0.0189 19.34%, 0.0778 38.67%, 0.1565 53.71%, 0.2738 68.75%, 0.4267 81.93%, 0.5195 87.7%, 0.6125 92.19%, 0.7029 95.48%, 0.8033 98.05%, 0.9013 99.51%, 0.9506 99.88%, 0.9753 99.97%, 1);
+  --ease-circ-in-bezier: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-ui: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-roll: cubic-bezier(0.625, 0.05, 0, 1);
+  --ease-draw: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-open: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-close: cubic-bezier(0.64, 0, 0.78, 0);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-border: cubic-bezier(0.5, 0.5, 1, 1);
+  --ease-css: ease;
+  --ease-none: linear;
+  /* duration */
+  --duration-150: 150ms;
+  --duration-200: 200ms;
+  --duration-250: 250ms;
+  --duration-300: 300ms;
+  --duration-350: 350ms;
+  --duration-400: 400ms;
+  --duration-480: 480ms;
+  --duration-500: 500ms;
+  --duration-580: 580ms;
+  --duration-600: 600ms;
+  --duration-700: 700ms;
+  --duration-800: 800ms;
+  --duration-1000: 1000ms;
+  --duration-1200: 1200ms;
+  --duration-1500: 1500ms;
+  --duration-1600: 1600ms;
+  --duration-why-cycle: 5000ms;
+  --duration-marquee: 30000ms;
+  /* delay / stagger */
+  --stagger-word: 20ms;
+  --stagger-char-scrub: 30ms;
+  --offset-group: 100ms;
+  --stagger-point: 60ms;
+  --stagger-network-line: 30ms;
+  --stagger-box: 400ms;
+  --stagger-dot: 200ms;
+  /* reveal */
+  --rise-word: 100%;
+  --rise-fade: 32px;
+  --image-scale-from: 1.3;
+  --header-hide: -101%;
+  --roll: 100%;
+  --fill-slide: 102%;
+  /* scroll triggers (strings for the runtime) */
+  --trigger-section: "top bottom+=50%";
+  --trigger-text: "top+=45% bottom";
+  --trigger-scrub-start: "center bottom+=10%";
+  --trigger-scrub-end: "center top+=40%";
+  /* effects */
+  --pixel-frames: 20;
+  --pixel-steps: 19;
+  --pixel-mask-size: 2000% 100%;
+  --dash-flow-step: -15.88;
+  --network-dash-step: -8;
+  --image-filter: saturate(0);
+  --cursor-line-opacity: 0.2;
+  --fade-loop-from: 0.7;
+  /* breakpoint (reference only; use in @media literally, max-width) */
+  --bp-tablet: 991px;
+  --bp-mobile: 767px;
+  --bp-small: 479px;
+  /* z-index */
+  --z-cursor: 1000;
+  --z-transition: 999;
+  --z-header: 100;
+  --z-line: 2;
+  /* scroll */
+  --scroll-lerp: 0.1;
+  --scroll-wheel: 1;
+}
+@media (max-width: 991px){:root{--u:1.1990407674vw}}
+@media (max-width: 767px){:root{--u:2.5445292621vw;--grid-columns:4;--grid-gap:var(--grid-gap-mobile)}}
+
+/* type styles: fluid, with the source's tablet and mobile steps. Headings are uppercase. */
+.h1{font-family:var(--font-sans);font-size:calc(5.6 * var(--u));line-height:1;font-weight:700;letter-spacing:-0.02em;text-transform:uppercase;}
+.h2{font-family:var(--font-sans);font-size:calc(4.8 * var(--u));line-height:1;font-weight:600;letter-spacing:-0.02em;text-transform:uppercase;}
+.h3{font-family:var(--font-sans);font-size:calc(4 * var(--u));line-height:1;font-weight:600;letter-spacing:-0.02em;text-transform:uppercase;}
+.h4{font-family:var(--font-sans);font-size:calc(3.2 * var(--u));line-height:1;font-weight:600;letter-spacing:-0.02em;text-transform:uppercase;}
+.h5{font-family:var(--font-sans);font-size:calc(2.8 * var(--u));line-height:1;font-weight:600;letter-spacing:-0.02em;text-transform:uppercase;}
+.h6{font-family:var(--font-sans);font-size:calc(2.4 * var(--u));line-height:1.1;font-weight:700;letter-spacing:-0.02em;text-transform:uppercase;}
+.txt-32{font-family:var(--font-sans);font-size:calc(3.2 * var(--u));line-height:1.1;font-weight:500;letter-spacing:-0.02em;}
+.txt-24{font-family:var(--font-sans);font-size:calc(2.4 * var(--u));line-height:1.3;font-weight:500;letter-spacing:-0.02em;}
+.txt-20{font-family:var(--font-sans);font-size:calc(2 * var(--u));line-height:1.2;font-weight:500;letter-spacing:-0.02em;}
+.txt-18{font-family:var(--font-sans);font-size:calc(1.8 * var(--u));line-height:1.3;font-weight:500;letter-spacing:-0.02em;}
+.body{font-family:var(--font-sans);font-size:calc(1.6 * var(--u));line-height:1.3;font-weight:500;letter-spacing:-0.02em;}
+.txt-14{font-family:var(--font-sans);font-size:calc(1.4 * var(--u));line-height:1.4;font-weight:500;letter-spacing:-0.02em;}
+.txt-12{font-family:var(--font-sans);font-size:calc(1.2 * var(--u));line-height:1.3;font-weight:500;letter-spacing:-0.02em;}
+.mono-14{font-family:var(--font-mono);font-size:calc(1.4 * var(--u));line-height:1.1;font-weight:500;letter-spacing:0;text-transform:uppercase;}
+.mono-12{font-family:var(--font-mono);font-size:calc(1.2 * var(--u));line-height:1.3;font-weight:500;letter-spacing:0;text-transform:uppercase;}
+.mono-10{font-family:var(--font-mono);font-size:calc(1 * var(--u));line-height:1.3;font-weight:500;letter-spacing:0;text-transform:uppercase;}
+@media (max-width:991px){.h1{font-size:calc(7.2 * var(--u));line-height:1}}
+@media (max-width:991px){.h3{font-size:calc(3.2 * var(--u));line-height:1}}
+@media (max-width:991px){.h6{font-size:calc(2.4 * var(--u));line-height:1.2}}
+@media (max-width:991px){.txt-24{font-size:calc(2 * var(--u));line-height:1.3}}
+@media (max-width:767px){.h1{font-size:calc(4 * var(--u));line-height:1}}
+@media (max-width:767px){.h2{font-size:calc(3.2 * var(--u));line-height:1}}
+@media (max-width:767px){.h3{font-size:calc(2.4 * var(--u));line-height:1.1}}
+@media (max-width:767px){.h4{font-size:calc(2 * var(--u));line-height:1.2}}
+@media (max-width:767px){.h5{font-size:calc(1.8 * var(--u));line-height:1.1}}
+@media (max-width:767px){.h6{font-size:calc(1.8 * var(--u));line-height:1.1}}
+@media (max-width:767px){.txt-32{font-size:calc(2 * var(--u));line-height:1.1}}
+@media (max-width:767px){.txt-20{font-size:calc(1.8 * var(--u));line-height:1.2}}
+@media (max-width:767px){.txt-18{font-size:calc(1.8 * var(--u));line-height:1.2}}
+@media (max-width:767px){.mono-10{font-size:calc(0.8 * var(--u));line-height:1.3}}
+::selection{background:var(--selection);color:#fff}

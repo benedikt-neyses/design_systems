@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" class="automation-svg">
+<defs>
+<!-- Dashed line reveal mask -->
+<mask id="automation-dash-mask" maskUnits="userSpaceOnUse" x="20" y="25" width="160" height="140">
+<path class="automation-mask-draw" d="
+M170.702 154.097L99.9215 113.508
+M29.5215 154.097L99.9215 113.508
+M99.9215 113.508V32.7083
+M122.395 45.9027L99.9215 32.7083L77.5343 45.9027
+" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+</mask>
+</defs>
+<!-- Dashed connections -->
+<path class="automation-dash" d="
+M170.702 154.097L99.9215 113.508
+M29.5215 154.097L99.9215 113.508
+M99.9215 113.508V32.7083
+M122.395 45.9027L99.9215 32.7083L77.5343 45.9027
+" stroke="#B3B3AF" stroke-dasharray="0.93 2.8 9.35 2.8" mask="url(#automation-dash-mask)"></path>
+<!-- Top circle -->
+<ellipse class="automation-draw automation-circle" cx="100" cy="32" rx="27.25" ry="26.25" stroke="currentColor" stroke-width="1.5"></ellipse>
+<!-- Left top edge -->
+<path class="automation-draw automation-left-top" d="M77.083 45.9028L29.5215 73.3805" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Left vertical edge -->
+<path class="automation-draw automation-left-side" d="M29.5215 73.3805V154.636" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Left bottom edge -->
+<path class="automation-draw automation-left-bottom" d="M29.5215 154.636L99.9215 195" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Right top edge -->
+<path class="automation-draw automation-right-top" d="M122.883 45.9028L170.702 73.3805" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Right vertical edge -->
+<path class="automation-draw automation-right-side" d="M170.702 73.3805V154.636" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Right bottom edge -->
+<path class="automation-draw automation-right-bottom" d="M170.702 154.636L99.9215 195" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Top left diagonal -->
+<path class="automation-draw automation-box-top-left" d="M99.9215 114.273L29.5215 73.3805" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Top right diagonal -->
+<path class="automation-draw automation-box-top-right" d="M99.9215 114.273L170.702 73.3805" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Center vertical line -->
+<path class="automation-draw automation-center-line" d="M99.9215 114.273V195" stroke="currentColor" stroke-width="1.5"></path>
+</svg>

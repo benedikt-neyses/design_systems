@@ -1,0 +1,27 @@
+<!-- @dsCard group="Actions" height=220 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Input</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite);margin:0}
+.pv-k{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite)}
+.iw{display:grid;grid-template-columns:1fr 1fr;gap:calc(4.8*var(--u));padding:calc(6.4*var(--u)) calc(4.8*var(--u))}.iw>div{display:grid;gap:calc(1.2*var(--u));align-content:start}
+</style>
+</head>
+<body class="m1-root">
+<div class="iw">
+<div><span class="pv-k">rest · hover · focus</span><form class="m1-input" onsubmit="return false"><input class="m1-input__field" type="email" placeholder="Enter your email" aria-label="Email"><button class="m1-input__submit" aria-label="Subscribe"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.002 10L12.4629 15.0234L11.2871 13.7266L14.4316 10.875H2V9.125H14.4316L11.2871 6.27344L12.4629 4.97656L18.002 10Z" fill="currentColor"></path>
+</svg></button></form></div>
+<div><span class="pv-k">error</span><form class="m1-input is-error" onsubmit="return false"><input class="m1-input__field" type="email" value="name@" aria-label="Email" aria-invalid="true"><button class="m1-input__submit" aria-label="Subscribe"><svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.002 10L12.4629 15.0234L11.2871 13.7266L14.4316 10.875H2V9.125H14.4316L11.2871 6.27344L12.4629 4.97656L18.002 10Z" fill="currentColor"></path>
+</svg></button></form><p class="m1-input__msg">Enter a valid email address</p></div>
+</div>
+<script>
+
+</script>
+</body>
+</html>

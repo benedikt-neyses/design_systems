@@ -1,0 +1,63 @@
+<!-- @dsCard group="Foundations" height=440 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lines</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0}
+.pv-note{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite);margin:0}
+.pv-k{font:500 calc(1.2 * var(--u))/1.3 var(--font-mono);text-transform:uppercase;color:var(--granite)}
+.lw{padding:calc(3.2*var(--u))}
+.fr{position:relative;padding:calc(4.8*var(--u))}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(3.2*var(--u)) calc(4.8*var(--u))}
+.c{position:relative;height:calc(6.4*var(--u))}
+.demo{top:auto;bottom:calc(1.6*var(--u))}
+.demo2{position:absolute;left:0;right:0;top:calc(2.8*var(--u));height:calc(.8*var(--u));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='8'%3E%3Crect width='1' height='8' fill='%23D9D9D9'/%3E%3C/svg%3E") 0 50% / calc(.9*var(--u)) calc(.8*var(--u)) repeat-x}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(2*var(--u));margin-top:calc(3.2*var(--u))}
+.t{height:calc(14*var(--u));border:var(--border-line);padding:calc(1.2*var(--u))}
+.gridt{background:var(--m1-tex-grid) center / var(--grid-tile)}
+.pix{background:linear-gradient(var(--primary),var(--primary));-webkit-mask:var(--m1-tex-pixel) 0 0/2000% 100% no-repeat;mask:var(--m1-tex-pixel) 0 0/2000% 100% no-repeat;animation:pv-px 2.4s steps(19,end) infinite alternate}
+.pix .pv-k{color:var(--white)}
+@keyframes pv-px{to{-webkit-mask-position:100% 0;mask-position:100% 0}}
+.again{font:inherit;color:var(--brand);background:none;border:0;cursor:pointer;text-decoration:underline;padding:0}
+</style>
+</head>
+<body class="m1-root">
+<div class="lw">
+<section class="fr m1-paper"><i class="m1-line m1-line--h m1-line--top"></i><i class="m1-line m1-line--h m1-line--bot"></i><i class="m1-line m1-line--v m1-line--left"></i><i class="m1-line m1-line--v m1-line--right"></i>
+<i class="m1-ruler m1-ruler--top" data-reveal="frame"></i><i class="m1-ruler m1-ruler--bot" data-reveal="frame"></i><i class="m1-ruler m1-ruler--left" data-reveal="frame"></i><i class="m1-ruler m1-ruler--right" data-reveal="frame"></i>
+<span class="m1-plus m1-plus--tl" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.995 0V8V12" stroke="currentColor" class="path-vertical"></path>
+<path d="M12 5.995L4 5.99499L0 5.99499" class="path-horizital" stroke="currentColor"></path>
+</svg></span><span class="m1-plus m1-plus--tr" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.995 0V8V12" stroke="currentColor" class="path-vertical"></path>
+<path d="M12 5.995L4 5.99499L0 5.99499" class="path-horizital" stroke="currentColor"></path>
+</svg></span><span class="m1-plus m1-plus--bl" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.995 0V8V12" stroke="currentColor" class="path-vertical"></path>
+<path d="M12 5.995L4 5.99499L0 5.99499" class="path-horizital" stroke="currentColor"></path>
+</svg></span><span class="m1-plus m1-plus--br" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.995 0V8V12" stroke="currentColor" class="path-vertical"></path>
+<path d="M12 5.995L4 5.99499L0 5.99499" class="path-horizital" stroke="currentColor"></path>
+</svg></span>
+<div class="cells">
+<div class="c"><span class="pv-k">hairline · max(1px, .1rem) · border</span><i class="m1-line m1-line--h demo" data-reveal="line" data-start="top bottom"></i></div>
+<div class="c"><span class="pv-k">dash · 1 3 10 3 · 16px tile</span><i class="m1-line m1-line--h m1-line--dash demo" data-reveal="line" data-start="top bottom"></i></div>
+<div class="c"><span class="pv-k">dash on ink</span><i class="m1-line m1-line--h m1-line--dash m1-line--ink demo"></i></div>
+<div class="c"><span class="pv-k">ink rule</span><i class="m1-line m1-line--h m1-line--ink demo"></i></div>
+<div class="c"><span class="pv-k">ruler ticks · 9px</span><i class="m1-ruler demo2"></i></div>
+<div class="c"><span class="pv-k">corner plus · 12px</span><span class="m1-plus" style="position:relative;display:block;margin-top:calc(2*var(--u))"><svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.995 0V8V12" stroke="currentColor" class="path-vertical"></path>
+<path d="M12 5.995L4 5.99499L0 5.99499" class="path-horizital" stroke="currentColor"></path>
+</svg></span></div>
+</div>
+<div class="tiles"><div class="t m1-paper"><span class="pv-k">paper tile · 124px</span></div><div class="t gridt"><span class="pv-k">corner-frame tile · 64px</span></div><div class="t pix"><span class="pv-k">pixel sprite · 20 frames</span></div></div>
+</section>
+<p class="pv-note" style="padding:calc(1.6*var(--u)) 0">Lines draw in: hairlines scaleX 0 to 1 over 1.2s linear, dashed rules 1.2s power1.out, rulers fade 1s power3. <button class="again">Replay</button></p>
+</div>
+<script>
+Modern1.auto();
+document.querySelector('.again').onclick=function(){document.querySelectorAll('[data-reveal="line"]').forEach(function(l,i){Modern1.drawLine(l,i*100)});document.querySelectorAll('[data-reveal="frame"]').forEach(function(l){Modern1.fadeFrame(l)});};
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+/* Optional: the source's commercial face. Only load this if you hold a BT Grotesk licence and have put the files in this folder
+   (they are git-ignored on purpose; never commit them). tokens.css already lists "BT Grotesk" first in --font-sans. */
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-Medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-MediumItalic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-SemiBoldItalic.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-Bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"BT Grotesk";src:url(BTGrotesk-BoldItalic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap}

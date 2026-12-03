@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 188" fill="none" class="blind-svg">
+<!-- Outer dashed connections -->
+<path class="blind-dash blind-dash-outer" d="
+M176.115 140.46L93.7784 93.5164
+M11.8848 140.46L93.7784 93.5164
+M93.7784 93.5164V0.540283
+" stroke="#B3B3AF" stroke-dasharray="0.93 2.8 9.35 2.8"></path>
+<!-- Main circle -->
+<circle class="blind-draw blind-circle" cx="94" cy="94" r="93.25" stroke="currentColor" stroke-width="1.5"></circle>
+<!-- Inner dashed cube -->
+<path class="blind-dash blind-dash-cube" d="
+M93.866 151.264V94.2951
+M44.2988 65.4378L93.866 36.7356
+L143.701 65.4378
+V122.78
+L93.866 151.264
+L44.2988 122.78
+V65.4378
+Z
+M93.866 94.2951L143.701 65.4378
+M93.866 94.2951L44.2988 65.4378
+" stroke="#B3B3AF" stroke-dasharray="0.93 2.8 9.35 2.8"></path>
+</svg>
