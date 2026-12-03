@@ -1,0 +1,53 @@
+<!-- @dsCard group="Sections" height=600 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SectionLabel</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:48px}
+.pv-k{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--active);opacity:.6}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-hint{position:absolute;right:24px;bottom:16px}
+
+</style>
+</head>
+<body class="r1-root">
+<div class="r1-container" style="padding-top:72px">
+<div class="r1-split" style="padding-top:0">
+<div>
+<div class="r1-seclabel"><div class="r1-seclabel__row"><span class="r1-label">Part [02]</span><span class="r1-label">Data</span></div></div>
+<div class="r1-intro">
+<h2 class="r1-intro__title h2" style="margin:0">The year by the numbers</h2>
+<div class="r1-intro__body body"><p style="margin:0 0 1.25em">It was a year of expansion. We doubled down on the infrastructure that keeps small companies moving.</p><p style="margin:0">Two things mattered most: making the products people already use better, and building new software for everyone in the market.</p></div>
+</div>
+</div>
+<div class="r1-split__sticky">
+<div class="pv-k" style="margin-bottom:12px">Lift: label row y against section progress</div>
+<svg id="plot" viewBox="0 0 560 300" width="100%" style="display:block;border:2px solid currentColor;border-radius:20px"></svg>
+<div class="pv-k" style="margin-top:12px">Drag across the plot to scrub the progress</div>
+</div>
+</div>
+</div>
+<script>
+Retro1.auto();
+(function(){
+  var svg=document.getElementById('plot'),W=560,H=300,P=40,ns='http://www.w3.org/2000/svg';
+  function x(p){return P+(W-2*P)*p;} function y(v){return 60+(-v/50)*-180+180;}
+  function el(n,a){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e;}
+  el('line',{x1:x(.2),x2:x(.2),y1:30,y2:H-30,stroke:'currentColor','stroke-dasharray':'2 6',opacity:.5});
+  el('line',{x1:x(.3),x2:x(.3),y1:30,y2:H-30,stroke:'currentColor','stroke-dasharray':'2 6',opacity:.5});
+  el('path',{d:'M'+x(0)+' '+y(0)+'H'+x(.2)+'L'+x(.3)+' '+y(-50)+'H'+x(1),stroke:'currentColor','stroke-width':2,fill:'none'});
+  var t=el('text',{x:x(.2)+4,y:H-12,fill:'currentColor','font-size':12,'font-family':'DM Mono'});t.textContent='0.2';
+  var t2=el('text',{x:x(.3)+4,y:H-12,fill:'currentColor','font-size':12,'font-family':'DM Mono'});t2.textContent='0.3';
+  var t3=el('text',{x:x(0),y:y(0)-8,fill:'currentColor','font-size':12,'font-family':'DM Mono'});t3.textContent='y 0';
+  var t4=el('text',{x:x(.31),y:y(-50)-8,fill:'currentColor','font-size':12,'font-family':'DM Mono'});t4.textContent='y -50px';
+  var dot=el('circle',{r:7,fill:'currentColor',cx:x(0),cy:y(0)});
+  var s=Retro1.spring({stiffness:1000,damping:100},function(v){dot.setAttribute('cy',y(v));});
+  svg.addEventListener('pointermove',function(e){var r=svg.getBoundingClientRect(),p=Math.max(0,Math.min(1,((e.clientX-r.left)/r.width*W-P)/(W-2*P)));dot.setAttribute('cx',x(p));s.set(p<.2?0:p>.3?-50:-(p-.2)/.1*50);});
+})();
+</script>
+</body>
+</html>

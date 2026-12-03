@@ -1,0 +1,43 @@
+<!-- @dsCard group="Effects" height=620 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DotField</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:48px}
+.pv-k{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--active);opacity:.6}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-hint{position:absolute;right:24px;bottom:16px}
+.stage{position:relative;height:100vh;overflow:hidden}
+.stage .r1-field{position:absolute}
+.chips{position:absolute;left:48px;top:40px;display:flex;gap:24px;z-index:2}
+.chip{background:var(--ink);border:0;padding:4px 0;cursor:pointer}
+.ramp{position:absolute;left:48px;top:104px;display:flex;gap:4px;z-index:2;background:var(--ink);padding:8px}
+.ramp i{display:block;width:28px;height:28px;transition:transform 120ms}
+.phone{position:absolute;right:48px;top:40px;z-index:2;background:var(--ink);padding:12px}
+</style>
+</head>
+<body class="r1-root">
+<div class="stage"><canvas class="r1-field" data-contained aria-hidden="true"></canvas>
+<div class="chips">
+<button class="chip" data-c="#fb8569" style="color:#fb8569"><span class="r1-btn__face">Coral</span></button>
+<button class="chip" data-c="#9b99ff" style="color:#9b99ff"><span class="r1-btn__face">Lavender</span></button>
+<button class="chip" data-c="#f4fcc0" style="color:#f4fcc0"><span class="r1-btn__face">Lime</span></button>
+</div>
+<div class="ramp" id="ramp"></div>
+<div class="pv-k" style="position:absolute;left:48px;bottom:24px;opacity:1">Move the pointer fast, then slow. Pick a colour to see the ramp.</div>
+<div class="phone"><div class="pv-k" style="opacity:1;margin-bottom:8px">Phone fallback</div><div class="r1-dots" style="width:180px;height:180px;border:2px solid currentColor;border-radius:20px;color:var(--active)"></div></div>
+</div>
+<script>
+Retro1.auto();
+var prev='#fb8569';
+function drawRamp(a,b){var r=Retro1.ramp(a,b),h='';r.forEach(function(c){h+='<i style="background:'+c+'"></i>';});document.getElementById('ramp').innerHTML=h;}
+drawRamp('#fb8569','#9b99ff');
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-c');if(c===prev)return;drawRamp(prev,c);Retro1.setActive(c);prev=c;});});
+Retro1.setActive('#fb8569');
+</script>
+</body>
+</html>

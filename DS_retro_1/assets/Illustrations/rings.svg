@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none" color="#fb8569">
+  <!-- Careers rings at rest, pulled toward the top-left as if the pointer were there. Sizes 100 68 58 48 38 28 20 10%, 2px strokes, the 10% disc filled. -->
+  <circle cx="240" cy="240" r="239" stroke="currentColor" stroke-width="2"/>
+  <circle cx="190" cy="205" r="162.2" stroke="currentColor" stroke-width="2" fill="#001d21"/>
+  <circle cx="172" cy="193" r="138.2" stroke="currentColor" stroke-width="2"/>
+  <circle cx="155" cy="181" r="114.2" stroke="currentColor" stroke-width="2"/>
+  <circle cx="137" cy="169" r="90.2" stroke="currentColor" stroke-width="2"/>
+  <circle cx="120" cy="157" r="66.2" stroke="currentColor" stroke-width="2"/>
+  <circle cx="106" cy="148" r="47" stroke="currentColor" stroke-width="2"/>
+  <circle cx="88" cy="136" r="23" stroke="currentColor" stroke-width="2" fill="currentColor"/>
+</svg>

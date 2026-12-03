@@ -1,0 +1,12 @@
+/* Optional: the source's own faces. Load this AFTER tokens.css, and only if you have the AngelList font files and the right to use them
+   (AngelList Sans is AngelList's in-house face and is not sold; its licence text limits use to AngelList's own properties).
+   Put the files in this folder: they are git-ignored on purpose; never commit them.
+   tokens.css already lists "AngelList" first in --font-sans, --font-display and --font-label; this file adds the faces and turns on the
+   stylistic sets the source uses (ss01 typewriter I J i j l, ss02 alternate l, ss03 alternate g, tabular lining figures). */
+@font-face{font-family:"AngelList";src:url(AngelList_VF.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"AngelList";src:url(AngelList_Italic_VF.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"AngelList Display";src:url(AngelListDisplay_Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --feat-display: "tnum" on, "lnum" on, "ss01" on, "ss02" on, "ss03" on;
+  --feat-label: "tnum" on, "lnum" on, "ss01" on;
+}

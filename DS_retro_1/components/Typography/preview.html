@@ -1,0 +1,36 @@
+<!-- @dsCard group="Foundations" height=1320 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Typography</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:48px}
+.pv-k{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--active);opacity:.6}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-hint{position:absolute;right:24px;bottom:16px}
+.glyphs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px;align-items:end;padding-bottom:40px;border-bottom:2px solid currentColor}
+.g{font-size:150px;line-height:1;margin-top:12px;letter-spacing:.02em}
+.gnote ul{margin:12px 0 0;padding-left:18px;line-height:1.8}
+.trow{display:grid;grid-template-columns:140px 1fr 300px;gap:24px;align-items:baseline;padding:18px 0;border-bottom:2px solid var(--rule-faint)}
+.ts{white-space:nowrap;overflow:hidden;text-overflow:clip}
+.trow .display-hero{font-size:180px}
+.spec{text-align:right}
+</style>
+</head>
+<body class="r1-root">
+<div class="pv">
+<div class="glyphs">
+<div><span class="pv-k">Plain grotesque</span><div class="g" style="font-family:'Hanken Grotesk';font-weight:550">IJ ijl 0</div></div>
+<div><span class="pv-k">With the retro alternates</span><div class="g" style="font-family:var(--font-label);font-weight:550">IJ ijl 0</div></div>
+<div class="gnote"><span class="pv-k">What changes</span><ul class="small"><li>I: top and bottom slabs</li><li>J: a top bar</li><li>i j: a flag at x-height, i with a foot</li><li>l: flag and foot, like a typewriter</li><li>0: slashed, tabular</li></ul></div>
+</div>
+<div class="spec-list"><div class="trow"><span class="pv-k">display-hero</span><div class="display-hero ts">Review</div><span class="pv-k spec">clamp(5rem, 1rem + 15.5vw, 15.5rem) · 550 · .84em</span></div><div class="trow"><span class="pv-k">h1</span><div class="h1 ts">Year in numbers</div><span class="pv-k spec">min(100px, 6.95vw) · 550 · 1em</span></div><div class="trow"><span class="pv-k">h2</span><div class="h2 ts">Built for the long run</div><span class="pv-k spec">45 → 64px · 550 · 1em</span></div><div class="trow"><span class="pv-k">h3</span><div class="h3 ts">A quote that hangs its first mark</div><span class="pv-k spec">28 → 45px · 550 · 1.1em</span></div><div class="trow"><span class="pv-k">h4</span><div class="h4 ts">Row titles and card heads</div><span class="pv-k spec">20 → 28px · sans 550 · 1.1em</span></div><div class="trow"><span class="pv-k">body</span><div class="body ts">Running text sits at twenty pixels on wide screens, with a quarter extra leading, in the plain sans.</div><span class="pv-k spec">16 → 20px · 400 · 1.25em</span></div><div class="trow"><span class="pv-k">label-big</span><div class="label-big ts">Startups funded in 2026</div><span class="pv-k spec">14 → 32px · 400 · 30px · +.08em</span></div><div class="trow"><span class="pv-k">button-text</span><div class="button-text ts">Read more</div><span class="pv-k spec">17px · 500 · +.08em</span></div><div class="trow"><span class="pv-k">label</span><div class="label ts">Part [01] · Intro · 0123456789</div><span class="pv-k spec">14px · 500 · 16px · +.08em</span></div></div>
+</div>
+<script>
+
+</script>
+</body>
+</html>

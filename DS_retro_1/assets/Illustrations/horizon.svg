@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none" color="#fb8569">
+  <!-- A half sun on the horizon inside a dotted dome: the Data stat motif. Dots on a 16px pitch, r=1.2. -->
+  <defs>
+    <pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.2" fill="currentColor"/></pattern>
+    <clipPath id="dome"><path d="M24 300A296 296 0 0 1 616 300Z"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="640" height="300" fill="url(#d)" clip-path="url(#dome)"/>
+  <path d="M24 300A296 296 0 0 1 616 300" stroke="currentColor" stroke-width="2"/>
+  <path d="M132 300A188 188 0 0 1 508 300Z" fill="currentColor"/>
+  <path d="M0 300H640" stroke="currentColor" stroke-width="2"/>
+  <path d="M320 276V300" stroke="#001d21" stroke-width="2"/>
+</svg>

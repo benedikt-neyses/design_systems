@@ -1,0 +1,27 @@
+<!-- @dsCard group="Cards" height=540 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>StatCard</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:48px}
+.pv-k{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--active);opacity:.6}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-hint{position:absolute;right:24px;bottom:16px}
+
+</style>
+</head>
+<body class="r1-root">
+<div class="pv" style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;align-items:start">
+<div class="r1-card r1-stat"><div class="r1-stat__art"><svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none"><defs><pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.2" fill="currentColor"/></pattern><clipPath id="dome"><path d="M24 300A296 296 0 0 1 616 300Z"/></clipPath></defs><rect x="0" y="0" width="640" height="300" fill="url(#d)" clip-path="url(#dome)"/><path d="M24 300A296 296 0 0 1 616 300" stroke="currentColor" stroke-width="2"/><path d="M132 300A188 188 0 0 1 508 300Z" fill="currentColor"/><path d="M0 300H640" stroke="currentColor" stroke-width="2"/><path d="M320 276V300" stroke="#001d21" stroke-width="2"/></svg></div><div class="r1-stat__body"><div class="r1-stat__num" data-odometer data-value="6,017">6,017</div><div class="r1-stat__cap">Companies funded</div></div></div>
+<div class="r1-card r1-stat" style="--active:var(--lavender);color:var(--lavender)"><div class="r1-stat__art" style="padding:32px;align-items:center"><div class="r1-tiles"><span class="r1-tiles__cell"><span>&nbsp;</span></span><span class="r1-tiles__cell"><span data-odometer data-value="1">1</span></span><span class="r1-tiles__cell"><span data-odometer data-value="8">8</span></span><span class="r1-tiles__cell"><span data-odometer data-value="4">4</span></span><span class="r1-tiles__cell r1-tiles__cell--dots"></span></div></div><div class="r1-stat__body"><div class="r1-stat__cap">New funds launched</div></div></div>
+<div class="r1-card r1-stat r1-stat--plain" style="--active:var(--lime);color:var(--lime)"><div class="r1-stat__art"></div><div class="r1-stat__body"><div class="r1-stat__num" data-odometer data-value="$2.4B">$2.4B</div><div class="r1-stat__cap">Raised on the platform</div></div></div>
+</div>
+<script>
+Retro1.auto();
+</script>
+</body>
+</html>

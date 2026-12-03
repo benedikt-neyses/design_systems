@@ -1,0 +1,27 @@
+<!-- @dsCard group="Navigation" height=370 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Header</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:48px}
+.pv-k{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--active);opacity:.6}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-hint{position:absolute;right:24px;bottom:16px}
+
+</style>
+</head>
+<body class="r1-root">
+<div style="display:grid;gap:28px;padding:28px 0">
+<div><div class="pv-k" style="padding:0 48px 10px">Rest, scrolled 32%</div><header class="r1-header r1-header--static"><div class="r1-header__bar"><a class="r1-header__brand" href="#"><span class="r1-header__mark">Brand</span><span class="r1-header__crumb r1-label">Year in review</span></a><a class="r1-navlink" href="#intro"><span class="r1-label">Intro</span></a><a class="r1-navlink" href="#data"><span class="r1-label">Data</span></a><a class="r1-navlink" href="#releases"><span class="r1-label">Releases</span></a><a class="r1-navlink" href="#community"><span class="r1-label">Community</span></a><a class="r1-navlink" href="#next"><span class="r1-label">Next</span></a><a class="r1-pill " href="#"><span class="r1-label">Join us</span><span class="r1-pill__fill" aria-hidden="true"><span class="r1-label">Join us</span></span></a></div><div class="r1-header__progress" style="transform:scaleX(0.32)"></div></header></div>
+<div><div class="pv-k" style="padding:0 48px 10px">Data active, Community hovered, pill hovered</div><header class="r1-header r1-header--static"><div class="r1-header__bar"><a class="r1-header__brand" href="#"><span class="r1-header__mark">Brand</span><span class="r1-header__crumb r1-label">Year in review</span></a><a class="r1-navlink" href="#intro"><span class="r1-label">Intro</span></a><a class="r1-navlink is-active" href="#data"><span class="r1-label">Data</span></a><a class="r1-navlink" href="#releases"><span class="r1-label">Releases</span></a><a class="r1-navlink is-hover" href="#community"><span class="r1-label">Community</span></a><a class="r1-navlink" href="#next"><span class="r1-label">Next</span></a><a class="r1-pill is-hover" href="#"><span class="r1-label">Join us</span><span class="r1-pill__fill" aria-hidden="true"><span class="r1-label">Join us</span></span></a></div><div class="r1-header__progress" style="transform:scaleX(0.58)"></div></header></div>
+<div style="--active:var(--lavender);color:var(--lavender)"><div class="pv-k" style="padding:0 48px 10px">In the Releases section (lavender)</div><header class="r1-header r1-header--static"><div class="r1-header__bar"><a class="r1-header__brand" href="#"><span class="r1-header__mark">Brand</span><span class="r1-header__crumb r1-label">Year in review</span></a><a class="r1-navlink" href="#intro"><span class="r1-label">Intro</span></a><a class="r1-navlink" href="#data"><span class="r1-label">Data</span></a><a class="r1-navlink is-active" href="#releases"><span class="r1-label">Releases</span></a><a class="r1-navlink" href="#community"><span class="r1-label">Community</span></a><a class="r1-navlink" href="#next"><span class="r1-label">Next</span></a><a class="r1-pill " href="#"><span class="r1-label">Join us</span><span class="r1-pill__fill" aria-hidden="true"><span class="r1-label">Join us</span></span></a></div><div class="r1-header__progress" style="transform:scaleX(0.74)"></div></header></div>
+</div>
+<script>
+/* static states: Retro1.nav() is not wired here so the demo states stay put */
+</script>
+</body>
+</html>

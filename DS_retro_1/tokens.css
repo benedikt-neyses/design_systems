@@ -1,0 +1,186 @@
+/* DS_retro_1 - CSS custom properties, @font-face and type classes. Source: angellist.com/2023 (AngelList 2023 Year in Review, extracted 2026-12-03). */
+/* Fonts: the source sets everything in AngelList Sans, an in-house face. This file ships free SIL OFL stand-ins: Hanken Grotesk for the letters,
+   DS Retro Alt (a Hanken derivative in fonts/) for the typewriter-slab I J i j l that AngelList's ss01 swaps in, and DM Mono for label digits
+   (slashed zero). With the AngelList files and the right to use them, also load fonts/licensed/licensed.css. */
+
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/HankenGrotesk-Variable.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/HankenGrotesk-Italic-Variable.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"DS Retro Alt";src:url(fonts/DSRetroAlt-400.woff2) format("woff2");font-weight:100 449;font-display:swap}
+@font-face{font-family:"DS Retro Alt";src:url(fonts/DSRetroAlt-500.woff2) format("woff2");font-weight:450 524;font-display:swap}
+@font-face{font-family:"DS Retro Alt";src:url(fonts/DSRetroAlt-550.woff2) format("woff2");font-weight:525 574;font-display:swap}
+@font-face{font-family:"DS Retro Alt";src:url(fonts/DSRetroAlt-600.woff2) format("woff2");font-weight:575 900;font-display:swap}
+@font-face{font-family:"DS Retro Digits";src:url(fonts/DMMono-Regular.woff2) format("woff2");font-weight:100 449;unicode-range:U+30-39;font-display:swap}
+@font-face{font-family:"DS Retro Digits";src:url(fonts/DMMono-Medium.woff2) format("woff2");font-weight:450 900;unicode-range:U+30-39;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/DMMono-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/DMMono-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+
+:root {
+  /* colour. --active is the live section accent (the source's --activeColor); the runtime swaps it as sections pass the middle of the screen. */
+  --ink: #001d21;
+  --coral: #fb8569;
+  --lavender: #9b99ff;
+  --lime: #f4fcc0;
+  --muted: #68706f;
+  --ink-on-active: #001d21;
+  --rule-faint: #fb85691a;
+  --track: #fb85694d;
+  --ramp-coral-lavender-1: #f0877a;
+  --ramp-coral-lavender-2: #e6898a;
+  --ramp-coral-lavender-3: #db8c9b;
+  --ramp-coral-lavender-4: #d08eac;
+  --ramp-coral-lavender-5: #c690bc;
+  --ramp-coral-lavender-6: #bb92cd;
+  --ramp-coral-lavender-7: #b095de;
+  --ramp-coral-lavender-8: #a697ee;
+  --ramp-lavender-lime-1: #a5a4f8;
+  --ramp-lavender-lime-2: #afaff1;
+  --ramp-lavender-lime-3: #b9baea;
+  --ramp-lavender-lime-4: #c3c5e3;
+  --ramp-lavender-lime-5: #ccd0dc;
+  --ramp-lavender-lime-6: #d6dbd5;
+  --ramp-lavender-lime-7: #e0e6ce;
+  --ramp-lavender-lime-8: #eaf1c7;
+  --ramp-lime-coral-1: #f5efb6;
+  --ramp-lime-coral-2: #f6e2ad;
+  --ramp-lime-coral-3: #f6d4a3;
+  --ramp-lime-coral-4: #f7c799;
+  --ramp-lime-coral-5: #f8ba90;
+  --ramp-lime-coral-6: #f9ad86;
+  --ramp-lime-coral-7: #f99f7c;
+  --ramp-lime-coral-8: #fa9273;
+  --active: var(--coral);
+  /* font families: AngelList first (only present with fonts/licensed/licensed.css), then the free stand-ins */
+  --font-sans: "AngelList", "Hanken Grotesk", Arial, sans-serif;
+  --font-display: "AngelList", "DS Retro Alt", "Hanken Grotesk", Arial, sans-serif;
+  --font-label: "AngelList", "DS Retro Digits", "DS Retro Alt", "Hanken Grotesk", Arial, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, Menlo, monospace;
+  /* OpenType features: AngelList's ss01-ss03 are switched on by licensed.css; the stand-ins get their slabs from DS Retro Alt instead */
+  --feat-display: "tnum", "lnum";
+  --feat-label: "tnum", "lnum";
+  /* spacing (Tailwind 4px scale, the steps in use) */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-30: 30px;
+  --space-32: 32px;
+  --space-36: 36px;
+  --space-40: 40px;
+  --space-44: 44px;
+  --space-48: 48px;
+  --space-60: 60px;
+  --space-64: 64px;
+  --space-84: 84px;
+  --space-108: 108px;
+  --space-120: 120px;
+  --space-144: 144px;
+  --space-180: 180px;
+  --space-240: 240px;
+  /* layout */
+  --container-max: 1536px;
+  --gutter-xs: 20px;
+  --gutter-sm: 36px;
+  --gutter-md: 40px;
+  --gutter-xl: 48px;
+  --header-height: 50px;
+  --dot-pitch: 20px;
+  --dot-pitch-static: 16px;
+  --section-label-rise: -50px;
+  --hero-parallax: -500px;
+  --quote-index-width: 84px;
+  --bracket-arm: 10px;
+  --bracket-height: 36px;
+  /* radius and lines */
+  --radius-card: 20px;
+  --radius-none: 0;
+  --radius-round: 50%;
+  --border-width: 2px;
+  --border-width-hair: 1px;
+  --border-cta: 2.08vw;
+  /* easing (verbatim from the source) */
+  --ease-swipe: cubic-bezier(0.77, 0, 0.18, 1);
+  --ease-fill: cubic-bezier(0.55, 0.045, 0.37, 0.96);
+  --ease-odometer: cubic-bezier(0.42, 0.08, 0.04, 1);
+  --ease-reveal: cubic-bezier(0.3, 0.03, 0.3, 0.97);
+  --ease-tween: cubic-bezier(0.25, 0.1, 0.35, 1);
+  --ease-ui: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: ease-out;
+  --ease-css: ease;
+  --ease-snap-out: cubic-bezier(0.2, 0.8, 0.3, 0.97);
+  --ease-accel: cubic-bezier(0.3, 0.03, 1, 1);
+  --ease-glide: cubic-bezier(0.2, 0.6, 0.5, 0.97);
+  --ease-accel-hard: cubic-bezier(0.15, 0.03, 1, 1);
+  --ease-gentle: cubic-bezier(0.2, 0.1, 0.4, 0.9);
+  /* springs and lerps (read by bundle.js) */
+  --spring-label: 1000 100 1;
+  --spring-eye-open: 500 25 1;
+  --spring-eye-close: 550 46.9 1;
+  --lerp-rings: 0.15;
+  --lerp-dots: 0.03;
+  --lerp-speed: 0.2;
+  /* durations and delays */
+  --duration-140: 140ms;
+  --duration-240: 240ms;
+  --duration-250: 250ms;
+  --duration-260: 260ms;
+  --duration-300: 300ms;
+  --duration-400: 400ms;
+  --duration-600: 600ms;
+  --duration-800: 800ms;
+  --duration-2000: 2000ms;
+  --duration-quote: 5000ms;
+  --delay-swipe-line2: 250ms;
+  --delay-reveal: 100ms;
+  --delay-fill-in: 120ms;
+  --delay-odometer: 300ms;
+  --delay-quote-in: 100ms;
+  --stagger-char: 20ms;
+  /* reveal geometry */
+  --reveal-rise: 60px;
+  --reveal-char-from: 0.2;
+  --swipe-bar-from: 101%;
+  --fill-closed: polygon(0% 50%, 100% 50%, 100% 50%, 0 50%);
+  --fill-open: polygon(0 0, 100% 0, 100% 105%, 0% 105%);
+  --eye-open: -40%;
+  /* effects */
+  --dot-radius: 1px;
+  --dot-push-base: 20;
+  --dot-push-speed-max: 50;
+  --dot-push-strength: 50;
+  --colour-steps: 10;
+  --ring-factors: 0.02 0.32 0.42 0.52 0.62 0.72 0.8 0.9;
+  /* z-index */
+  --z-header: 999;
+  --z-content: 10;
+  --z-field: 0;
+}
+
+/* ---------- type classes (mobile first, the source's own steps) ---------- */
+.display-hero{font-family:var(--font-display);font-feature-settings:var(--feat-display);font-weight:550;font-size:4rem;line-height:.84em;letter-spacing:-.002em}
+.display-cta{font-family:var(--font-display);font-feature-settings:var(--feat-display);font-weight:550;font-size:24vw;line-height:.82em;letter-spacing:-.002em}
+.h1{font-family:var(--font-display);font-feature-settings:var(--feat-display);font-weight:550;font-size:45px;line-height:1.1em;letter-spacing:-.002em}
+.h2{font-family:var(--font-display);font-feature-settings:var(--feat-display);font-weight:550;font-size:45px;line-height:1.1em;letter-spacing:-.002em}
+.h3{font-family:var(--font-display);font-feature-settings:var(--feat-display);font-weight:550;font-size:28px;line-height:1.1em;letter-spacing:-.002em}
+.h4{font-family:var(--font-sans);font-weight:550;font-size:20px;line-height:1.1em;letter-spacing:-.002em}
+.body{font-family:var(--font-sans);font-weight:400;font-size:16px;line-height:1.25em;letter-spacing:-.002em}
+.small{font-family:var(--font-sans);font-weight:400;font-size:14px;line-height:1.5;letter-spacing:-.002em}
+.fine{font-family:var(--font-sans);font-weight:400;font-size:13px;line-height:1.5;letter-spacing:0}
+.label{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-variant-numeric:slashed-zero;font-weight:500;font-size:14px;line-height:16px;letter-spacing:.08em;text-transform:uppercase}
+.label-big{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-variant-numeric:slashed-zero;font-weight:500;font-size:14px;line-height:16px;letter-spacing:.08em;text-transform:uppercase}
+.button-text{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-variant-numeric:slashed-zero;font-weight:500;font-size:17px;line-height:16px;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:11px;line-height:16px;letter-spacing:.08em;text-transform:uppercase}
+.odometer-text{font-family:var(--font-display);font-feature-settings:var(--feat-label);font-weight:600;font-size:min(360px,26.4vw);letter-spacing:-.03em}
+.mono{font-family:var(--font-mono);font-weight:400}
+@media (min-width:420px){.display-hero{font-size:clamp(5rem,1rem + 15.5vw,15.5rem)}}
+@media (min-width:960px){
+  .h1{font-size:min(100px,6.95vw);line-height:1em}
+  .h2{font-size:64px;line-height:1em}
+  .h3{font-size:45px}
+  .h4{font-size:28px}
+  .body{font-size:20px}
+  .label-big{font-size:32px;line-height:30px;font-weight:400}
+}

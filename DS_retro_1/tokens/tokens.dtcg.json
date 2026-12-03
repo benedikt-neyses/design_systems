@@ -1,0 +1,853 @@
+{
+  "color": {
+    "ink": {
+      "$value": "#001d21",
+      "$type": "color",
+      "$description": "Ink, the only ground. Page, header, cards and the canvas dot field all sit on it; filled hover states put it back as text (`text-ink-1`). Every accent reads on it: coral 7.23:1, lavender 7.01:1, lime 16.31:1."
+    },
+    "coral": {
+      "$value": "#fb8569",
+      "$type": "color",
+      "$description": "Section accent for Intro, Data and Next (the default `--active`). Text, 2px borders, dots and fills are all this one colour at once. 7.23:1 on ink."
+    },
+    "lavender": {
+      "$value": "#9b99ff",
+      "$type": "color",
+      "$description": "Section accent for Releases. Swapped into `--active` when the section crosses the middle of the viewport. 7.01:1 on ink."
+    },
+    "lime": {
+      "$value": "#f4fcc0",
+      "$type": "color",
+      "$description": "Section accent for Community (a pale lime-cream). 16.31:1 on ink, the strongest of the three."
+    },
+    "muted": {
+      "$value": "#68706f",
+      "$type": "color",
+      "$description": "The source's `surface-text-secondary` grey. Declared on body paragraphs but overridden by the section accent on this page; keep it for disabled states and fine print only (3.45:1 on ink, too weak for body copy)."
+    },
+    "active": {
+      "$value": "#fb8569",
+      "$type": "color",
+      "$description": "The live section accent. In CSS it is `--active` (the source's `--activeColor`), set on :root by the runtime as sections scroll past; every component colours itself with it or with currentColor. Static value here = the first section's coral."
+    },
+    "ink-on-active": {
+      "$value": "#001d21",
+      "$type": "color",
+      "$description": "Text and icons on a filled accent (hover fills, the Join us pill): ink on coral 7.23:1, on lavender 7.01:1, on lime 16.31:1."
+    },
+    "rule-faint": {
+      "$value": "#fb85691a",
+      "$type": "color",
+      "$description": "The header's bottom rule: currentColor at 10% (after:opacity-10). Shown in coral; it follows the accent."
+    },
+    "track": {
+      "$value": "#fb85694d",
+      "$type": "color",
+      "$description": "Unfilled track of the quote progress bars and inactive quote indices: currentColor at 30%."
+    },
+    "ramp-coral-lavender-1": {
+      "$value": "#f0877a",
+      "$type": "color",
+      "$description": "Step 1 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-2": {
+      "$value": "#e6898a",
+      "$type": "color",
+      "$description": "Step 2 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-3": {
+      "$value": "#db8c9b",
+      "$type": "color",
+      "$description": "Step 3 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-4": {
+      "$value": "#d08eac",
+      "$type": "color",
+      "$description": "Step 4 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-5": {
+      "$value": "#c690bc",
+      "$type": "color",
+      "$description": "Step 5 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-6": {
+      "$value": "#bb92cd",
+      "$type": "color",
+      "$description": "Step 6 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-7": {
+      "$value": "#b095de",
+      "$type": "color",
+      "$description": "Step 7 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-coral-lavender-8": {
+      "$value": "#a697ee",
+      "$type": "color",
+      "$description": "Step 8 of 9 in the canvas dot field's coral to lavender colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-1": {
+      "$value": "#a5a4f8",
+      "$type": "color",
+      "$description": "Step 1 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-2": {
+      "$value": "#afaff1",
+      "$type": "color",
+      "$description": "Step 2 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-3": {
+      "$value": "#b9baea",
+      "$type": "color",
+      "$description": "Step 3 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-4": {
+      "$value": "#c3c5e3",
+      "$type": "color",
+      "$description": "Step 4 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-5": {
+      "$value": "#ccd0dc",
+      "$type": "color",
+      "$description": "Step 5 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-6": {
+      "$value": "#d6dbd5",
+      "$type": "color",
+      "$description": "Step 6 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-7": {
+      "$value": "#e0e6ce",
+      "$type": "color",
+      "$description": "Step 7 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lavender-lime-8": {
+      "$value": "#eaf1c7",
+      "$type": "color",
+      "$description": "Step 8 of 9 in the canvas dot field's lavender to lime colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-1": {
+      "$value": "#f5efb6",
+      "$type": "color",
+      "$description": "Step 1 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-2": {
+      "$value": "#f6e2ad",
+      "$type": "color",
+      "$description": "Step 2 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-3": {
+      "$value": "#f6d4a3",
+      "$type": "color",
+      "$description": "Step 3 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-4": {
+      "$value": "#f7c799",
+      "$type": "color",
+      "$description": "Step 4 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-5": {
+      "$value": "#f8ba90",
+      "$type": "color",
+      "$description": "Step 5 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-6": {
+      "$value": "#f9ad86",
+      "$type": "color",
+      "$description": "Step 6 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-7": {
+      "$value": "#f99f7c",
+      "$type": "color",
+      "$description": "Step 7 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    },
+    "ramp-lime-coral-8": {
+      "$value": "#fa9273",
+      "$type": "color",
+      "$description": "Step 8 of 9 in the canvas dot field's lime to coral colour walk: one step per animation frame, so the dots finish the swap in 10 frames while the DOM eases over 600ms."
+    }
+  },
+  "font": {
+    "family": {
+      "sans": {
+        "$value": [
+          "AngelList",
+          "Hanken Grotesk",
+          "Arial",
+          "sans-serif"
+        ],
+        "$type": "fontFamily",
+        "$description": "AngelList Sans (in-house, AngelList; not sold) on the source, variable 400-700, used at 400 and 550. Ships with Hanken Grotesk (SIL OFL), the closest free match in width, x-height and the round single-storey g."
+      },
+      "display": {
+        "$value": [
+          "AngelList",
+          "DS Retro Alt",
+          "Hanken Grotesk",
+          "Arial",
+          "sans-serif"
+        ],
+        "$type": "fontFamily",
+        "$description": "AngelList Sans with ss01-ss03 on the source. Ships as Hanken Grotesk plus DS Retro Alt, a small OFL derivative of Hanken holding only the typewriter-slab I J i j l that ss01 swaps in. Those slabs are what make the type read as retro."
+      },
+      "label": {
+        "$value": [
+          "AngelList",
+          "DS Retro Digits",
+          "DS Retro Alt",
+          "Hanken Grotesk",
+          "Arial",
+          "sans-serif"
+        ],
+        "$type": "fontFamily",
+        "$description": "AngelList Sans 500 uppercase with tnum and slashed zero. Ships with DM Mono for the digits (its zero is slashed) and DS Retro Alt for I and J."
+      },
+      "mono": {
+        "$value": [
+          "DM Mono",
+          "ui-monospace",
+          "Menlo",
+          "monospace"
+        ],
+        "$type": "fontFamily",
+        "$description": "DM Mono is preloaded by the source but not set on this page. Kept for code and data you add."
+      }
+    }
+  },
+  "typography": {
+    "display-hero": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "248px",
+        "fontWeight": 550,
+        "lineHeight": "0.84em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "Hero title only, two lines, each a swipe-reveal line (second 250ms later). Sticky; parallaxes up half the scroll distance to -500px."
+    },
+    "display-cta": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "24vw",
+        "fontWeight": 550,
+        "lineHeight": "0.82em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "The bracketed end-of-page CTA. Brackets are 2.08vw thick, 4.17vw wide, 5.56vw outside the word."
+    },
+    "h1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "100px",
+        "fontWeight": 550,
+        "lineHeight": "1em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "CTA card titles with a superscript count label. md+ is min(100px, 6.95vw)."
+    },
+    "h2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "64px",
+        "fontWeight": 550,
+        "lineHeight": "1em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "Closing section title."
+    },
+    "h3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "45px",
+        "fontWeight": 550,
+        "lineHeight": "1.1em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "Section titles, quote text, suite card titles, hero card headings."
+    },
+    "h4": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "28px",
+        "fontWeight": 550,
+        "lineHeight": "1.1em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "Link-row titles (releases, sessions). Name, space-colon-space, description."
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "20px",
+        "fontWeight": 400,
+        "lineHeight": "1.25em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "Section intro paragraphs, card bodies. Indented 84px on sm+ under the title."
+    },
+    "small": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": "1.5em",
+        "letterSpacing": "-0.002em"
+      },
+      "$description": "Footer links (text-body-300)."
+    },
+    "fine": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "13px",
+        "fontWeight": 400,
+        "lineHeight": "1.5em",
+        "letterSpacing": "0"
+      },
+      "$description": "Disclaimer paragraphs (text-body-200)."
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.label}",
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": "16px",
+        "letterSpacing": "0.08em"
+      },
+      "$description": "Section labels, nav, categories, citations, quote indices, footnote line."
+    },
+    "label-big": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.label}",
+        "fontSize": "32px",
+        "fontWeight": 400,
+        "lineHeight": "30px",
+        "letterSpacing": "0.08em"
+      },
+      "$description": "Hero superscript next to the title. 14px / 16px at weight 500 under 960px."
+    },
+    "button": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.label}",
+        "fontSize": "17px",
+        "fontWeight": 500,
+        "lineHeight": "16px",
+        "letterSpacing": "0.08em"
+      },
+      "$description": "Bracket buttons. Between 36px brackets, 15px arrow 10px after the text."
+    },
+    "eyebrow": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.label}",
+        "fontSize": "11px",
+        "fontWeight": 500,
+        "lineHeight": "16px",
+        "letterSpacing": "0.08em"
+      },
+      "$description": "Base size of the header and section-label rows (text-eyebrow); the labels inside set 14px."
+    },
+    "odometer": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": "360px",
+        "fontWeight": 600,
+        "lineHeight": "1.1",
+        "letterSpacing": "-0.03em"
+      },
+      "$description": "Release count, right-aligned, clipped to 1em tall. min(360px, 26.4vw)."
+    }
+  },
+  "spacing": {
+    "space-2": {
+      "$value": "2px",
+      "$type": "dimension",
+      "$description": "Hairline gap."
+    },
+    "space-4": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Progress bar height (h-1)."
+    },
+    "space-8": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Gap between quote indices; nav pill padding (p-2)."
+    },
+    "space-10": {
+      "$value": "10px",
+      "$type": "dimension",
+      "$description": "Bracket arm width on buttons, arrow gap, label-to-bar gap."
+    },
+    "space-16": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Row and label padding (py-4); 16px dot grid; footer link gap."
+    },
+    "space-20": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "Gutter under 640px (px-5); card corner radius; stat card top gap."
+    },
+    "space-24": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "Card padding under 640px (p-6); title top padding (pt-6)."
+    },
+    "space-28": {
+      "$value": "28px",
+      "$type": "dimension",
+      "$description": "Link-row padding at 1280+ (py-7); hero card gap."
+    },
+    "space-30": {
+      "$value": "30px",
+      "$type": "dimension",
+      "$description": "Hero card padding at 640+ (py-30px); odometer bottom gap."
+    },
+    "space-32": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "Suite card gap at 1024+ (gap-8); body column gap."
+    },
+    "space-36": {
+      "$value": "36px",
+      "$type": "dimension",
+      "$description": "Gutter at 640+ (px-9)."
+    },
+    "space-40": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$description": "Gutter at 960+ (px-10); hero card side padding."
+    },
+    "space-44": {
+      "$value": "44px",
+      "$type": "dimension",
+      "$description": "Body text top offset (pt-11)."
+    },
+    "space-48": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$description": "Gutter at 1440+ (px-12); section top padding (pt-12)."
+    },
+    "space-60": {
+      "$value": "60px",
+      "$type": "dimension",
+      "$description": "CTA card padding at 640+; quote index row top; intro grid top."
+    },
+    "space-64": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$description": "Slash offset between hero card headings."
+    },
+    "space-84": {
+      "$value": "84px",
+      "$type": "dimension",
+      "$description": "Body indent under a section title on 640+ (pl-84)."
+    },
+    "space-108": {
+      "$value": "108px",
+      "$type": "dimension",
+      "$description": "Quote and CTA card padding at 960+."
+    },
+    "space-120": {
+      "$value": "120px",
+      "$type": "dimension",
+      "$description": "Quote block vertical padding (py-30)."
+    },
+    "space-144": {
+      "$value": "144px",
+      "$type": "dimension",
+      "$description": "CTA stack padding under 640 (py-36)."
+    },
+    "space-180": {
+      "$value": "180px",
+      "$type": "dimension",
+      "$description": "Quote block vertical padding at 640+."
+    },
+    "space-240": {
+      "$value": "240px",
+      "$type": "dimension",
+      "$description": "Space above the Join us CTA (pt-60)."
+    }
+  },
+  "layout": {
+    "container-max": {
+      "$value": "1536px",
+      "$type": "dimension",
+      "$description": "Max width of the centred content column (max-w-[1536px])."
+    },
+    "gutter-xs": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "Side padding under 640px."
+    },
+    "gutter-sm": {
+      "$value": "36px",
+      "$type": "dimension",
+      "$description": "Side padding at 640px+."
+    },
+    "gutter-md": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$description": "Side padding at 960px+."
+    },
+    "gutter-xl": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$description": "Side padding at 1440px+."
+    },
+    "header-height": {
+      "$value": "50px",
+      "$type": "dimension",
+      "$description": "Fixed header: 10px top, 8px bottom, 24px logo row, plus the 2px progress bar."
+    },
+    "dot-pitch": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "Canvas dot field spacing (one 1px-radius dot every 20px)."
+    },
+    "dot-pitch-static": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Static CSS dot grid under 640px: radial-gradient(circle, currentColor 1px, transparent 1px) 16px."
+    },
+    "section-label-rise": {
+      "$value": "-50px",
+      "$type": "dimension",
+      "$description": "How far the section label lifts above its rule as the section enters."
+    },
+    "hero-parallax": {
+      "$value": "-500px",
+      "$type": "dimension",
+      "$description": "Hero title y at 1000px of scroll (y = -scrollY / 2, clamped)."
+    },
+    "quote-index-width": {
+      "$value": "84px",
+      "$type": "dimension",
+      "$description": "Each quote progress button."
+    },
+    "bracket-arm": {
+      "$value": "10px",
+      "$type": "dimension",
+      "$description": "Width of a bracket's horizontal arms on buttons and social icons; 6px on the header pill."
+    },
+    "bracket-height": {
+      "$value": "36px",
+      "$type": "dimension",
+      "$description": "Bracket height on buttons (38px on footer icons)."
+    }
+  },
+  "radius": {
+    "radius-card": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "Every framed block: hero card, stat cards, quote card, CTA cards, suite cards."
+    },
+    "radius-none": {
+      "$value": "0",
+      "$type": "dimension",
+      "$description": "Buttons, pills, link rows and brackets: square."
+    },
+    "radius-round": {
+      "$value": "50%",
+      "$type": "dimension",
+      "$description": "Rings, partnership dots, canvas dots."
+    }
+  },
+  "border": {
+    "border-width": {
+      "$value": "2px",
+      "$type": "dimension",
+      "$description": "Every line: card frames, rules, link-row dividers, brackets, rings. Always currentColor, so it follows the section accent."
+    },
+    "border-width-hair": {
+      "$value": "1px",
+      "$type": "dimension",
+      "$description": "Footer top and bottom rules and the 36-degree slash in the header and hero card."
+    },
+    "border-cta": {
+      "$value": "2.08vw",
+      "$type": "dimension",
+      "$description": "Bracket thickness on the Join us CTA."
+    }
+  },
+  "easing": {
+    "ease-swipe": {
+      "$value": [
+        0.77,
+        0.0,
+        0.18,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Swipe reveal of display lines: the solid bar wipes up through the line while the text unclips from the bottom, 800ms."
+    },
+    "ease-fill": {
+      "$value": [
+        0.55,
+        0.045,
+        0.37,
+        0.96
+      ],
+      "$type": "cubicBezier",
+      "$description": "easeInOutCubic (Penner). The hover fill that opens from the middle line, nav bracket fade (240ms) and every section colour swap (600ms)."
+    },
+    "ease-odometer": {
+      "$value": [
+        0.42,
+        0.08,
+        0.04,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Odometer digit ribbons: 2000ms after a 300ms delay. A slow start, then a long glide into place."
+    },
+    "ease-reveal": {
+      "$value": [
+        0.3,
+        0.03,
+        0.3,
+        0.97
+      ],
+      "$type": "cubicBezier",
+      "$description": "Fade-up blocks: y 60px to 0 in 250ms after 100ms (opacity separately, 300ms ease-out)."
+    },
+    "ease-tween": {
+      "$value": [
+        0.25,
+        0.1,
+        0.35,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Framer Motion's default opacity tween: each quote character 0.2 to 1 in 300ms; suite card descriptions opening (height and opacity, 300ms)."
+    },
+    "ease-ui": {
+      "$value": [
+        0.4,
+        0.0,
+        0.2,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Tailwind's default: suite card fill (260ms), quote crossfade (400ms), quote index opacity (250ms)."
+    },
+    "ease-out": {
+      "$value": "ease-out",
+      "$type": "string",
+      "$description": "Fade-up opacity (300ms after 100ms)."
+    },
+    "ease-css": {
+      "$value": "ease",
+      "$type": "string",
+      "$description": "The fill's opacity leg (140ms, 120ms late on the way in, immediate on the way out)."
+    },
+    "ease-snap-out": {
+      "$value": [
+        0.2,
+        0.8,
+        0.3,
+        0.97
+      ],
+      "$type": "cubicBezier",
+      "$description": "Brand curve in the source's motion module, unused on this page."
+    },
+    "ease-accel": {
+      "$value": [
+        0.3,
+        0.03,
+        1.0,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Brand curve (ease-in), unused on this page."
+    },
+    "ease-glide": {
+      "$value": [
+        0.2,
+        0.6,
+        0.5,
+        0.97
+      ],
+      "$type": "cubicBezier",
+      "$description": "Brand curve, unused on this page."
+    },
+    "ease-accel-hard": {
+      "$value": [
+        0.15,
+        0.03,
+        1.0,
+        1.0
+      ],
+      "$type": "cubicBezier",
+      "$description": "Brand curve (strong ease-in), unused on this page."
+    },
+    "ease-gentle": {
+      "$value": [
+        0.2,
+        0.1,
+        0.4,
+        0.9
+      ],
+      "$type": "cubicBezier",
+      "$description": "Brand curve, unused on this page."
+    },
+    "spring-label": {
+      "$value": "stiffness 1000, damping 100, mass 1",
+      "$type": "string",
+      "$description": "Section label lift: scroll progress 0.2 to 0.3 maps to y 0 to -50px, then a spring smooths it (overdamped, settles in about 1s)."
+    },
+    "spring-eye-open": {
+      "$value": "stiffness 500, damping 25, mass 1",
+      "$type": "string",
+      "$description": "Framer's default spring for x/y: the partnership dot's lid sliding to -40%/-40% on hover (slight overshoot)."
+    },
+    "spring-eye-close": {
+      "$value": "stiffness 550, damping 46.9, mass 1",
+      "$type": "string",
+      "$description": "Framer's default critically damped spring for x/y returning to 0."
+    },
+    "lerp-rings": {
+      "$value": "0.15",
+      "$type": "string",
+      "$description": "Careers rings follow the pointer by 15% of the remaining distance per frame."
+    },
+    "lerp-dots": {
+      "$value": "0.03",
+      "$type": "string",
+      "$description": "Canvas dots drift back to their grid point by 3% per frame after being pushed."
+    },
+    "lerp-speed": {
+      "$value": "0.2",
+      "$type": "string",
+      "$description": "Pointer speed smoothing for the dot field's push radius."
+    }
+  },
+  "duration": {
+    "duration-140": {
+      "$value": "140ms",
+      "$type": "duration",
+      "$description": "Fill opacity leg."
+    },
+    "duration-240": {
+      "$value": "240ms",
+      "$type": "duration",
+      "$description": "Fill clip-path open/close; nav bracket fade."
+    },
+    "duration-250": {
+      "$value": "250ms",
+      "$type": "duration",
+      "$description": "Fade-up y; quote index opacity."
+    },
+    "duration-260": {
+      "$value": "260ms",
+      "$type": "duration",
+      "$description": "Suite card background and text colour on hover."
+    },
+    "duration-300": {
+      "$value": "300ms",
+      "$type": "duration",
+      "$description": "Quote character fade; fade-up opacity; suite description open."
+    },
+    "duration-400": {
+      "$value": "400ms",
+      "$type": "duration",
+      "$description": "Quote crossfade (visibility, opacity)."
+    },
+    "duration-600": {
+      "$value": "600ms",
+      "$type": "duration",
+      "$description": "Section colour swap (text, borders, header pill background)."
+    },
+    "duration-800": {
+      "$value": "800ms",
+      "$type": "duration",
+      "$description": "Swipe reveal bar and text."
+    },
+    "duration-2000": {
+      "$value": "2000ms",
+      "$type": "duration",
+      "$description": "Odometer roll."
+    },
+    "duration-quote": {
+      "$value": "5000ms",
+      "$type": "duration",
+      "$description": "Each quote stays up; its progress bar fills linearly over this time and pauses when the card leaves the viewport."
+    }
+  },
+  "delay": {
+    "delay-swipe-line2": {
+      "$value": "250ms",
+      "$type": "duration",
+      "$description": "Second line of a two-line display title."
+    },
+    "delay-reveal": {
+      "$value": "100ms",
+      "$type": "duration",
+      "$description": "Fade-up blocks (y and opacity)."
+    },
+    "delay-fill-in": {
+      "$value": "120ms",
+      "$type": "duration",
+      "$description": "The fill's opacity waits while the clip opens; on hover-out the opacity goes at once."
+    },
+    "delay-odometer": {
+      "$value": "300ms",
+      "$type": "duration",
+      "$description": "Before the digit ribbons roll."
+    },
+    "delay-quote-in": {
+      "$value": "100ms",
+      "$type": "duration",
+      "$description": "The incoming quote's crossfade (outgoing has none)."
+    },
+    "stagger-char": {
+      "$value": "20ms",
+      "$type": "duration",
+      "$description": "Between characters of a quote (staggerChildren 0.02)."
+    }
+  },
+  "breakpoint": {
+    "bp-xs": {
+      "$value": "420px",
+      "$type": "dimension",
+      "$description": "min-width: hero title switches to its clamp()."
+    },
+    "bp-sm": {
+      "$value": "640px",
+      "$type": "dimension",
+      "$description": "min-width: two-column intro, 36px gutter, canvas dot field (the static 16px grid below)."
+    },
+    "bp-md": {
+      "$value": "960px",
+      "$type": "dimension",
+      "$description": "min-width: desktop type sizes, nav links visible, 40px gutter."
+    },
+    "bp-lg": {
+      "$value": "1280px",
+      "$type": "dimension",
+      "$description": "min-width: link rows go single-line."
+    },
+    "bp-xl": {
+      "$value": "1440px",
+      "$type": "dimension",
+      "$description": "min-width: 48px gutter."
+    },
+    "bp-xxl": {
+      "$value": "1680px",
+      "$type": "dimension",
+      "$description": "min-width: widest layouts."
+    }
+  }
+}
