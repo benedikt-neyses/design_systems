@@ -1,0 +1,41 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script>
+<meta charset="utf-8">
+<title>DS_retro_1</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ink); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; left:0; top:0; }
+  .coral { fill:var(--coral); }
+  .lav { fill:var(--lavender); }
+  .lime { fill:var(--lime); }
+  .cut { fill:var(--ink); }
+  .ring { fill:none; stroke:var(--lime); stroke-width:var(--border-width); }
+  .slab { rx:var(--radius-card); }
+  .text { position:absolute; left:24px; bottom:24px; max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-weight:550; font-size:72px; line-height:.95; letter-spacing:-.002em; color:var(--coral); }
+  .tag { margin:12px 0 0; font-family:var(--font-label); font-weight:500; font-size:13px; line-height:16px; letter-spacing:.08em; text-transform:uppercase; color:var(--coral); }
+</style>
+</head>
+<body>
+<div class="cover">
+<svg class="art" viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+<!--
+  blocks      coral 200x240 slab (radius-card 20) bleeding off the top = the lead accent; lavender 216x112 (radius-card); lime disc r56 (radius-round); ground ink
+  arrangement one tall slab with two satellites, the way the page hands one accent to each section in turn
+  pattern     the dot field, cut out of the coral slab in ink at dot-pitch 20 (35 dots, r2): the page's ground is a 20px dot grid, the most specific thing about it
+  scales      dot-pitch 20, radius-card 20, radius-round 50%, border-width 2 for the lime ring
+-->
+<rect class="coral slab" x="500" y="-20" width="200" height="240"/>
+<circle class="cut" cx="530" cy="112" r="2"/><circle class="cut" cx="530" cy="132" r="2"/><circle class="cut" cx="530" cy="152" r="2"/><circle class="cut" cx="530" cy="172" r="2"/><circle class="cut" cx="530" cy="192" r="2"/><circle class="cut" cx="550" cy="112" r="2"/><circle class="cut" cx="550" cy="132" r="2"/><circle class="cut" cx="550" cy="152" r="2"/><circle class="cut" cx="550" cy="172" r="2"/><circle class="cut" cx="550" cy="192" r="2"/><circle class="cut" cx="570" cy="112" r="2"/><circle class="cut" cx="570" cy="132" r="2"/><circle class="cut" cx="570" cy="152" r="2"/><circle class="cut" cx="570" cy="172" r="2"/><circle class="cut" cx="570" cy="192" r="2"/><circle class="cut" cx="590" cy="112" r="2"/><circle class="cut" cx="590" cy="132" r="2"/><circle class="cut" cx="590" cy="152" r="2"/><circle class="cut" cx="590" cy="172" r="2"/><circle class="cut" cx="590" cy="192" r="2"/><circle class="cut" cx="610" cy="112" r="2"/><circle class="cut" cx="610" cy="132" r="2"/><circle class="cut" cx="610" cy="152" r="2"/><circle class="cut" cx="610" cy="172" r="2"/><circle class="cut" cx="610" cy="192" r="2"/><circle class="cut" cx="630" cy="112" r="2"/><circle class="cut" cx="630" cy="132" r="2"/><circle class="cut" cx="630" cy="152" r="2"/><circle class="cut" cx="630" cy="172" r="2"/><circle class="cut" cx="630" cy="192" r="2"/><circle class="cut" cx="650" cy="112" r="2"/><circle class="cut" cx="650" cy="132" r="2"/><circle class="cut" cx="650" cy="152" r="2"/><circle class="cut" cx="650" cy="172" r="2"/><circle class="cut" cx="650" cy="192" r="2"/>
+<rect class="lav slab" x="720" y="24" width="216" height="112"/>
+<circle class="lime" cx="784" cy="212" r="56"/>
+<circle class="ring" cx="896" cy="212" r="38"/>
+</svg>
+<div class="text"><p class="name">DS_retro_1</p><p class="tag">Ink, one accent per section, slab letters, brackets</p></div>
+</div>
+</body>
+</html>

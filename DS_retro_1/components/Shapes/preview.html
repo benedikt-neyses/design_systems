@@ -1,0 +1,36 @@
+<!-- @dsCard group="Foundations" height=560 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shapes</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:48px}
+.pv-k{font-family:var(--font-label);font-feature-settings:var(--feat-label);font-weight:500;font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--active);opacity:.6}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-hint{position:absolute;right:24px;bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.cell{display:grid;gap:16px;align-content:start}
+.demo{height:160px;display:flex;align-items:center;justify-content:center;border:2px solid var(--rule-faint);border-radius:20px;padding:0 24px}
+.fb{display:block;border:2px dashed var(--track)}.fillbox{display:block;width:72px;height:48px;background:currentColor}
+.sw{display:block;width:44px;height:44px;border-radius:50%}
+</style>
+</head>
+<body class="r1-root">
+<div class="pv grid">
+<div class="cell"><span class="pv-k">Brackets 36 × 10, 2px</span><div class="demo"><span class="r1-btn__face button-text">Label</span></div></div>
+<div class="cell"><span class="pv-k">Slashes 30° · 36°</span><div class="demo" style="gap:64px"><span style="width:1px;height:20px;background:currentColor;transform:rotate(30deg)"></span><span style="width:2px;height:112px;background:currentColor;transform:rotate(36deg)"></span></div></div>
+<div class="cell"><span class="pv-k">Card · radius 20</span><div class="demo"><div style="width:220px;height:120px;border:2px solid currentColor;border-radius:20px"></div></div></div>
+<div class="cell"><span class="pv-k">Circles</span><div class="demo" style="gap:20px"><span style="width:48px;height:48px;border-radius:50%;background:currentColor"></span><span style="width:48px;height:48px;border-radius:50%;border:2px solid currentColor"></span><span style="width:96px;height:96px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center"><span style="width:48px;height:48px;border-radius:50%;border:2px solid currentColor"></span></span></div></div>
+<div class="cell"><span class="pv-k">Rules 2px · 1px</span><div class="demo" style="flex-direction:column;align-items:stretch;gap:28px;width:100%"><span style="height:2px;background:currentColor"></span><span style="height:1px;background:currentColor"></span></div></div>
+<div class="cell"><span class="pv-k">Fill: closed → open</span><div class="demo" style="gap:16px"><span class="fb"><span class="fillbox" style="clip-path:var(--fill-closed)"></span></span><span class="fb"><span class="fillbox" style="clip-path:polygon(0 25%,100% 25%,100% 75%,0 75%)"></span></span><span class="fb"><span class="fillbox" style="clip-path:var(--fill-open)"></span></span></div></div>
+<div class="cell"><span class="pv-k">Dot ground 16px</span><div class="demo"><div class="r1-dots" style="width:220px;height:120px;color:var(--active)"></div></div></div>
+<div class="cell"><span class="pv-k">Accents</span><div class="demo" style="gap:12px"><span class="sw" style="background:var(--coral)"></span><span class="sw" style="background:var(--lavender)"></span><span class="sw" style="background:var(--lime)"></span><span class="sw" style="background:var(--ink);outline:2px solid currentColor"></span></div></div>
+</div>
+<script>
+
+</script>
+</body>
+</html>
