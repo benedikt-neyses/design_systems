@@ -1,0 +1,31 @@
+<!-- @dsCard group="Foundations" height=2040 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Typography</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh;background:var(--ink)}
+.pv{padding:48px;display:flex;flex-direction:column;gap:32px}
+.pv-k{font-family:var(--font-mono);font-size:12px;line-height:16px;color:var(--paper);opacity:.6;font-weight:400}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-btn{font-family:var(--font-mono);font-size:14px;color:var(--ink);background:var(--paper);border:0;border-radius:var(--radius-card);height:40px;padding:0 18px;cursor:pointer}
+.pv-btn:hover{background:var(--folder-yellow)}
+.pv-btns{display:flex;gap:10px;flex-wrap:wrap}
+.ty-faces{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:24px;border-bottom:1px solid var(--rule-glass)}
+.ty-face{display:grid;gap:8px}.ty-big{font-size:120px;line-height:1;color:var(--paper)}
+.ty-row{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:baseline;padding-block:10px;border-bottom:1px solid var(--rule-glass)}
+.ty-meta{display:grid;gap:4px}.ty-name{font-family:var(--font-mono);font-size:14px;color:var(--paper)}
+.ty-sample{color:var(--paper);min-width:0;overflow-wrap:anywhere}
+</style>
+</head>
+<body class="mt1-root">
+<div class="pv"><div class="ty-faces"><div class="ty-face"><span class="ty-big" style="font-family:var(--font-display);font-weight:var(--display-weight);text-transform:uppercase">Aa</span><span class="pv-k">display · Founders Grotesk X-Cond Bold → Sofia Sans Extra Condensed 800</span></div><div class="ty-face"><span class="ty-big" style="font-family:var(--font-serif);font-weight:var(--serif-weight);font-variation-settings:var(--serif-variation)">Aa</span><span class="pv-k">serif · Signifier Light → Fraunces 300</span></div><div class="ty-face"><span class="ty-big" style="font-family:var(--font-mono)">Aa</span><span class="pv-k">mono · IBM Plex Mono 400 / 700 (the source's own)</span></div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">hero-title</span><span class="pv-k">Display · 163px at 1440 (width × .119) · 0.8</span></div><div class="hero-title ty-sample" style="font-size:120px">American Modernism</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">heading-1</span><span class="pv-k">Display · clamp(4rem, 2.25rem + 5.833vw, 7.5rem) · 0.8</span></div><div class="heading-1 ty-sample" style="">Frank Gehry</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">heading-2</span><span class="pv-k">Display · clamp(2.66rem, 1.49rem + 3.9vw, 5rem) · 0.8</span></div><div class="heading-2 ty-sample" style="">Louis Kahn</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">about-title</span><span class="pv-k">Display · 3.25rem · 0.8</span></div><div class="about-title ty-sample" style="">Say the word and watch the room nod.</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">heading-4</span><span class="pv-k">Display · 2rem · 1 (note titles)</span></div><div class="heading-4 ty-sample" style="">Robie House (1910)</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">logo</span><span class="pv-k">Display · 2rem · 1 (wordmark slot)</span></div><div class="logo ty-sample" style="">Case Files</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">tab-label</span><span class="pv-k">Serif · 1.625rem · nowrap (folder tabs)</span></div><div class="tab-label ty-sample" style="">Frank Lloyd Wright</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">sheet-text</span><span class="pv-k">Serif · 24px at 1440, 1.75vw, 30px at 1920 · 1.4</span></div><div class="sheet-text ty-sample" style="">The building misbehaves on purpose, and the engineering is what lets it.</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">par-1</span><span class="pv-k">Serif · clamp(1rem, .875rem + .417vw, 1.25rem) · 1.4</span></div><div class="par-1 ty-sample" style="">A project about early twentieth-century American architects and the path they took.</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">body</span><span class="pv-k">Serif · 1rem · 1.4</span></div><div class="body ty-sample" style="">Architecture shaped by place, culture and continuity rather than formal invention alone.</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">par-2</span><span class="pv-k">Mono · 1.125rem · 1.4 (note body)</span></div><div class="par-2 ty-sample" style="">Titanium petals unfold along the river.</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">info</span><span class="pv-k">Mono · 1rem · 1.4 (facts; label 700)</span></div><div class="info ty-sample" style=""><b>Born:</b> February 28, 1929</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">nav</span><span class="pv-k">Mono · 1rem / 2rem (nav, Next)</span></div><div class="nav ty-sample" style="">About</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">caption</span><span class="pv-k">Mono · clamp(.75rem, 0rem + .833vw, 1rem) (categories)</span></div><div class="caption ty-sample" style="">Organic &amp; Early Modernism</div></div><div class="ty-row"><div class="ty-meta"><span class="ty-name">footer</span><span class="pv-k">Mono · .75rem uppercase (footer line)</span></div><div class="footer ty-sample" style="">© 2026 · Crafted with care</div></div></div>
+<script>
+(function(){ var M = window.ModernTabs1; if (!M) return;
+
+})();
+</script>
+</body>
+</html>

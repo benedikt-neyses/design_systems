@@ -1,0 +1,54 @@
+<!-- @dsCard group="Sections" height=900 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AboutPanel</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh;background:var(--ink)}
+.pv{padding:48px;display:flex;flex-direction:column;gap:32px}
+.pv-k{font-family:var(--font-mono);font-size:12px;line-height:16px;color:var(--paper);opacity:.6;font-weight:400}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-btn{font-family:var(--font-mono);font-size:14px;color:var(--ink);background:var(--paper);border:0;border-radius:var(--radius-card);height:40px;padding:0 18px;cursor:pointer}
+.pv-btn:hover{background:var(--folder-yellow)}
+.pv-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+</style>
+</head>
+<body class="mt1-root">
+<div class="mt1-about" id="ab"><div class="mt1-about__inner"><div class="mt1-about__close"><button class="mt1-close mt1-close--dark" aria-label="Close"><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></svg></button></div>
+<div class="mt1-about__content"><div class="mt1-about__left"><h1 class="about-title">Say the word and watch every designer in the room nod.</h1>
+<div class="mt1-gallery"><div class="mt1-gallery__inner"><div class="mt1-gallery__images"><svg role="img" aria-label="Sample photograph" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="photo-house-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8a8a"/><stop offset="1" stop-color="#d8d8d8"/></linearGradient>
+<linearGradient id="photo-house-grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e6e6e"/><stop offset="1" stop-color="#3a3a3a"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#photo-house-sky)"/>
+<path d="M0 170 C80 150 140 160 200 150 S330 140 400 156 V300 H0Z" fill="#9b9b9b"/>
+<rect y="200" width="400" height="100" fill="url(#photo-house-grass)"/>
+<rect x="70" y="150" width="260" height="58" fill="#2a2a2a"/>
+<g fill="#cfcfcf"><rect x="78" y="158" width="25" height="44"/><rect x="109" y="158" width="25" height="44"/><rect x="140" y="158" width="25" height="44"/><rect x="171" y="158" width="25" height="44"/><rect x="202" y="158" width="25" height="44"/><rect x="233" y="158" width="25" height="44"/><rect x="264" y="158" width="25" height="44"/><rect x="295" y="158" width="25" height="44"/></g>
+<rect x="40" y="140" width="320" height="12" fill="#f2f2f2"/><rect x="40" y="152" width="320" height="3" fill="#555"/>
+<rect x="300" y="110" width="40" height="30" fill="#e6e6e6"/><rect x="306" y="116" width="28" height="20" fill="#4a4a4a"/>
+<g stroke="#f2f2f2" stroke-width="2"><line x1="90" y1="208" x2="90" y2="226"/><line x1="112" y1="208" x2="112" y2="226"/><line x1="134" y1="208" x2="134" y2="226"/><line x1="156" y1="208" x2="156" y2="226"/><line x1="178" y1="208" x2="178" y2="226"/><line x1="200" y1="208" x2="200" y2="226"/><line x1="222" y1="208" x2="222" y2="226"/><line x1="244" y1="208" x2="244" y2="226"/><line x1="266" y1="208" x2="266" y2="226"/><line x1="288" y1="208" x2="288" y2="226"/><line x1="310" y1="208" x2="310" y2="226"/></g>
+<rect x="84" y="206" width="236" height="3" fill="#f2f2f2"/></svg><svg role="img" aria-label="Sample photograph" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340">
+<rect width="300" height="340" fill="#cfcfcf"/>
+<path d="M0 0H300V120C220 90 120 140 0 100Z" fill="#b5b5b5"/>
+<path d="M60 340 V120 L150 60 L240 120 V340Z" fill="#e8e8e8"/>
+<path d="M150 60 L240 120 V340 H150Z" fill="#9a9a9a"/>
+<g fill="#5b5b5b"><rect x="72" y="140" width="14" height="22"/><rect x="96" y="140" width="14" height="22"/><rect x="120" y="140" width="14" height="22"/><rect x="72" y="176" width="14" height="22"/><rect x="96" y="176" width="14" height="22"/><rect x="120" y="176" width="14" height="22"/><rect x="72" y="212" width="14" height="22"/><rect x="96" y="212" width="14" height="22"/><rect x="120" y="212" width="14" height="22"/><rect x="72" y="248" width="14" height="22"/><rect x="96" y="248" width="14" height="22"/><rect x="120" y="248" width="14" height="22"/><rect x="72" y="284" width="14" height="22"/><rect x="96" y="284" width="14" height="22"/><rect x="120" y="284" width="14" height="22"/><rect x="162" y="140" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="140" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="140" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="176" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="176" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="176" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="212" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="212" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="212" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="248" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="248" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="248" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="284" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="284" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="284" width="14" height="22" fill="#4a4a4a"/></g>
+<rect y="318" width="300" height="22" fill="#6a6a6a"/></svg></div></div>
+<div class="mt1-gallery__captions"><p>Sample photograph: a house on a slope.</p><p>Sample photograph: a tower in concrete.</p></div></div></div>
+<div class="mt1-about__right"><div class="mt1-about__desc body"><p>Everyone admires the same school, and there is nothing wrong with that. It only becomes a problem when a name stops being a source of thought and becomes a shield against the absence of it.</p>
+<p>Running parallel to the European story were other modernisms. The American one gets the least airtime, which is a mistake, because its contribution to contemporary architecture and visual culture cuts just as deep.</p>
+<p>This project lays those architects out like case files: one folder each, a sheet of facts, and a scrapbook of the buildings.</p></div>
+<div class="mt1-about__signature"><svg viewBox="0 0 600 180" fill="none" data-mt1-signature><path d="M18 120 C40 60 70 30 84 46 C98 62 60 130 52 150 C46 166 70 150 86 122 C104 90 120 70 132 82 C144 94 118 132 132 136 C146 140 160 96 178 92 C196 88 184 132 202 132 C220 132 232 92 250 92 C268 92 256 128 274 130 C292 132 306 80 330 72 C354 64 340 140 362 138 C384 136 396 96 420 98 C444 100 438 126 462 124 C500 120 540 104 582 96" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><p>Your name, Founder of <a href="#">Your Studio</a></p></div></div></div></div>
+<div class="mt1-about__bg"></div></div>
+<div class="pv-btns" style="justify-content:center;padding-bottom:24px"><button class="pv-btn" id="en">Replay enter</button><button class="pv-btn" id="nx">Next image</button></div>
+<script>
+(function(){ var M = window.ModernTabs1; if (!M) return;
+var ab=M.about(document.getElementById('ab')); var g=M.gallery(document.querySelector('.mt1-gallery')); M.signature(document.querySelector('[data-mt1-signature] path'));
+ab.enter(); document.getElementById('en').onclick=function(){ab.enter()}; document.getElementById('nx').onclick=function(){g.next()};
+})();
+</script>
+</body>
+</html>

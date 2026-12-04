@@ -1,0 +1,930 @@
+{
+ "$description": "DS_modern_tabs_1, extracted from mosbyfiles.com. W3C Design Tokens format.",
+ "color": {
+  "base": {
+   "ink": {
+    "$type": "color",
+    "$value": "#191919",
+    "$description": "The ground (`--color-dark`). Page, header glass and the space around the folder stack. Text on it is `paper`."
+   },
+   "paper": {
+    "$type": "color",
+    "$value": "#fdfaf7",
+    "$description": "Text on `ink` (16.91:1) and the About panel ground (`--color-light`). The Next widget's progress fill."
+   },
+   "sheet": {
+    "$type": "color",
+    "$value": "#fffcf9",
+    "$description": "The dossier sheet inside an open folder. Text on it is `ink` (17.2:1)."
+   },
+   "gray": {
+    "$type": "color",
+    "$value": "#787a7f",
+    "$description": "Hero description under the title (`--color-gray`). 4.09:1 on `ink`: the source's own pair, below 4.5:1 for its 20px text. Keep it to the one hero line or move the copy to `paper`."
+   },
+   "black": {
+    "$type": "color",
+    "$value": "#000000",
+    "$description": "Paul Rudolph's folder and the dark-theme ink on yellow (`folder-yellow`, 16.94:1) and on every note colour."
+   },
+   "white": {
+    "$type": "color",
+    "$value": "#ffffff",
+    "$description": "Text on every folder colour except yellow (the source's useThemeColor: light theme = #fff)."
+   }
+  },
+  "surface": {
+   "glass": {
+    "$type": "color",
+    "$value": "#191919cc",
+    "$description": "Header and sub-header fill (80% ink) under backdrop-filter blur(100px)."
+   },
+   "rule-glass": {
+    "$type": "color",
+    "$value": "#ffffff1a",
+    "$description": "1px rule under the header (hsla(0,0%,100%,.1))."
+   },
+   "scrim": {
+    "$type": "color",
+    "$value": "#000000d9",
+    "$description": "Popup backdrop (85% black)."
+   },
+   "sheen": {
+    "$type": "color",
+    "$value": "#ffffff0d",
+    "$description": "5% white overlay on a hovered folder cover and on the cover's back face."
+   }
+  },
+  "folder": {
+   "folder-red": {
+    "$type": "color",
+    "$value": "#d71e1e",
+    "$description": "Folder colour: Irving Gill, Mary Colter (Contextual). White text 5.13:1."
+   },
+   "folder-blue": {
+    "$type": "color",
+    "$value": "#1e4bd7",
+    "$description": "Folder colour: Frank Lloyd Wright, Louis Sullivan; also the popup infobox. White text 6.9:1."
+   },
+   "folder-green": {
+    "$type": "color",
+    "$value": "#0c7866",
+    "$description": "Folder colour: Frank Gehry (Expressive). White text 5.39:1."
+   },
+   "folder-purple": {
+    "$type": "color",
+    "$value": "#581e70",
+    "$description": "Folder colour: Louis Kahn (Monumental). White text 11.45:1."
+   },
+   "folder-yellow": {
+    "$type": "color",
+    "$value": "#ffe927",
+    "$description": "Folder colour: I. M. Pei, and the Next button. Black text only (16.94:1)."
+   },
+   "folder-black": {
+    "$type": "color",
+    "$value": "#000000",
+    "$description": "Folder colour: Paul Rudolph. White text 21:1."
+   }
+  },
+  "note": {
+   "note-yellow": {
+    "$type": "color",
+    "$value": "#ffde7a",
+    "$description": "Scrapbook note paper. Black text 15.98:1."
+   },
+   "note-pink": {
+    "$type": "color",
+    "$value": "#de96a1",
+    "$description": "Scrapbook note paper. Black text 8.98:1."
+   },
+   "note-violet": {
+    "$type": "color",
+    "$value": "#8f93f0",
+    "$description": "Scrapbook note paper. Black text 7.6:1."
+   },
+   "note-blue": {
+    "$type": "color",
+    "$value": "#8eaced",
+    "$description": "Scrapbook note paper. Black text 9.27:1."
+   },
+   "note-teal": {
+    "$type": "color",
+    "$value": "#79b6b2",
+    "$description": "Scrapbook note paper. Black text 9.15:1."
+   },
+   "note-sky": {
+    "$type": "color",
+    "$value": "#79b2ef",
+    "$description": "Scrapbook note paper. Black text 9.43:1."
+   }
+  },
+  "video": {
+   "video-red": {
+    "$type": "color",
+    "$value": "#db0505",
+    "$description": "The video player card under a scrapbook photo. White text 5.2:1."
+   }
+  },
+  "close": {
+   "close-red": {
+    "$type": "color",
+    "$value": "#ff0000",
+    "$description": "Popup close button (CSS `red`); its × is `ink` (4.4:1, an icon)."
+   },
+   "close-dark": {
+    "$type": "color",
+    "$value": "#303030",
+    "$description": "About-page close button; its × is `close-dark-ink` (6.51:1)."
+   },
+   "close-dark-ink": {
+    "$type": "color",
+    "$value": "#b6b6b6",
+    "$description": "The × on `close-dark`."
+   }
+  },
+  "clip": {
+   "clip": {
+    "$type": "color",
+    "$value": "#b7b7b7",
+    "$description": "Paperclip wire on photos and notes."
+   },
+   "clip-dark": {
+    "$type": "color",
+    "$value": "#828282",
+    "$description": "Darker paperclip variant."
+   }
+  },
+  "sheet": {
+   "sheet-rule": {
+    "$type": "color",
+    "$value": "#100f0a",
+    "$description": "1px rule closing the sheet's content area."
+   },
+   "sheet-margin": {
+    "$type": "color",
+    "$value": "#b8b3ae",
+    "$description": "1px margin line right of the punch holes."
+   }
+  },
+  "signature": {
+   "signature": {
+    "$type": "color",
+    "$value": "#b4b4b4",
+    "$description": "About signature caption. 1.99:1 on `paper`: the source's own pair, decorative only. Do not set reading text in it."
+   }
+  }
+ },
+ "fontFamily": {
+  "display": {
+   "$type": "fontFamily",
+   "$value": [
+    "Founders Grotesk",
+    "Sofia Sans Extra Condensed",
+    "Arial Narrow",
+    "sans-serif"
+   ],
+   "$description": "Source: Founders Grotesk X-Condensed Bold (Klim Type Foundry, commercial). Ships with Sofia Sans Extra Condensed at 800, the closest free match in width and colour (within 1% of the source's set width on 'AMERICAN MODERNISM'). Always uppercase."
+  },
+  "serif": {
+   "$type": "fontFamily",
+   "$value": [
+    "Signifier",
+    "Fraunces",
+    "Georgia",
+    "serif"
+   ],
+   "$description": "Source: Signifier Light (Klim, commercial; registered as weight 400 on the site). Ships with Fraunces at 300 with SOFT 0 and WONK 0, which sets within 2% of Signifier's width and keeps its sharp, high-contrast serifs."
+  },
+  "mono": {
+   "$type": "fontFamily",
+   "$value": [
+    "IBM Plex Mono",
+    "ui-monospace",
+    "Menlo",
+    "monospace"
+   ],
+   "$description": "IBM Plex Mono 400 and 700, the source's own face (SIL OFL), shipped as is."
+  }
+ },
+ "typography": {
+  "hero-title": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "163px",
+    "fontWeight": 800,
+    "lineHeight": 0.8,
+    "letterSpacing": "0px"
+   },
+   "$description": "Home hero, one or two words a line. Size = (100vw − 2 × container-offset) × .119 (.105 under a 2:1 aspect, .13 ≤1024, .18 ≤768, .23 ≤480), max 200px. Lines overlap by −.1em; chars rise from their own mask."
+  },
+  "heading-1": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "120px",
+    "fontWeight": 800,
+    "lineHeight": 0.8,
+    "letterSpacing": "0px"
+   },
+   "$description": "Case title above the open folder: clamp(4rem, 2.25rem + 5.833vw, 7.5rem). Chars slide in from the left."
+  },
+  "heading-2": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "80px",
+    "fontWeight": 800,
+    "lineHeight": 0.8,
+    "letterSpacing": "0px"
+   },
+   "$description": "Next-folder title at the end of a case: clamp(2.66rem, 1.49rem + 3.9vw, 5rem)."
+  },
+  "about-title": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "52px",
+    "fontWeight": 800,
+    "lineHeight": 0.8,
+    "letterSpacing": "0px"
+   },
+   "$description": "About panel headline, balanced, 3.25rem."
+  },
+  "heading-4": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "32px",
+    "fontWeight": 800,
+    "lineHeight": 1.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Scrapbook note titles, 2rem (1.875rem under 480px)."
+  },
+  "logo": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "32px",
+    "fontWeight": 800,
+    "lineHeight": 1.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Header wordmark and the case name in the sub-header, 2rem. The source draws its wordmark as SVG; set the name in this style instead."
+  },
+  "heading-3": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "64px",
+    "fontWeight": 800,
+    "lineHeight": 0.92,
+    "letterSpacing": "0px"
+   },
+   "$description": "clamp(2rem, 1.429rem + 2.857vw, 4rem), not uppercase. The source asks for weight 400 but only loads Founders Bold, so it renders bold. Defined, not used on the captured pages."
+  },
+  "tab-label": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.serif}",
+    "fontSize": "26px",
+    "fontWeight": 300,
+    "lineHeight": 1.25,
+    "letterSpacing": "0px"
+   },
+   "$description": "Folder tab names, 1.625rem (20px ≤1024, 15px ≤480), nowrap."
+  },
+  "sheet-text": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.serif}",
+    "fontSize": "24px",
+    "fontWeight": 300,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Dossier text on the sheet: 1.75vw from 1025, 24px from 1440, 30px from 1920 (18px ≤1024, 16px ≤768). First letter is a 5em drop cap; later paragraphs indent 2.5rem."
+  },
+  "par-1": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.serif}",
+    "fontSize": "20px",
+    "fontWeight": 300,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Lead paragraphs (hero description): clamp(1rem, .875rem + .417vw, 1.25rem)."
+  },
+  "next-name": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.serif}",
+    "fontSize": "20px",
+    "fontWeight": 300,
+    "lineHeight": 1.25,
+    "letterSpacing": "0px"
+   },
+   "$description": "Name on the Next widget card, 1.25rem."
+  },
+  "body": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.serif}",
+    "fontSize": "16px",
+    "fontWeight": 300,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Running text (About, infobox), 1rem; the root size is 16px at 1440, 15 at 1025, 14 ≤1024, 13 ≤768, 12 ≤320, 18 at 1920. Paragraphs after the first indent 2.5em."
+  },
+  "par-2": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.mono}",
+    "fontSize": "18px",
+    "fontWeight": 400,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Note body and longer captions, 1.125rem."
+  },
+  "nav": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.mono}",
+    "fontSize": "16px",
+    "fontWeight": 400,
+    "lineHeight": 2.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Header nav items, 1rem / 2rem, opacity .8 → 1 on hover. Also the Next button."
+  },
+  "info": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.mono}",
+    "fontSize": "16px",
+    "fontWeight": 400,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Born / Died facts on the sheet, 1rem; the label line is 700."
+  },
+  "caption": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.mono}",
+    "fontSize": "12px",
+    "fontWeight": 400,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Folder category, cover description, gallery captions: clamp(.75rem, 0rem + .833vw, 1rem)."
+  },
+  "small": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.mono}",
+    "fontSize": "14px",
+    "fontWeight": 400,
+    "lineHeight": 1.4,
+    "letterSpacing": "0px"
+   },
+   "$description": "Next-widget category, infobox source (opacity .5), About signature, 0.875rem."
+  },
+  "footer": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.mono}",
+    "fontSize": "12px",
+    "fontWeight": 400,
+    "lineHeight": 1.25,
+    "letterSpacing": "0px"
+   },
+   "$description": "Footer line: scale, year and credit, .75rem uppercase."
+  }
+ },
+ "spacing": {
+  "container-offset": {
+   "$type": "dimension",
+   "$value": "34px",
+   "$description": "Side gutter at 1440. 32 from 1025, 48 from 1920, 30 ≤1024, 20 ≤768, 18 ≤480. `--container-size` = 100vw − 2 × this."
+  },
+  "header-height": {
+   "$type": "dimension",
+   "$value": "60px",
+   "$description": "Header and sub-header bar (3.75rem)."
+  },
+  "nav-gap": {
+   "$type": "dimension",
+   "$value": "40px",
+   "$description": "Gap between nav items (2.5rem)."
+  },
+  "hero-gap": {
+   "$type": "dimension",
+   "$value": "40px",
+   "$description": "Hero title to description (2.5rem; 1.25rem under a 2:1 aspect)."
+  },
+  "hero-desc-width": {
+   "$type": "dimension",
+   "$value": "800px",
+   "$description": "Hero description measure (50rem)."
+  },
+  "stack-group-offset": {
+   "$type": "dimension",
+   "$value": "60px",
+   "$description": "How far each folder group's top sits below the next (3.75rem); also the category line height."
+  },
+  "stack-rotation-offset": {
+   "$type": "dimension",
+   "$value": "16px",
+   "$description": "How far a tilted folder drops (1rem)."
+  },
+  "tag-height": {
+   "$type": "dimension",
+   "$value": "44px",
+   "$description": "Folder tab height (2.75rem; 2.25rem ≤768)."
+  },
+  "tag-side-width": {
+   "$type": "dimension",
+   "$value": "62px",
+   "$description": "Each curved tab end at 44px (tag-height × 1.409)."
+  },
+  "footer-gap": {
+   "$type": "dimension",
+   "$value": "60px",
+   "$description": "Wind roses to the footer line (3.75rem)."
+  },
+  "wind-rose-gap": {
+   "$type": "dimension",
+   "$value": "12px",
+   "$description": "Gap between wind roses (.75rem)."
+  },
+  "wind-rose-size": {
+   "$type": "dimension",
+   "$value": "80px",
+   "$description": "Max wind rose width (5rem)."
+  },
+  "scale-width": {
+   "$type": "dimension",
+   "$value": "140px",
+   "$description": "Footer scale bar (8.75rem)."
+  },
+  "sheet-clip": {
+   "$type": "dimension",
+   "$value": "80px",
+   "$description": "Punch-hole margin on the sheet (5rem; 4rem ≤768, 2.5rem ≤480)."
+  },
+  "sheet-pad": {
+   "$type": "dimension",
+   "$value": "90px",
+   "$description": "Sheet padding at 1440 (5.625rem; 3rem 1025–1439 and ≤1024, 1.5rem ≤480)."
+  },
+  "sheet-gap": {
+   "$type": "dimension",
+   "$value": "24px",
+   "$description": "Gap between sheet columns' blocks (1.5rem)."
+  },
+  "sheet-para-gap": {
+   "$type": "dimension",
+   "$value": "44px",
+   "$description": "Gap between sheet paragraphs (2.75rem)."
+  },
+  "note-pad-top": {
+   "$type": "dimension",
+   "$value": "80px",
+   "$description": "Note padding top at 1440 (5rem × multiplier 1; .7 from 1025 and ≤1024)."
+  },
+  "note-pad-x": {
+   "$type": "dimension",
+   "$value": "56px",
+   "$description": "Note padding sides (3.5rem × multiplier)."
+  },
+  "note-pad-bottom": {
+   "$type": "dimension",
+   "$value": "112px",
+   "$description": "Note padding bottom (7rem × multiplier)."
+  },
+  "note-gap": {
+   "$type": "dimension",
+   "$value": "50px",
+   "$description": "Note title to body (3.125rem × multiplier)."
+  },
+  "widget-width": {
+   "$type": "dimension",
+   "$value": "220px",
+   "$description": "Next widget card and overscroll button width (13.75rem)."
+  },
+  "widget-height": {
+   "$type": "dimension",
+   "$value": "180px",
+   "$description": "Next widget card height (11.25rem)."
+  },
+  "widget-pad": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "Next widget card padding (1.25rem)."
+  },
+  "button-width": {
+   "$type": "dimension",
+   "$value": "160px",
+   "$description": "Next button resting width (10rem)."
+  },
+  "button-height": {
+   "$type": "dimension",
+   "$value": "56px",
+   "$description": "Next button height (3.5rem)."
+  },
+  "close-size": {
+   "$type": "dimension",
+   "$value": "54px",
+   "$description": "Close button diameter (3.375rem)."
+  },
+  "popup-pad-block": {
+   "$type": "dimension",
+   "$value": "128px",
+   "$description": "Popup top and bottom padding (8rem)."
+  },
+  "popup-sidebar": {
+   "$type": "dimension",
+   "$value": "224px",
+   "$description": "Popup sidebar (14rem)."
+  },
+  "video-pad-y": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "Video card padding block (1.25rem)."
+  },
+  "video-pad-x": {
+   "$type": "dimension",
+   "$value": "30px",
+   "$description": "Video card padding inline (1.875rem)."
+  },
+  "infobox-gap": {
+   "$type": "dimension",
+   "$value": "80px",
+   "$description": "Infobox description to source (5rem)."
+  }
+ },
+ "radius": {
+  "radius-folder": {
+   "$type": "dimension",
+   "$value": "4px",
+   "$description": "Folder tops (`--stack-border-radius`), sheet, notes, video card. The system's only small radius."
+  },
+  "radius-card": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "Next widget card and button, popup infobox (1.25rem)."
+  },
+  "radius-round": {
+   "$type": "dimension",
+   "$value": "50%",
+   "$description": "Close button, punch holes, film reel."
+  }
+ },
+ "shadow": {
+  "shadow-stack": {
+   "$type": "shadow",
+   "$value": "0 -1px 8px rgba(0, 0, 0, 0.15)",
+   "$description": "A hovered folder cover, shown with the `sheen` overlay."
+  },
+  "shadow-folder": {
+   "$type": "shadow",
+   "$value": "1px 0 8px rgba(0, 0, 0, 0.15)",
+   "$description": "Edge of a folder cover, faded in while the cover swings (folder-open, page-turn)."
+  },
+  "shadow-cover": {
+   "$type": "shadow",
+   "$value": "0 0 250px rgba(0, 0, 0, 0.5)",
+   "$description": "Pulse under a folder cover as it swings open (opacity 0 → 1 → 0)."
+  },
+  "shadow-tab-lift": {
+   "$type": "shadow",
+   "$value": "0 -10px 20px rgba(0, 0, 0, 0.5)",
+   "$description": "Under a vertical case tab lifted 10px on hover."
+  }
+ },
+ "easing": {
+  "ease-out-cubic": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.33,
+    1.0,
+    0.68,
+    1.0
+   ],
+   "$description": "GSAP power2.out. Every CSS transition: header show and hide, stack tilt and unfold, tab lift, Next widget, close button, gallery captions."
+  },
+  "ease-out-quart": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.25,
+    1.0,
+    0.5,
+    1.0
+   ],
+   "$description": "GSAP power3.out. Case entrances: title chars, folder rise, sheet, tabs rising, notes landing, About panel."
+  },
+  "ease-out-quint": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.22,
+    1.0,
+    0.36,
+    1.0
+   ],
+   "$description": "GSAP power4.out. Home load: stack drop, groups landing, hero lines; groups returning on folder-close."
+  },
+  "ease-in-out-cubic": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.65,
+    0.0,
+    0.35,
+    1.0
+   ],
+   "$description": "GSAP power2.inOut. Title chars leaving on folder-close."
+  },
+  "ease-in-out-quart": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.76,
+    0.0,
+    0.24,
+    1.0
+   ],
+   "$description": "GSAP power3.inOut. Folder cover swing (1.5s), Flip moves, popup image, home ↔ About, case → About."
+  },
+  "ease-in-out-quint": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.83,
+    0.0,
+    0.17,
+    1.0
+   ],
+   "$description": "GSAP power4.inOut. Stack and groups returning from About."
+  },
+  "ease-in-quad": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.11,
+    0.0,
+    0.5,
+    0.0
+   ],
+   "$description": "GSAP power1.in. Folder lifting away to the next case."
+  },
+  "ease-in-cubic": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.32,
+    0.0,
+    0.67,
+    0.0
+   ],
+   "$description": "GSAP power2.in. Notes dropping out before a folder closes; next folder sliding up."
+  },
+  "ease-in-quart": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.5,
+    0.0,
+    0.75,
+    0.0
+   ],
+   "$description": "GSAP power3.in. Page-turn default."
+  },
+  "ease-linear": {
+   "$value": "linear",
+   "$description": "Scroll-scrubbed parallax of scrapbook items on touch screens."
+  }
+ },
+ "duration": {
+  "duration-150": {
+   "$type": "duration",
+   "$value": "150ms",
+   "$description": "Popup infobox in and out."
+  },
+  "duration-325": {
+   "$type": "duration",
+   "$value": "325ms",
+   "$description": "Header hiding, a vertical tab lifting, close-button press, popup close button and media."
+  },
+  "duration-429": {
+   "$type": "duration",
+   "$value": "429ms",
+   "$description": "Next widget moving between states."
+  },
+  "duration-450": {
+   "$type": "duration",
+   "$value": "450ms",
+   "$description": "Hero text and cover captions fading out as a folder opens."
+  },
+  "duration-500": {
+   "$type": "duration",
+   "$value": "500ms",
+   "$description": "Groups landing on load; notes landing; Next progress fill."
+  },
+  "duration-600": {
+   "$type": "duration",
+   "$value": "600ms",
+   "$description": "About gallery image swap; popup image Flip; case title on folder-next."
+  },
+  "duration-650": {
+   "$type": "duration",
+   "$value": "650ms",
+   "$description": "Every UI transition (header show, stack tilt and unfold, Next widget card); case title chars; hero description."
+  },
+  "duration-700": {
+   "$type": "duration",
+   "$value": "700ms",
+   "$description": "Popup backdrop fade-in."
+  },
+  "duration-750": {
+   "$type": "duration",
+   "$value": "750ms",
+   "$description": "Groups leaving / returning, tabs rising, page turn, About leaving."
+  },
+  "duration-900": {
+   "$type": "duration",
+   "$value": "900ms",
+   "$description": "Hero title lines rising; groups returning on folder-close."
+  },
+  "duration-1000": {
+   "$type": "duration",
+   "$value": "1000ms",
+   "$description": "Case entrance (folder and sheet), About entrance."
+  },
+  "duration-1150": {
+   "$type": "duration",
+   "$value": "1150ms",
+   "$description": "Title chars leaving on folder-close."
+  },
+  "duration-1500": {
+   "$type": "duration",
+   "$value": "1500ms",
+   "$description": "Folder cover swing (open and close) and its Flip."
+  },
+  "duration-2400": {
+   "$type": "duration",
+   "$value": "2400ms",
+   "$description": "About signature drawing itself."
+  },
+  "duration-gallery": {
+   "$type": "duration",
+   "$value": "5000ms",
+   "$description": "About gallery interval."
+  },
+  "stagger-group": {
+   "$type": "duration",
+   "$value": "15ms",
+   "$description": "Folder groups landing on load."
+  },
+  "stagger-char": {
+   "$type": "duration",
+   "$value": "25ms",
+   "$description": "Title characters entering (−25ms for page-turn, right to left)."
+  },
+  "stagger-char-out": {
+   "$type": "duration",
+   "$value": "35ms",
+   "$description": "Title characters leaving on folder-close."
+  },
+  "stagger-group-out": {
+   "$type": "duration",
+   "$value": "100ms",
+   "$description": "Groups sliding away / back on folder-open and folder-close."
+  },
+  "stagger-line": {
+   "$type": "duration",
+   "$value": "200ms",
+   "$description": "Hero title lines (start .4s + line × .2s)."
+  },
+  "stagger-tab": {
+   "$type": "duration",
+   "$value": "-50ms",
+   "$description": "Vertical tabs rising on folder-next, last first."
+  }
+ },
+ "layout": {
+  "stack-width": {
+   "$value": "90%",
+   "$description": "Folder stack width on desktop (calc(90% − .1rem)); 100% ≤1024."
+  },
+  "stack-group-height-lg": {
+   "$value": "80vh",
+   "$description": "Height of the front folder group."
+  },
+  "stack-group-height-sm": {
+   "$value": "20vw",
+   "$description": "What a collapsed group shows: 15vw under a 2:1 aspect, 20vh ≤1024, 15vh ≤480."
+  },
+  "stack-perspective": {
+   "$value": "3000px",
+   "$description": "Perspective on the stack so tilts read as depth."
+  },
+  "stack-rotation-angle": {
+   "$value": "-3deg",
+   "$description": "rotateX of a folder tilting back on hover."
+  },
+  "tag-aspect-ratio": {
+   "$value": "1.409",
+   "$description": "Width ÷ height of a tab end (62 / 44)."
+  },
+  "sheet-aspect": {
+   "$value": "210 / 297",
+   "$description": "The sheet is an A4 page from 1025px."
+  },
+  "photo-tilt": {
+   "$value": "-1.5deg",
+   "$description": "Portrait on the sheet, pivoting at its bottom left."
+  }
+ },
+ "motion": {
+  "lenis-lerp": {
+   "$value": "0.075",
+   "$description": "Smooth scroll lerp (Lenis 1.3.4, driven by the GSAP ticker, lag smoothing off)."
+  },
+  "header-hide-after": {
+   "$value": "300px",
+   "$description": "On a case page the header hides once you scroll down past this; it always hides at the very bottom."
+  },
+  "overscroll-threshold": {
+   "$value": "100px",
+   "$description": "Within this of the bottom, wheel and touch deltas (clamped to 100 each) build overscroll."
+  },
+  "overscroll-full": {
+   "$value": "2000px",
+   "$description": "Overscroll that fills the Next button and opens the next case (350ms later)."
+  },
+  "drag-edge-resistance": {
+   "$value": "0.75",
+   "$description": "Scrapbook items dragged past their bounds (GSAP Draggable, inertia on)."
+  },
+  "drag-throw-resistance": {
+   "$value": "15000",
+   "$description": "How quickly a thrown scrapbook item stops."
+  },
+  "parallax-step": {
+   "$value": "0.02",
+   "$description": "Touch screens: item n drifts n × 2% of the viewport width while it crosses the screen."
+  },
+  "wind-rose-offset": {
+   "$value": "45deg",
+   "$description": "Wind roses point at the cursor: atan2 angle + 90° − 45°."
+  }
+ },
+ "breakpoint": {
+  "bp-320": {
+   "$value": "320px",
+   "$description": "max-width: root 12px."
+  },
+  "bp-480": {
+   "$value": "480px",
+   "$description": "max-width: phone. Tabs 15px, 3.25rem ends; hero 23% of width; no cover descriptions."
+  },
+  "bp-768": {
+   "$value": "768px",
+   "$description": "max-width: root 13px, tabs 2.25rem tall, sheet stacks, footer year hidden."
+  },
+  "bp-1024": {
+   "$value": "1024px",
+   "$description": "max-width: tablet. Root 14px, stack full width, scrapbook scrolls (no drag)."
+  },
+  "bp-1025": {
+   "$value": "1025px",
+   "$description": "min-width: desktop. Root 15px, A4 sheet, sidebar popup, draggable scrapbook."
+  },
+  "bp-1440": {
+   "$value": "1440px",
+   "$description": "min-width: root 16px, 34px gutter (reference width for every px value here)."
+  },
+  "bp-1920": {
+   "$value": "1920px",
+   "$description": "min-width: root 18px, 48px gutter, sheet text 30px."
+  }
+ },
+ "zIndex": {
+  "z-header": {
+   "$value": "1000",
+   "$description": "Fixed header and sub-header."
+  },
+  "z-next": {
+   "$value": "55",
+   "$description": "Fixed Next widget."
+  },
+  "z-cover": {
+   "$value": "100",
+   "$description": "A folder group's cover above its pages."
+  },
+  "z-popup": {
+   "$value": "50",
+   "$description": "Popup sidebar above the image."
+  }
+ }
+}

@@ -1,0 +1,35 @@
+<!-- @dsCard group="Actions" height=780 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NextWidget</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh;background:var(--ink)}
+.pv{padding:48px;display:flex;flex-direction:column;gap:32px}
+.pv-k{font-family:var(--font-mono);font-size:12px;line-height:16px;color:var(--paper);opacity:.6;font-weight:400}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-btn{font-family:var(--font-mono);font-size:14px;color:var(--ink);background:var(--paper);border:0;border-radius:var(--radius-card);height:40px;padding:0 18px;cursor:pointer}
+.pv-btn:hover{background:var(--folder-yellow)}
+.pv-btns{display:flex;gap:10px;flex-wrap:wrap}
+.nx-slot{height:260px;display:flex;align-items:flex-end}.nx-live{height:300px;width:280px;overflow:auto;background:#222;border-radius:4px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px;box-sizing:border-box}
+.nx-live .pv-k:empty{display:none}
+</style>
+</head>
+<body class="mt1-root">
+<div class="pv"><div class="pv-row"><div class="pv-col"><span class="pv-k">Rest</span><div class="nx-slot"><div class="mt1-next " style="--next-bg:var(--folder-purple);--progress:-100%"><a class="mt1-next__info" href="#"><div class="mt1-next__info-inner"><div class="mt1-next__name">Louis Kahn</div><div class="mt1-next__category">Monumental Modernism</div></div></a>
+<a class="mt1-next__action" href="#"><div class="mt1-next__action-inner"><div class="mt1-next__progress-text"><span>Keep scrolling for the next page</span></div><div class="mt1-next__button"><span>Next</span><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11v2h12l-5.5 5.5l1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5L16 11z"/></svg></div></div><div class="mt1-next__progress"></div></a></div></div></div><div class="pv-col"><span class="pv-k">Overscroll at 40%</span><div class="nx-slot"><div class="mt1-next is-overscroll" style="--next-bg:var(--folder-purple);--progress:-60%"><a class="mt1-next__info" href="#"><div class="mt1-next__info-inner"><div class="mt1-next__name">Louis Kahn</div><div class="mt1-next__category">Monumental Modernism</div></div></a>
+<a class="mt1-next__action" href="#"><div class="mt1-next__action-inner"><div class="mt1-next__progress-text"><span>Keep scrolling for the next page</span></div><div class="mt1-next__button"><span>Next</span><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11v2h12l-5.5 5.5l1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5L16 11z"/></svg></div></div><div class="mt1-next__progress"></div></a></div></div></div><div class="pv-col"><span class="pv-k">Full: opens the next case 350ms later</span><div class="nx-slot"><div class="mt1-next is-overscroll" style="--next-bg:var(--folder-purple);--progress:0%"><a class="mt1-next__info" href="#"><div class="mt1-next__info-inner"><div class="mt1-next__name">Louis Kahn</div><div class="mt1-next__category">Monumental Modernism</div></div></a>
+<a class="mt1-next__action" href="#"><div class="mt1-next__action-inner"><div class="mt1-next__progress-text"><span>Keep scrolling for the next page</span></div><div class="mt1-next__button"><span>Next</span><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11v2h12l-5.5 5.5l1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5L16 11z"/></svg></div></div><div class="mt1-next__progress"></div></a></div></div></div><div class="pv-col"><span class="pv-k">Disabled (first 300px)</span><div class="nx-slot"><div class="mt1-next is-disabled" style="--next-bg:var(--folder-purple);--progress:-100%"><a class="mt1-next__info" href="#"><div class="mt1-next__info-inner"><div class="mt1-next__name">Louis Kahn</div><div class="mt1-next__category">Monumental Modernism</div></div></a>
+<a class="mt1-next__action" href="#"><div class="mt1-next__action-inner"><div class="mt1-next__progress-text"><span>Keep scrolling for the next page</span></div><div class="mt1-next__button"><span>Next</span><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11v2h12l-5.5 5.5l1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5L16 11z"/></svg></div></div><div class="mt1-next__progress"></div></a></div></div></div>
+<div class="pv-col"><span class="pv-k">Live: scroll down over this box</span><div class="nx-live" id="lv"><div class="pv-col"><span class="pv-k"></span><div class="nx-slot"><div class="mt1-next " style="--next-bg:var(--folder-purple);--progress:-100%"><a class="mt1-next__info" href="#"><div class="mt1-next__info-inner"><div class="mt1-next__name">Louis Kahn</div><div class="mt1-next__category">Monumental Modernism</div></div></a>
+<a class="mt1-next__action" href="#"><div class="mt1-next__action-inner"><div class="mt1-next__progress-text"><span>Keep scrolling for the next page</span></div><div class="mt1-next__button"><span>Next</span><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11v2h12l-5.5 5.5l1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5L16 11z"/></svg></div></div><div class="mt1-next__progress"></div></a></div></div></div></div></div></div></div>
+<script>
+(function(){ var M = window.ModernTabs1; if (!M) return;
+var lv=document.getElementById('lv'); var w=lv.querySelector('.mt1-next'); var api=M.next(w,{scroller:lv,always:true,eventTarget:lv,onNext:function(){w.style.opacity=.4;setTimeout(function(){w.style.opacity='';api.reset()},900)}});
+lv.addEventListener('wheel',function(e){e.preventDefault()},{passive:false});
+})();
+</script>
+</body>
+</html>
