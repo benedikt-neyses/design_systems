@@ -1,0 +1,93 @@
+<!-- @dsCard group="Foundations" height=980 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Motion</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh;background:var(--ink)}
+.pv{padding:48px;display:flex;flex-direction:column;gap:32px}
+.pv-k{font-family:var(--font-mono);font-size:12px;line-height:16px;color:var(--paper);opacity:.6;font-weight:400}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-btn{font-family:var(--font-mono);font-size:14px;color:var(--ink);background:var(--paper);border:0;border-radius:var(--radius-card);height:40px;padding:0 18px;cursor:pointer}
+.pv-btn:hover{background:var(--folder-yellow)}
+.pv-btns{display:flex;gap:10px;flex-wrap:wrap}
+.mo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.mo-tile{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-rows:240px auto;background:#222;border-radius:4px;overflow:hidden;position:relative}
+.mo-tile:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+.mo-stage{position:relative;overflow:hidden;background:var(--ink);perspective:3000px}
+.mo-meta{display:grid;gap:6px;padding:14px 16px 16px;padding-right:76px}
+.mo-name{font-family:var(--font-display);font-weight:var(--display-weight);text-transform:uppercase;font-size:24px;line-height:1;color:var(--paper)}
+.mo-curve{opacity:.9}
+.mo-plot{position:absolute;right:14px;bottom:14px;width:52px;height:60px;color:var(--paper);opacity:.8}
+.mo-g{position:absolute;left:16px;right:16px;bottom:0;height:150px;border-radius:4px 4px 0 0;transform-origin:bottom}
+.mo-word{position:absolute;left:16px;top:24px;font-family:var(--font-display);font-weight:var(--display-weight);text-transform:uppercase;font-size:44px;line-height:.8;color:var(--paper);width:min-content}
+.mo-folder{position:absolute;left:24px;right:24px;top:40px;bottom:24px;background:var(--folder-green);border-radius:0 4px 4px 0}
+.mo-folder .sh{position:absolute;inset:14px 14px 14px 20px;background:var(--sheet);border-radius:4px}
+.mo-cover{position:absolute;inset:0;background:var(--folder-blue);transform-origin:left;border-radius:inherit;backface-visibility:hidden}
+.mo-hdr{position:absolute;left:0;right:0;top:0;height:44px;background:var(--glass);border-bottom:1px solid var(--rule-glass);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:var(--display-weight);text-transform:uppercase;color:var(--paper);font-size:22px}
+.mo-lines{position:absolute;left:24px;right:24px;top:70px;display:grid;gap:12px}.mo-lines i{display:block;height:10px;background:#333;border-radius:2px}
+.mo-gal{position:absolute;inset:30px 40px;overflow:hidden}.mo-gal>*{position:absolute;inset:0;width:100%;height:100%}
+.mo-next{position:absolute;right:20px;bottom:20px;transform:scale(.9);transform-origin:bottom right}
+.mo-sig{position:absolute;left:20px;right:20px;top:60px;color:var(--paper)}
+</style>
+</head>
+<body class="mt1-root">
+<div class="pv"><span class="pv-k">Click a tile to replay. The small plot is the real curve.</span><div class="mo-grid"><button class="mo-tile" data-m="load" style="--tile:var(--folder-blue)"><div class="mo-stage" data-stage="load"></div>
+<div class="mo-meta"><span class="mo-name">Home load</span><span class="pv-k">Stack yPercent −50 → 0; groups yPercent 200, scale 1.75 → 0, 1 (500ms, stagger 15ms); title chars rise 100% (900ms at .4 + line × .2s).</span><span class="pv-k mo-curve">ease-out-quint · power4.out</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C22.0 0 36.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="tilt" style="--tile:var(--folder-purple)"><div class="mo-stage" data-stage="tilt"></div>
+<div class="mo-meta"><span class="mo-name">Stack tilt</span><span class="pv-k">Pages before the hovered one and groups in front: translateY(1rem) rotateX(−3deg), 650ms.</span><span class="pv-k mo-curve">ease-out-cubic · power2.out (CSS)</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C33.0 0 68.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="swing" style="--tile:var(--folder-green)"><div class="mo-stage" data-stage="swing"></div>
+<div class="mo-meta"><span class="mo-name">Cover swing</span><span class="pv-k">Folder cover rotateY 0 → −180deg about its left edge, 1500ms; shadow pulses .25–.9s; tabs rise at .85s.</span><span class="pv-k mo-curve">ease-in-out-quart · power3.inOut</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C76.0 100 24.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="chars" style="--tile:var(--folder-red)"><div class="mo-stage" data-stage="chars"></div>
+<div class="mo-meta"><span class="mo-name">Case title</span><span class="pv-k">Chars xPercent −100 → 0, opacity 0 → 1, 650ms, 25ms apart.</span><span class="pv-k mo-curve">ease-out-quart · power3.out</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C25.0 0 50.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="header" style="--tile:var(--folder-black)"><div class="mo-stage" data-stage="header"></div>
+<div class="mo-meta"><span class="mo-name">Header hide</span><span class="pv-k">translateY(−100%) in 325ms when scrolling down past 300px on a case; back in 650ms.</span><span class="pv-k mo-curve">ease-out-cubic · power2.out (CSS)</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C33.0 0 68.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="gallery" style="--tile:var(--folder-blue)"><div class="mo-stage" data-stage="gallery"></div>
+<div class="mo-meta"><span class="mo-name">Gallery swap</span><span class="pv-k">Current image yPercent 0 → −110, next 110 → 0, 600ms every 5s; captions crossfade 650ms.</span><span class="pv-k mo-curve">ease-out-cubic · power2.out</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C33.0 0 68.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="next" style="--tile:var(--folder-purple)"><div class="mo-stage" data-stage="next"></div>
+<div class="mo-meta"><span class="mo-name">Next overscroll</span><span class="pv-k">Card collapses to 56px and drops 4.5rem; button widens 160 → 220px (650ms); paper fill follows overscroll (500ms).</span><span class="pv-k mo-curve">ease-out-cubic · power2.out (CSS)</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C33.0 0 68.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button><button class="mo-tile" data-m="sign" style="--tile:var(--folder-green)"><div class="mo-stage" data-stage="sign"></div>
+<div class="mo-meta"><span class="mo-name">Signature</span><span class="pv-k">Stroke draws 0 → 100% in 2400ms when it enters the viewport ('power5.inOut' is not a GSAP ease, so GSAP plays power1.out).</span><span class="pv-k mo-curve">ease-out-quad · power1.out</span></div><svg class="mo-plot" viewBox="-4 -24 108 128" aria-hidden="true"><path d="M0 100 C50.0 0 89.0 0 100 0" fill="none" stroke="currentColor" stroke-width="3"/><circle class="mo-dot" r="5" cx="0" cy="100" fill="currentColor"/></svg></button></div></div>
+<script>
+(function(){ var M = window.ModernTabs1; if (!M) return;
+
+var $ = function(s,c){return (c||document).querySelector(s)}, all = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var S = {};
+S.load = function(st){ st.innerHTML = '<span class="mo-word">American Modernism</span>' + ['--folder-blue','--folder-green','--folder-purple','--folder-red'].map(function(c,i){return '<div class="mo-g" style="background:var('+c+');height:'+(140-i*30)+'px"></div>'}).join(''); var w=$('.mo-word',st); w._mt1split=null; M.split(w);
+  var steps=[{targets:all('.mo-g',st),from:{transform:'translateY(200%) scale(1.75)'},to:{transform:'none'},duration:.5,stagger:.015,at:0}];
+  M.split(w).lines.forEach(function(l,v){steps.push({targets:all('.mt1-char',l),from:{transform:'translateY(100%)',opacity:0},to:{transform:'none',opacity:1},duration:.9,at:.4+v*.2})});
+  return M.timeline(steps,{ease:'power4.out'}); };
+S.tilt = function(st){ st.innerHTML = '<div class="mo-g" style="background:var(--folder-purple);height:190px"></div><div class="mo-g" style="background:var(--folder-red);height:120px"></div>'; var g=all('.mo-g',st)[1];
+  g.style.transition='transform 650ms var(--ease-out-cubic)'; requestAnimationFrame(function(){requestAnimationFrame(function(){g.style.transform='translateY(16px) rotateX(-3deg)'; setTimeout(function(){g.style.transform=''},1400)})}); return {duration:2}; };
+S.swing = function(st){ st.innerHTML = '<div class="mo-folder"><div class="sh"></div><div class="mo-cover"></div></div>'; return M.timeline([{targets:$('.mo-cover',st),from:{transform:'rotateY(0deg)'},to:{transform:'rotateY(-180deg)'},duration:1.5,ease:'power3.inOut',keep:true}]); };
+S.chars = function(st){ st.innerHTML = '<span class="mo-word" style="top:90px;font-size:64px">Frank Gehry</span>'; return M.caseTitle($('.mo-word',st)); };
+S.header = function(st){ st.innerHTML = '<div class="mo-hdr">Frank Gehry</div><div class="mo-lines"><i></i><i style="width:80%"></i><i></i><i style="width:60%"></i><i></i></div>'; var h=$('.mo-hdr',st);
+  h.style.transition='transform 325ms var(--ease-out-cubic)'; requestAnimationFrame(function(){requestAnimationFrame(function(){h.style.transform='translateY(-100%)'; setTimeout(function(){h.style.transition='transform 650ms var(--ease-out-cubic)';h.style.transform=''},900)})}); return {duration:2}; };
+S.gallery = function(st){ st.innerHTML = '<div class="mo-gal">'+document.getElementById('ph1').innerHTML+document.getElementById('ph2').innerHTML+'</div>'; var k=st.querySelector('.mo-gal').children;
+  M.tween(k[0],{from:{transform:'translateY(0)'},to:{transform:'translateY(-110%)'},duration:.6,ease:'power2.out',keep:true}); return {finished:Promise.resolve(M.tween(k[1],{from:{transform:'translateY(110%)'},to:{transform:'none'},duration:.6,ease:'power2.out',keep:true}))}; };
+S.next = function(st){ st.innerHTML = document.getElementById('nx').innerHTML; var n=$('.mt1-next',st); var p=-100;
+  requestAnimationFrame(function(){ n.classList.add('is-overscroll'); var t=setInterval(function(){p+=10; n.style.setProperty('--progress',p+'%'); if(p>=0){clearInterval(t); setTimeout(function(){n.classList.remove('is-overscroll'); n.style.setProperty('--progress','-100%')},700)}},120); }); return {duration:3}; };
+S.sign = function(st){ st.innerHTML = '<svg class="mo-sig" viewBox="0 0 600 180" fill="none"><path d="M18 120 C40 60 70 30 84 46 C98 62 60 130 52 150 C46 166 70 150 86 122 C104 90 120 70 132 82 C144 94 118 132 132 136 C146 140 160 96 178 92 C196 88 184 132 202 132 C220 132 232 92 250 92 C268 92 256 128 274 130 C292 132 306 80 330 72 C354 64 340 140 362 138 C384 136 396 96 420 98 C444 100 438 126 462 124 C500 120 540 104 582 96" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>'; M.signature($('path',st),{immediate:true}); return {duration:2.4}; };
+all('.mo-tile').forEach(function(t){ var k=t.getAttribute('data-m'), st=t.querySelector('.mo-stage');
+  function run(){ var dot=t.querySelector('.mo-dot'); var r=S[k](st); var d=(r&&r.duration)||1.5;
+    dot.animate([{offsetDistance:'0%'}],{duration:1}); var pth=t.querySelector('.mo-plot path'); var L=pth.getTotalLength(); var t0=performance.now();
+    (function f(now){var p=Math.min(1,(now-t0)/(d*1000)); var pt=pth.getPointAtLength(L*p); dot.setAttribute('cx',(p*100).toFixed(1)); dot.setAttribute('cy',pt.y.toFixed(1)); if(p<1) requestAnimationFrame(f)})(t0); }
+  t.addEventListener('click', run); setTimeout(run, 300); });
+
+})();
+</script>
+<template id="ph1"><svg role="img" aria-label="Sample photograph" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="photo-house-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8a8a"/><stop offset="1" stop-color="#d8d8d8"/></linearGradient>
+<linearGradient id="photo-house-grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e6e6e"/><stop offset="1" stop-color="#3a3a3a"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#photo-house-sky)"/>
+<path d="M0 170 C80 150 140 160 200 150 S330 140 400 156 V300 H0Z" fill="#9b9b9b"/>
+<rect y="200" width="400" height="100" fill="url(#photo-house-grass)"/>
+<rect x="70" y="150" width="260" height="58" fill="#2a2a2a"/>
+<g fill="#cfcfcf"><rect x="78" y="158" width="25" height="44"/><rect x="109" y="158" width="25" height="44"/><rect x="140" y="158" width="25" height="44"/><rect x="171" y="158" width="25" height="44"/><rect x="202" y="158" width="25" height="44"/><rect x="233" y="158" width="25" height="44"/><rect x="264" y="158" width="25" height="44"/><rect x="295" y="158" width="25" height="44"/></g>
+<rect x="40" y="140" width="320" height="12" fill="#f2f2f2"/><rect x="40" y="152" width="320" height="3" fill="#555"/>
+<rect x="300" y="110" width="40" height="30" fill="#e6e6e6"/><rect x="306" y="116" width="28" height="20" fill="#4a4a4a"/>
+<g stroke="#f2f2f2" stroke-width="2"><line x1="90" y1="208" x2="90" y2="226"/><line x1="112" y1="208" x2="112" y2="226"/><line x1="134" y1="208" x2="134" y2="226"/><line x1="156" y1="208" x2="156" y2="226"/><line x1="178" y1="208" x2="178" y2="226"/><line x1="200" y1="208" x2="200" y2="226"/><line x1="222" y1="208" x2="222" y2="226"/><line x1="244" y1="208" x2="244" y2="226"/><line x1="266" y1="208" x2="266" y2="226"/><line x1="288" y1="208" x2="288" y2="226"/><line x1="310" y1="208" x2="310" y2="226"/></g>
+<rect x="84" y="206" width="236" height="3" fill="#f2f2f2"/></svg></template><template id="ph2"><svg role="img" aria-label="Sample photograph" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340">
+<rect width="300" height="340" fill="#cfcfcf"/>
+<path d="M0 0H300V120C220 90 120 140 0 100Z" fill="#b5b5b5"/>
+<path d="M60 340 V120 L150 60 L240 120 V340Z" fill="#e8e8e8"/>
+<path d="M150 60 L240 120 V340 H150Z" fill="#9a9a9a"/>
+<g fill="#5b5b5b"><rect x="72" y="140" width="14" height="22"/><rect x="96" y="140" width="14" height="22"/><rect x="120" y="140" width="14" height="22"/><rect x="72" y="176" width="14" height="22"/><rect x="96" y="176" width="14" height="22"/><rect x="120" y="176" width="14" height="22"/><rect x="72" y="212" width="14" height="22"/><rect x="96" y="212" width="14" height="22"/><rect x="120" y="212" width="14" height="22"/><rect x="72" y="248" width="14" height="22"/><rect x="96" y="248" width="14" height="22"/><rect x="120" y="248" width="14" height="22"/><rect x="72" y="284" width="14" height="22"/><rect x="96" y="284" width="14" height="22"/><rect x="120" y="284" width="14" height="22"/><rect x="162" y="140" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="140" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="140" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="176" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="176" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="176" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="212" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="212" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="212" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="248" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="248" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="248" width="14" height="22" fill="#4a4a4a"/><rect x="162" y="284" width="14" height="22" fill="#4a4a4a"/><rect x="186" y="284" width="14" height="22" fill="#4a4a4a"/><rect x="210" y="284" width="14" height="22" fill="#4a4a4a"/></g>
+<rect y="318" width="300" height="22" fill="#6a6a6a"/></svg></template><template id="nx"><div class="mo-next"><div class="mt1-next" style="--next-bg:var(--folder-purple)"><div class="mt1-next__info"><div class="mt1-next__info-inner"><div class="mt1-next__name">Louis Kahn</div><div class="mt1-next__category">Monumental Modernism</div></div></div><div class="mt1-next__action"><div class="mt1-next__action-inner"><div class="mt1-next__progress-text"><span>Keep scrolling for the next page</span></div><div class="mt1-next__button"><span>Next</span><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11v2h12l-5.5 5.5l1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5L16 11z"/></svg></div></div><div class="mt1-next__progress"></div></div></div></div></template>
+</body>
+</html>

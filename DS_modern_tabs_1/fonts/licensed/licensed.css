@@ -1,0 +1,12 @@
+/* Optional: the source's own faces. Load this AFTER components/bundle.css (which repeats the weight knobs), and only if you hold a
+   licence for them: Founders Grotesk X-Condensed and Signifier are commercial typefaces from Klim Type Foundry (klim.co.nz).
+   Put the files in this folder: they are git-ignored on purpose; never commit them.
+   --font-display and --font-serif already list "Founders Grotesk" and "Signifier" first; this file adds the faces and sets the
+   weights the source declares (the free stand-ins need heavier / lighter instances and Fraunces' soft axes switched off). */
+@font-face{font-family:"Founders Grotesk";src:url(founders-grotesk-x-condensed-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Signifier";src:url(signifier-light.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --display-weight: 700;
+  --serif-weight: 400;
+  --serif-variation: normal;
+}

@@ -1,0 +1,49 @@
+<!-- @dsCard group="Foundations" height=620 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shapes</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh;background:var(--ink)}
+.pv{padding:48px;display:flex;flex-direction:column;gap:32px}
+.pv-k{font-family:var(--font-mono);font-size:12px;line-height:16px;color:var(--paper);opacity:.6;font-weight:400}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-btn{font-family:var(--font-mono);font-size:14px;color:var(--ink);background:var(--paper);border:0;border-radius:var(--radius-card);height:40px;padding:0 18px;cursor:pointer}
+.pv-btn:hover{background:var(--folder-yellow)}
+.pv-btns{display:flex;gap:10px;flex-wrap:wrap}
+.sh-grid{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:48px;align-items:start}
+.sh-fig{margin:0;display:grid;gap:16px}
+.sh-tab{position:relative;padding:40px 0 0 0}.sh-tab .mt1-tag{margin-left:4px}
+.sh-body{height:200px;border-radius:4px 4px 0 0}
+.sh-dim{position:absolute;font-family:var(--font-mono);font-size:12px;color:var(--paper)}
+.sh-dim--h{left:400px;top:52px}.sh-dim--w{left:0;top:6px}.sh-dim--r{left:16px;top:150px;color:var(--white)}
+.sh-stack{position:relative;height:440px;perspective:3000px}
+.sh-g{position:absolute;left:0;right:0;bottom:0;background:var(--c);border-radius:4px 4px 0 0;transform-origin:bottom}
+.sh-g--tilt{transform:translateY(16px) rotateX(-3deg)}
+.sh-note{position:absolute;right:16px;font-family:var(--font-mono);font-size:12px;color:var(--white);z-index:2}
+.sh-radii{display:grid;gap:16px}
+.sh-r{height:120px;background:var(--sheet);display:flex;align-items:flex-end;padding:14px}.sh-r .pv-k{color:var(--ink);opacity:1}
+.sh-r--round{width:120px;border-radius:50%;background:var(--close-red);justify-content:center;align-items:center}
+</style>
+</head>
+<body class="mt1-root">
+<div class="pv"><div class="sh-grid">
+<figure class="sh-fig"><div class="sh-tab"><div class="mt1-tag" style="--tag-bg:var(--folder-blue);--tag-color:var(--white)"><svg class="mt1-tag__side mt1-tag__start" viewBox="0 0 62 44" preserveAspectRatio="none" aria-hidden="true"><path d="M1.1449 -2.54901e-05L-521.145 -2.66006e-06C-531.065 -2.22644e-06 -540.343 4.90374 -545.932 13.0999L-558.55 31.6066C-563.837 39.3607 -572.615 44 -582 44L62 44C52.6151 44 43.8369 39.3607 38.5499 31.6066L25.9318 13.0999C20.3434 4.90373 11.0649 -2.59237e-05 1.1449 -2.54901e-05Z" fill="currentColor"/></svg><div class="mt1-tag__middle"><span>Frank Lloyd Wright</span></div><svg class="mt1-tag__side mt1-tag__end" viewBox="0 0 62 44" preserveAspectRatio="none" aria-hidden="true"><path d="M1.1449 -2.54901e-05L-521.145 -2.66006e-06C-531.065 -2.22644e-06 -540.343 4.90374 -545.932 13.0999L-558.55 31.6066C-563.837 39.3607 -572.615 44 -582 44L62 44C52.6151 44 43.8369 39.3607 38.5499 31.6066L25.9318 13.0999C20.3434 4.90373 11.0649 -2.59237e-05 1.1449 -2.54901e-05Z" fill="currentColor"/></svg></div><div class="sh-body" style="background:var(--folder-blue)"></div>
+<span class="sh-dim sh-dim--h">44px · tag-height</span><span class="sh-dim sh-dim--w">62px · tag-side-width (44 × 1.409)</span><span class="sh-dim sh-dim--r">4px · radius-folder</span></div>
+<figcaption class="pv-k">The tab: a straight label between two mirrored S-curves (one path, flipped). It sits 1px into the folder so the seam disappears.</figcaption></figure>
+<figure class="sh-fig"><div class="sh-stack">
+<div class="sh-g" style="--c:var(--folder-blue);top:0"></div><div class="sh-g" style="--c:var(--folder-green);top:60px"></div><div class="sh-g sh-g--tilt" style="--c:var(--folder-purple);top:120px"></div><div class="sh-g sh-g--tilt" style="--c:var(--folder-red);top:180px"></div>
+<span class="sh-note" style="top:22px">60px · stack-group-offset</span><span class="sh-note" style="top:142px">rotateX(−3deg), +16px · on hover</span></div>
+<figcaption class="pv-k">The stack: each group sits 60px lower than the one behind it. Groups in front of the hovered one tip back 3° from their bottom edge.</figcaption></figure>
+<figure class="sh-fig"><div class="sh-radii"><div class="sh-r" style="border-radius:var(--radius-folder)"><span class="pv-k">4px folder, sheet, note</span></div><div class="sh-r" style="border-radius:var(--radius-card);background:var(--folder-yellow)"><span class="pv-k" style="color:var(--black);opacity:1">20px widget, infobox</span></div><div class="sh-r sh-r--round"><span class="pv-k" style="color:var(--ink);opacity:1">50%</span></div></div>
+<figcaption class="pv-k">Three radii only. Everything else is a straight edge or a hinge.</figcaption></figure>
+</div></div>
+<script>
+(function(){ var M = window.ModernTabs1; if (!M) return;
+
+})();
+</script>
+</body>
+</html>

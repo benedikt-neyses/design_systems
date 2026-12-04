@@ -1,0 +1,42 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script>
+<meta charset="utf-8">
+<title>DS_modern_tabs_1</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ink); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; left:0; top:0; }
+  .text { position:absolute; left:24px; bottom:24px; max-width:400px; }
+  .name { margin:0; font-family:var(--font-display); font-weight:var(--display-weight); font-size:80px; line-height:.82; color:var(--paper); }
+  .tag { margin:14px 0 0; font-family:var(--font-mono); font-size:13px; line-height:16px; color:var(--gray); }
+</style>
+</head>
+<body>
+<div class="cover">
+<svg class="art" viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+<!--
+  blocks      four folder bands (blue, green, purple, red) stacked 56px apart on the ink ground, bleeding off the right and bottom edges
+  arrangement the home page's folder stack seen front-on: each band is a category, the front one (red) is the open folder
+  pattern     the tab silhouette: a raised label with sloped shoulders on the top edge of every band, in each case's own colour, spaced so no two overlap (the ghost-tab rule)
+  scales      stack-group-offset 56 (60px at source, rounded to the 288 frame), radius-folder 4, tag shoulders follow tag-aspect-ratio 1.409
+-->
+<path style="fill:var(--folder-blue)" d="M480 28 C498 28 498 -2 520 -2 H590 C612 -2 612 28 630 28 Z"/>
+<path style="fill:var(--folder-red)" d="M690 28 C708 28 708 -2 730 -2 H800 C822 -2 822 28 840 28 Z"/>
+<rect style="fill:var(--folder-blue)" x="440" y="28" width="560" height="260" rx="4"/>
+<path style="fill:var(--folder-green)" d="M480 84 C498 84 498 54 520 54 H590 C612 54 612 84 630 84 Z"/>
+<rect style="fill:var(--folder-green)" x="440" y="84" width="560" height="204" rx="4"/>
+<path style="fill:var(--folder-purple)" d="M480 140 C498 140 498 110 520 110 H590 C612 110 612 140 630 140 Z"/>
+<path style="fill:var(--folder-yellow)" d="M660 140 C678 140 678 110 700 110 H770 C792 110 792 140 810 140 Z"/>
+<path style="fill:var(--folder-black)" d="M840 140 C858 140 858 110 880 110 H950 C972 110 972 140 990 140 Z"/>
+<rect style="fill:var(--folder-purple)" x="440" y="140" width="560" height="148" rx="4"/>
+<path style="fill:var(--folder-red)" d="M480 196 C498 196 498 166 520 166 H590 C612 166 612 196 630 196 Z"/>
+<path style="fill:var(--folder-blue)" d="M680 196 C698 196 698 166 720 166 H790 C812 166 812 196 830 196 Z"/>
+<rect style="fill:var(--folder-red)" x="440" y="196" width="560" height="92" rx="4"/>
+</svg>
+<div class="text"><p class="name">DS_modern<br>tabs_1</p><p class="tag">Case-file folders, tabbed and stacked</p></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!-- @dsCard group="Actions" height=200 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CloseButton</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh;background:var(--ink)}
+.pv{padding:48px;display:flex;flex-direction:column;gap:32px}
+.pv-k{font-family:var(--font-mono);font-size:12px;line-height:16px;color:var(--paper);opacity:.6;font-weight:400}
+.pv-row{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.pv-col{display:grid;gap:14px;justify-items:start}
+.pv-btn{font-family:var(--font-mono);font-size:14px;color:var(--ink);background:var(--paper);border:0;border-radius:var(--radius-card);height:40px;padding:0 18px;cursor:pointer}
+.pv-btn:hover{background:var(--folder-yellow)}
+.pv-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+</style>
+</head>
+<body class="mt1-root">
+<div class="pv"><div class="pv-row">
+<div class="pv-col"><span class="pv-k">Popup · rest</span><button class="mt1-close" aria-label="Close"><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></svg></button></div>
+<div class="pv-col"><span class="pv-k">Hover (button .97, icon 1.03)</span><button class="mt1-close is-hover" aria-label="Close"><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></svg></button></div>
+<div class="pv-col"><span class="pv-k">Pressed (icon 1.2)</span><button class="mt1-close is-hover is-active" aria-label="Close"><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></svg></button></div>
+<div class="pv-col"><span class="pv-k">About · rest</span><button class="mt1-close mt1-close--dark" aria-label="Close"><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></svg></button></div>
+<div class="pv-col"><span class="pv-k">About · hover</span><button class="mt1-close mt1-close--dark is-hover" aria-label="Close"><svg class="mt1-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 13.4l-4.9 4.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.9-4.9l-4.9-4.9q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275l4.9 4.9l4.9-4.9q.275-.275.7-.275t.7.275t.275.7t-.275.7L13.4 12l4.9 4.9q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></svg></button></div>
+</div></div>
+<script>
+(function(){ var M = window.ModernTabs1; if (!M) return;
+
+})();
+</script>
+</body>
+</html>
