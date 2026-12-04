@@ -1,6 +1,6 @@
 # design_systems
 
-A collection of design systems, each one taken from a website Ben likes. Every system lives in its own folder and is ready to drop into a page: tokens, fonts, styled components, a small motion runtime, and a brand book. Nothing to install and no framework required.
+A collection of design systems, each one taken from a website I like. Every system lives in its own folder and is ready to drop into a page: tokens, fonts, styled components, a small motion runtime, and a brand book. Nothing to install and no framework required.
 
 ## The systems
 
