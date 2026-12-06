@@ -1,0 +1,29 @@
+<!-- @dsCard group="Actions" height=300 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pill</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.pl-row{display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:start}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv"><div class="pl-row">
+<div class="p1-card" style="--card-bg:var(--yellow);min-height:200px"><div class="p1-card__top"><span class="p1-label">Locations</span></div><div class="p1-card__middle"><p class="subtitle">Opening</p><div class="p1-tags" style="margin-top:12px"><span class="p1-tag">Coming soon</span><span class="p1-tags__and">and</span><span class="p1-tag" style="--tag-bg:var(--coral)">Move-in ready!</span></div></div></div>
+<div class="pv-col"><p class="pv-k">Label: names a card, top-left, outlined in its ink. As a link it fills black on hover.</p><div class="pv-row" style="align-items:center"><span class="p1-label">Community</span><span class="p1-label">Our rooms</span><a href=# class="p1-label">Hover me</a></div>
+<p class="pv-k" style="margin-top:26px">Tag: a small filled state. Sand for later, coral for now.</p><div class="p1-tags"><span class="p1-tag" style="--tag-bg:var(--white)">Coming soon</span><span class="p1-tag" style="--tag-bg:var(--coral)">Move-in ready!</span><span class="p1-tag" style="--tag-bg:var(--green-light)">2 rooms left</span></div></div>
+</div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- @dsCard group="Content" height=360 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PixelIcon</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.px-row{display:grid;grid-template-columns:repeat(5,1fr);gap:22.5px}.px-cell{display:flex;flex-direction:column;gap:12px;padding:22px;border-radius:var(--radius-card)}.px-cell .caption{font-weight:700}.px-cell[style*="black"] .caption{color:var(--white)}.px-cell[style*="black"] .p1-pixel,.px-cell[style*="black"] .p1-pixel>i{border-color:#ffffff40}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv"><div class="px-row">
+<div class="px-cell" style="background:var(--blue)"><div data-pixel="smile" data-color="green-light" aria-label="smile"></div><span class="caption">smile · green-light</span></div><div class="px-cell" style="background:var(--blue)"><div data-pixel="house" data-color="red" aria-label="house"></div><span class="caption">house · red</span></div><div class="px-cell" style="background:var(--blue)"><div data-pixel="heart" data-color="yellow" aria-label="heart"></div><span class="caption">heart · yellow</span></div><div class="px-cell" style="background:var(--black)"><div data-pixel="bolt" data-color="yellow-light" aria-label="bolt"></div><span class="caption">bolt · yellow-light</span></div>
+<div class="px-cell px-draw" style="background:var(--purple)"><div id="draw" aria-label="heart, drawn"></div><button class="p1-cta" data-no-fill type="button" id="redraw" style="margin-top:12px"><span>Draw again</span></button></div>
+</div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+var d=document.getElementById('draw'); P.pixel(d,'heart',{color:'yellow-light',draw:true}); document.getElementById('redraw').addEventListener('click',function(){P.pixel(d,'heart',{color:'yellow-light',draw:true});});
+})();
+</script>
+</body>
+</html>

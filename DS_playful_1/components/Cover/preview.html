@@ -1,0 +1,37 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js"></script>
+<meta charset="utf-8">
+<title>DS_playful_1</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--sand); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; left:0; top:0; }
+  .rule { stroke:var(--black); stroke-width:1; fill:none; }
+  .text { position:absolute; left:24px; bottom:26px; max-width:912px; }
+  .name { margin:0; font-family:var(--font-display); font-weight:var(--display-weight); font-variation-settings:var(--display-variation); font-size:64px; line-height:.95; letter-spacing:-.01em; color:var(--black); }
+  .tag { margin:12px 0 0; font-family:var(--font-text); font-size:14px; line-height:18px; color:var(--black); opacity:.7; }
+</style>
+</head>
+<body>
+<div class="cover">
+<svg class="art" viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+<!--
+  blocks      blue 300, yellow 170, red 210 (x 110 tall, radius-card 37.5) and one sand block outlined in black: the home page's card row, gutter 22
+  arrangement top band, full width: unequal cards side by side like the Locations / marquee rows, the name below on the sand ground
+  pattern     the footer paint grid: hairline boxes at a 22px pitch with four painted squares (purple, green, orange, yellow), because visitors literally paint this grid
+  scales      gutter 22 (22.5 at source), radius-card 37.5, box pitch 22, 1px black rules
+-->
+<defs><clipPath id="gc"><rect x="770" y="24" width="166" height="110" rx="37.5"/></clipPath></defs>
+<rect style="fill:var(--blue)" x="24" y="24" width="300" height="110" rx="37.5"/>
+<rect style="fill:var(--yellow)" x="346" y="24" width="170" height="110" rx="37.5"/>
+<rect style="fill:var(--red)" x="538" y="24" width="210" height="110" rx="37.5"/>
+<g clip-path="url(#gc)"><rect style="fill:var(--purple)" x="792" y="46" width="22" height="22"/><rect style="fill:var(--green)" x="858" y="90" width="22" height="22"/><rect style="fill:var(--orange)" x="902" y="24" width="22" height="22"/><rect style="fill:var(--yellow)" x="814" y="112" width="22" height="22"/><path class="rule" d="M792 24V134"/><path class="rule" d="M814 24V134"/><path class="rule" d="M836 24V134"/><path class="rule" d="M858 24V134"/><path class="rule" d="M880 24V134"/><path class="rule" d="M902 24V134"/><path class="rule" d="M924 24V134"/><path class="rule" d="M770 46H936"/><path class="rule" d="M770 68H936"/><path class="rule" d="M770 90H936"/><path class="rule" d="M770 112H936"/></g>
+<rect x="770.5" y="24.5" width="165" height="109" rx="37" style="fill:none;stroke:var(--black)"/>
+</svg>
+<div class="text"><p class="name">DS_playful_1</p><p class="tag">Flat colour blocks, big round corners, a grid you can paint</p></div>
+</div>
+</body>
+</html>

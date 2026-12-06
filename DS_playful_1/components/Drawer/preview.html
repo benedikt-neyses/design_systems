@@ -1,0 +1,32 @@
+<!-- @dsCard group="Forms" height=760 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Drawer</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+body{position:relative;height:760px;overflow:hidden;transform:translateZ(0)}.dr-page{padding:40px}.dr-ghost{display:grid;grid-template-columns:1fr 1.4fr;gap:22.5px;height:560px;margin-top:30px}.dr-ghost div{border-radius:var(--radius-card)}.p1-drawer{position:absolute}
+</style>
+</head>
+<body class="p1-root">
+<div class="dr-page"><div class="pv-row" style="align-items:center"><button class="p1-cta" data-drawer-open="#book" type="button"><span>Book a room</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></button><p class="pv-k" style="margin:0">Opens from the right: scrim and panel 0.8s power2.inOut; closes in 1s. Esc or the scrim closes it.</p></div>
+<div class="dr-ghost"><div style="background:var(--yellow)"></div><div style="background:var(--blue)"></div></div></div><div class="p1-drawer" id="book" aria-hidden="true" role="dialog" aria-label="Book a room"><div class="p1-drawer__scrim"></div>
+<div class="p1-drawer__panel"><div class="p1-drawer__head"><button class="p1-close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke-width="2.4"/></svg></button></div>
+<section class="p1-arrows" style="--band-bg:var(--orange);--arrow-ink:var(--black)"><svg class="p1-arrows__art" viewBox="0 0 58 42" fill="none" aria-hidden="true"><g class="p1-arrow-group"><path d="M13.79 1.87V38.88" stroke-width="2.33" stroke-linecap="round"/><path d="M25.75 25.13L13.79 39.94L1.83 25.13" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/></g><g class="p1-arrow-group"><path d="M47 6.5V34.56" stroke-width="2.33" stroke-linecap="round"/><path d="M56.04 24.14L47 35.36L37.96 24.14" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/></g></svg><h2 class="p1-arrows__title title-1">Book a room</h2><svg class="p1-arrows__art" viewBox="0 0 58 42" fill="none" aria-hidden="true"><g class="p1-arrow-group"><path d="M13.79 1.87V38.88" stroke-width="2.33" stroke-linecap="round"/><path d="M25.75 25.13L13.79 39.94L1.83 25.13" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/></g><g class="p1-arrow-group"><path d="M47 6.5V34.56" stroke-width="2.33" stroke-linecap="round"/><path d="M56.04 24.14L47 35.36L37.96 24.14" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/></g></svg></section>
+<div class="p1-field"><label class="p1-field__label" for="bn">Full name *</label><input id="bn" class="p1-input" placeholder="Your name"></div>
+<div class="p1-field"><label class="p1-field__label" for="be">Email *</label><input id="be" class="p1-input" type="email" placeholder="you@example.com"></div>
+<div class="p1-field"><span class="p1-field__label">I am a *</span><div class="p1-select"><button type="button" class="p1-select__button" aria-haspopup="listbox" aria-expanded="false"><span class="p1-select__value">Choose one</span><svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="p1-select__pane"><ul class="p1-select__list" role="listbox"><li><button type="button" class="p1-select__option">Student</button></li><li><button type="button" class="p1-select__option">Parent or guardian</button></li><li><button type="button" class="p1-select__option">Someone else</button></li></ul></div></div></div>
+<div><button class="p1-cta"><span>Send request</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></button></div></div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+setTimeout(function(){P.drawer(document.getElementById('book')).open();},500);
+})();
+</script>
+</body>
+</html>

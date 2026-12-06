@@ -1,0 +1,653 @@
+{
+ "$description": "DS_playful_1, extracted from units.gr. W3C Design Tokens format.",
+ "color": {
+  "base": {
+   "sand": {
+    "$type": "color",
+    "$value": "#f4e9e1",
+    "$description": "The page ground (source `.background-gray`, body background). Everything sits on it: the sidebar, the card grid, the footer grid. Black text 17.59:1. Also the 'Coming soon' tag fill."
+   },
+   "black": {
+    "$type": "color",
+    "$value": "#000000",
+    "$description": "Ink: all text, 1px rules, outlined pills, CTA pills, the strip bar, the social and language tiles, the footer grid lines. White on black 21.00:1."
+   },
+   "white": {
+    "$type": "color",
+    "$value": "#ffffff",
+    "$description": "Text on black (CTA labels, language tile) and on photographs (hero title). Never a card ground on the page."
+   },
+   "scrim": {
+    "$type": "color",
+    "$value": "#00000080",
+    "$description": "Drawer and dialog backdrop (rgba(0,0,0,.5))."
+   },
+   "muted": {
+    "$type": "color",
+    "$value": "#1010104d",
+    "$description": "Disabled and placeholder states (rgba(16,16,16,.3)); also the 'and' between tags. Decorative only."
+   }
+  },
+  "brand": {
+   "blue": {
+    "$type": "color",
+    "$value": "#0072e3",
+    "$description": "Brand blue (`.background-blue`). Nav tile 01, the 'What defines us' band and value cards, the second marquee. Black text 4.52:1, just over AA: keep body copy on blue at 15px or larger. White 4.65:1."
+   },
+   "blue-dark": {
+    "$type": "color",
+    "$value": "#004e9b",
+    "$description": "Deep blue (`.background-blue-dark`). One of the button fill-wave layers. White text 8.19:1."
+   },
+   "yellow": {
+    "$type": "color",
+    "$value": "#ffb200",
+    "$description": "Sunflower (`.background-yellow`). Nav tile 02, the Locations card, the newsletter field, marquee text on red, the falling arrows on blue. Black 11.62:1."
+   },
+   "yellow-light": {
+    "$type": "color",
+    "$value": "#ffdb08",
+    "$description": "Lemon (`.background-yellow-light`). The Support card and the bolt icons in the red marquee. Black 15.39:1."
+   },
+   "orange": {
+    "$type": "color",
+    "$value": "#ff6100",
+    "$description": "Signal orange (nav tile 03, a paint-grid colour). Black 6.96:1."
+   },
+   "orange-light": {
+    "$type": "color",
+    "$value": "#ff8e0a",
+    "$description": "Tangerine (`.background-orange-light`). The Security card. Black 9.13:1."
+   },
+   "coral": {
+    "$type": "color",
+    "$value": "#ff5c38",
+    "$description": "Coral (`.background-orange` / `.background-red-light`). The 'Move-in ready!' tag, the All-inclusive card, a fill-wave layer. Black 6.84:1."
+   },
+   "red": {
+    "$type": "color",
+    "$value": "#ea3737",
+    "$description": "Tomato red (`.background-red`). The first marquee, the Community card, the newsletter heading. Black 5.10:1; yellow marquee text on it 2.28:1 (decorative, 15px ExtraBold: the source's pair, below 3:1, flagged)."
+   },
+   "green": {
+    "$type": "color",
+    "$value": "#00aa3c",
+    "$description": "Grass green (`.background-green`). Nav tile 04, a paint-grid colour. Black 6.82:1."
+   },
+   "green-light": {
+    "$type": "color",
+    "$value": "#1be349",
+    "$description": "Neon green (`.background-green-light`). The Smart Living card; marquee text and icons on blue. Black 12.13:1; on blue 2.69:1 (decorative, flagged)."
+   },
+   "purple": {
+    "$type": "color",
+    "$value": "#ab54f7",
+    "$description": "Violet (`.background-purple-dark`). The 'Book your unit' button (the one booking action, always this colour), the Instagram card, a paint-grid colour, the button wave's highlight. Black 5.34:1."
+   },
+   "lilac": {
+    "$type": "color",
+    "$value": "#c79dfc",
+    "$description": "Lilac (`.background-purple`). The Community spaces card. Black 9.66:1."
+   },
+   "purple-deep": {
+    "$type": "color",
+    "$value": "#6c2fad",
+    "$description": "Deep purple (`.background-purple-darker`). Pressed / active booking state. White 7.93:1."
+   }
+  }
+ },
+ "fontFamily": {
+  "display": {
+   "$type": "fontFamily",
+   "$value": [
+    "Bunch",
+    "Bricolage Grotesque",
+    "Arial Black",
+    "sans-serif"
+   ]
+  },
+  "text": {
+   "$type": "fontFamily",
+   "$value": [
+    "Aeonik Pro",
+    "Figtree",
+    "Arial",
+    "sans-serif"
+   ]
+  }
+ },
+ "typography": {
+  "display-hero": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "72px",
+    "fontWeight": 800,
+    "lineHeight": 1.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Hero title on a photo, white, centred, two lines at most (f-al-96-100). 10vh on phones. Fluid: clamp(38px, 5vw, 5vw)."
+  },
+  "display-xl": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "48px",
+    "fontWeight": 800,
+    "lineHeight": 1.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Page-level headings on inner pages (f-al-64-100). Fluid: clamp(28px, 3.333vw, 3.333vw)."
+  },
+  "title-1": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "33px",
+    "fontWeight": 800,
+    "lineHeight": 1.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Card titles: Locations, Units, Community, Instagram, the arrows band (f-al-44-100). Sits at the bottom of its card, above the description. Fluid: clamp(28px, 2.292vw, 2.292vw)."
+  },
+  "title-2": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "25.5px",
+    "fontWeight": 800,
+    "lineHeight": 1.0,
+    "letterSpacing": "0px"
+   },
+   "$description": "Value-card titles and the newsletter heading (f-al-34-100). Fluid: clamp(22px, 1.771vw, 1.771vw)."
+  },
+  "title-3": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "22px",
+    "fontWeight": 800,
+    "lineHeight": 1.1,
+    "letterSpacing": "0px"
+   },
+   "$description": "Feature-list card titles in the gallery (f-al-26-110). Fluid: clamp(22px, 1.354vw, 1.354vw)."
+  },
+  "marquee": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.display}",
+    "fontSize": "15px",
+    "fontWeight": 700,
+    "lineHeight": 1.1,
+    "letterSpacing": "0px"
+   },
+   "$description": "Marquee words (f-aleb-20-110, the ExtraBold cut) and the copyright line. Fluid: clamp(14px, 1.042vw, 1.042vw)."
+  },
+  "lead": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "24px",
+    "fontWeight": 700,
+    "lineHeight": 1.1,
+    "letterSpacing": "0px"
+   },
+   "$description": "Hero description under the display title (f-ab-32-110). Fluid: clamp(20px, 1.667vw, 1.667vw)."
+  },
+  "subtitle": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "16px",
+    "fontWeight": 700,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "Bold line between a card title and its description; also \"Explore what's\" above tags. Fluid: clamp(14px, 1.042vw, 16px)."
+  },
+  "body": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "15px",
+    "fontWeight": 400,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "Card descriptions and CTA labels (f-a-20-120). One short paragraph per card. Fluid: clamp(14px, 1.042vw, 1.042vw)."
+  },
+  "list": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "16px",
+    "fontWeight": 400,
+    "lineHeight": 1.8,
+    "letterSpacing": "0px"
+   },
+   "$description": "Rows of a feature list, each over a 1px black rule (f-a-18-180). Fluid: clamp(16px, .938vw, .938vw)."
+  },
+  "label": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "14px",
+    "fontWeight": 400,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "Outlined label pills, footer pills, map labels (f-a-16-120 / f-a-14-120). Fluid: clamp(14px, .833vw, .833vw)."
+  },
+  "nav": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "12px",
+    "fontWeight": 700,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "Nav tile names and tags (f-ab-16-120). Fluid: clamp(12px, .833vw, .833vw)."
+  },
+  "nav-index": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "14px",
+    "fontWeight": 700,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "Nav tile numbers (f-ab-14-120). Fluid: clamp(14px, .729vw, .729vw)."
+  },
+  "button": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "14px",
+    "fontWeight": 700,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "The sidebar booking tile and the language tile (f-ab-16-120-b). Fluid: clamp(14px, .833vw, .833vw)."
+  },
+  "caption": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{fontFamily.text}",
+    "fontSize": "12px",
+    "fontWeight": 400,
+    "lineHeight": 1.2,
+    "letterSpacing": "0px"
+   },
+   "$description": "Amenity labels, credits line (f-a-14-120-b). Fluid: clamp(12px, .729vw, .729vw)."
+  }
+ },
+ "spacing": {
+  "gutter": {
+   "$type": "dimension",
+   "$value": "22.5px",
+   "$description": "Gap between every card, band and row of the grid: 1.5625vw (30px at 1920). Use it everywhere; the layout has one rhythm."
+  },
+  "card-pad": {
+   "$type": "dimension",
+   "$value": "30px",
+   "$description": "Inner padding of every card and band (2.083vw; 20px under 1024)."
+  },
+  "page-top": {
+   "$type": "dimension",
+   "$value": "30px",
+   "$description": "Space above the first card and the sidebar logo."
+  },
+  "page-right": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "Right page margin."
+  },
+  "sidebar-x": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "Sidebar inset from the left edge."
+  },
+  "sidebar-width": {
+   "$type": "dimension",
+   "$value": "122px",
+   "$description": "The fixed sidebar column (logo, nav tiles, book, language, social)."
+  },
+  "sidebar-gap": {
+   "$type": "dimension",
+   "$value": "25px",
+   "$description": "Space between the sidebar and the main column (main starts at 167px)."
+  },
+  "nav-gap": {
+   "$type": "dimension",
+   "$value": "10px",
+   "$description": "Gap between sidebar tiles."
+  },
+  "tile-pad": {
+   "$type": "dimension",
+   "$value": "13px",
+   "$description": "Padding inside a nav tile."
+  },
+  "tile-height": {
+   "$type": "dimension",
+   "$value": "144px",
+   "$description": "Height of a nav tile on desktop; flexes down to fit 900px-tall screens."
+  },
+  "book-pad": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "Padding of the sidebar booking tile."
+  },
+  "label-pad-y": {
+   "$type": "dimension",
+   "$value": "7.5px",
+   "$description": "Outlined label pill, vertical padding (0.521vw)."
+  },
+  "label-pad-x": {
+   "$type": "dimension",
+   "$value": "22.5px",
+   "$description": "Outlined label pill, horizontal padding (1.563vw)."
+  },
+  "tag-pad-y": {
+   "$type": "dimension",
+   "$value": "6px",
+   "$description": "Filled tag pill, vertical padding."
+  },
+  "tag-pad-x": {
+   "$type": "dimension",
+   "$value": "12px",
+   "$description": "Filled tag pill, horizontal padding."
+  },
+  "cta-pad-y": {
+   "$type": "dimension",
+   "$value": "15px",
+   "$description": "CTA pill, vertical padding (48px tall at 1440)."
+  },
+  "cta-pad-x": {
+   "$type": "dimension",
+   "$value": "30px",
+   "$description": "CTA pill, horizontal padding."
+  },
+  "cta-gap": {
+   "$type": "dimension",
+   "$value": "10px",
+   "$description": "Label to arrow inside a CTA."
+  },
+  "marquee-pad-y": {
+   "$type": "dimension",
+   "$value": "11px",
+   "$description": "Marquee band vertical padding (40px tall)."
+  },
+  "marquee-gap": {
+   "$type": "dimension",
+   "$value": "45px",
+   "$description": "Space between marquee words and their icons."
+  },
+  "value-pad-top": {
+   "$type": "dimension",
+   "$value": "52.5px",
+   "$description": "Value card top padding (above the pixel icon)."
+  },
+  "value-pad-bottom": {
+   "$type": "dimension",
+   "$value": "45px",
+   "$description": "Value card bottom padding."
+  },
+  "strip-pad-y": {
+   "$type": "dimension",
+   "$value": "23px",
+   "$description": "Strip bar vertical padding (65px tall)."
+  },
+  "news-pad-x": {
+   "$type": "dimension",
+   "$value": "78.75px",
+   "$description": "Newsletter heading and field horizontal padding."
+  },
+  "news-pad-y": {
+   "$type": "dimension",
+   "$value": "25.5px",
+   "$description": "Newsletter heading and field vertical padding (79px tall)."
+  },
+  "stack-xs": {
+   "$type": "dimension",
+   "$value": "10px",
+   "$description": "Small vertical step (mt-10)."
+  },
+  "stack-sm": {
+   "$type": "dimension",
+   "$value": "15px",
+   "$description": "mt-15: subtitle to description."
+  },
+  "stack-md": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "mt-20: value-card title to description."
+  },
+  "stack-lg": {
+   "$type": "dimension",
+   "$value": "30px",
+   "$description": "mt-30: title to description in a card."
+  },
+  "stack-xl": {
+   "$type": "dimension",
+   "$value": "40px",
+   "$description": "mt-40: title to description in the large Units card."
+  },
+  "footer-pills-gap": {
+   "$type": "dimension",
+   "$value": "10px",
+   "$description": "Gap between outlined footer pills."
+  }
+ },
+ "radius": {
+  "radius-card": {
+   "$type": "dimension",
+   "$value": "37.5px",
+   "$description": "Every card, photo, marquee, hero, CTA pill and newsletter part: 2.604vw (50px at 1920). The signature: soft, oversized corners on everything big."
+  },
+  "radius-tile": {
+   "$type": "dimension",
+   "$value": "10px",
+   "$description": "Sidebar nav tiles, the booking tile, the language and social tiles."
+  },
+  "radius-band": {
+   "$type": "dimension",
+   "$value": "20px",
+   "$description": "The arrows header band and the square submit button."
+  },
+  "radius-pill": {
+   "$type": "dimension",
+   "$value": "100px",
+   "$description": "Outlined labels and footer link pills."
+  },
+  "radius-chip": {
+   "$type": "dimension",
+   "$value": "4px",
+   "$description": "Map pin and small markers."
+  }
+ },
+ "easing": {
+  "ease-expo-out": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.19,
+    1.0,
+    0.22,
+    1.0
+   ],
+   "$description": "GSAP expo.out, and the source's CSS transition curve. Hovers (tile text and arrow, label, sub-menu), reveals, dropdowns, the sticky header."
+  },
+  "ease-expo-in": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.7,
+    0.0,
+    0.84,
+    0.0
+   ],
+   "$description": "GSAP expo.in. The falling arrows leaving the band."
+  },
+  "ease-expo-in-out": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.87,
+    0.0,
+    0.13,
+    1.0
+   ],
+   "$description": "GSAP expo.inOut. Drawer close."
+  },
+  "ease-in-out-cubic": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.65,
+    0.0,
+    0.35,
+    1.0
+   ],
+   "$description": "GSAP power2.inOut. The button fill wave, mobile menu wipe, drawer open, scroll-to."
+  },
+  "ease-in-cubic": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.32,
+    0.0,
+    0.67,
+    0.0
+   ],
+   "$description": "GSAP power2.in. Skeleton blocks fading out, items leaving."
+  },
+  "ease-out-quint": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.22,
+    1.0,
+    0.36,
+    1.0
+   ],
+   "$description": "GSAP power4.out. Newsletter submit arrow and checkmark."
+  },
+  "ease-back-out": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.34,
+    1.4,
+    0.64,
+    1.0
+   ],
+   "$description": "GSAP back.out(1.2). Skeleton blocks bouncing up during a page change."
+  },
+  "ease-linear": {
+   "$type": "cubicBezier",
+   "$value": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "$description": "Marquee loop and scroll-scrubbed motion."
+  }
+ },
+ "duration": {
+  "duration-200": {
+   "$type": "duration",
+   "$value": "200ms",
+   "$description": "Cursor fade."
+  },
+  "duration-300": {
+   "$type": "duration",
+   "$value": "300ms",
+   "$description": "Each point of the fill wave; page fade."
+  },
+  "duration-400": {
+   "$type": "duration",
+   "$value": "400ms",
+   "$description": "CTA arrow nudge on hover; mobile menu items; submit arrow out."
+  },
+  "duration-500": {
+   "$type": "duration",
+   "$value": "500ms",
+   "$description": "Skeleton blocks in and out."
+  },
+  "duration-600": {
+   "$type": "duration",
+   "$value": "600ms",
+   "$description": "Tab panels in."
+  },
+  "duration-700": {
+   "$type": "duration",
+   "$value": "700ms",
+   "$description": "Every hover colour change; checkmark; dropdown close."
+  },
+  "duration-800": {
+   "$type": "duration",
+   "$value": "800ms",
+   "$description": "Drawer and its scrim."
+  },
+  "duration-1000": {
+   "$type": "duration",
+   "$value": "1000ms",
+   "$description": "Mobile menu wipe, dropdown open, falling arrows (each leg)."
+  },
+  "duration-1200": {
+   "$type": "duration",
+   "$value": "1200ms",
+   "$description": "Gallery wipe on a unit page."
+  },
+  "duration-1600": {
+   "$type": "duration",
+   "$value": "1600ms",
+   "$description": "Scroll reveal (y 40 → 0, fade in)."
+  }
+ },
+ "stagger": {
+  "stagger-menu": {
+   "$type": "duration",
+   "$value": "70ms",
+   "$description": "Mobile menu items."
+  },
+  "stagger-arrow": {
+   "$type": "duration",
+   "$value": "100ms",
+   "$description": "Falling arrows in one band; skeleton blocks."
+  },
+  "stagger-wave": {
+   "$type": "duration",
+   "$value": "200ms",
+   "$description": "Delay between the three fill-wave layers; scroll-reveal batch interval."
+  },
+  "stagger-wave-point": {
+   "$type": "duration",
+   "$value": "200ms",
+   "$description": "Max random delay per point of a wave edge."
+  }
+ },
+ "breakpoint": {
+  "bp-sm": {
+   "$type": "dimension",
+   "$value": "550px",
+   "$description": "Phones: one column everywhere."
+  },
+  "bp-md": {
+   "$type": "dimension",
+   "$value": "1024px",
+   "$description": "Below this the sidebar becomes a top bar with a hamburger, and type clamps to its minimums."
+  },
+  "bp-lg": {
+   "$type": "dimension",
+   "$value": "1201px",
+   "$description": "Large."
+  },
+  "bp-xl": {
+   "$type": "dimension",
+   "$value": "1680px",
+   "$description": "Wide."
+  },
+  "bp-ref": {
+   "$type": "dimension",
+   "$value": "1920px",
+   "$description": "The design reference: every fluid size is (value at 1920) / 1920 × 100vw."
+  }
+ }
+}

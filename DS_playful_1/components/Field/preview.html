@@ -1,0 +1,29 @@
+<!-- @dsCard group="Forms" height=300 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Field</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.fd-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22.5px;align-items:start}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv"><div class="fd-row">
+<div class="p1-field"><label class="p1-field__label" for="a">Full name *</label><input id="a" class="p1-input" placeholder="Your name"></div>
+<div class="p1-field"><label class="p1-field__label" for="b">Email *</label><input id="b" class="p1-input" value="ana@example.com"></div>
+<div class="p1-field"><span class="p1-field__label">I am a *</span><div class="p1-select"><button type="button" class="p1-select__button" aria-haspopup="listbox" aria-expanded="false"><span class="p1-select__value">Choose one</span><svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="p1-select__pane"><ul class="p1-select__list" role="listbox"><li><button type="button" class="p1-select__option">Student</button></li><li><button type="button" class="p1-select__option">Parent or guardian</button></li><li><button type="button" class="p1-select__option">Someone else</button></li></ul></div></div></div>
+</div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+setTimeout(function(){document.querySelector('.p1-select__button').click();},500);
+})();
+</script>
+</body>
+</html>

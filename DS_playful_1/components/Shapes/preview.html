@@ -1,0 +1,40 @@
+<!-- @dsCard group="Foundations" height=580 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shapes</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.sh-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:260px 220px;gap:22.5px}
+.sh-big{grid-row:span 2;border-radius:var(--radius-card);background:var(--blue);padding:30px;display:flex;flex-direction:column;justify-content:flex-end}
+.sh-cap{font-family:var(--font-display);font-weight:800;font-variation-settings:var(--display-variation);font-size:22px}.sh-cap2{font-size:14px;margin-top:6px}
+.sh-col{display:flex;flex-direction:column;gap:22.5px}
+.sh-tile{height:120px;border-radius:var(--radius-tile);background:var(--yellow);padding:13px;display:flex;align-items:flex-end}
+.sh-band{height:70px;border-radius:var(--radius-band);background:var(--red);padding:0 24px;display:flex;align-items:center}
+.sh-gut{display:flex;align-items:stretch}.sh-gut__a,.sh-gut__b{flex:1;border-radius:var(--radius-card);background:var(--green)}.sh-gut__b{background:var(--purple)}
+.sh-gut__mark{width:22.5px;position:relative;display:flex;align-items:center;justify-content:center}.sh-gut__mark span{position:absolute;font-size:11px;font-weight:700;text-align:center;background:var(--sand);padding:4px 2px;line-height:1.1}
+.sh-rule{grid-column:2 / span 2;display:grid;grid-template-columns:1fr 1fr;gap:22.5px;align-items:stretch}.sh-rule .sh-cap{font-size:20px;align-self:end}
+.sh-out{border:1px solid;border-radius:var(--radius-card);display:grid;place-items:center}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv">
+<div class="sh-grid">
+<div class="sh-big"><span class="sh-cap">radius-card 37.5</span><span class="sh-cap2">cards, photos, bands, pills</span></div>
+<div class="sh-col"><div class="sh-tile"><span class="sh-cap">radius-tile 10</span></div><div class="sh-band"><span class="sh-cap">radius-band 20</span></div><div class="pv-row" style="gap:10px;align-items:center"><span class="p1-label">radius-pill 100</span><span class="p1-tag" style="--tag-bg:var(--coral)">card radius on a tag</span></div></div>
+<div class="sh-gut"><div class="sh-gut__a"></div><div class="sh-gut__mark"><span>gutter<br>22.5</span></div><div class="sh-gut__b"></div></div>
+<div class="sh-rule"><span class="sh-cap">No shadows. Depth is a colour block next to another, or one black hairline.</span><div class="sh-out"><span class="p1-label">1px black outline</span></div></div>
+</div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+
+})();
+</script>
+</body>
+</html>

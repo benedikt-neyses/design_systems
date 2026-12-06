@@ -1,0 +1,27 @@
+<!-- @dsCard group="Forms" height=180 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Newsletter</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+
+</style>
+</head>
+<body class="p1-root">
+<div class="pv"><form class="p1-news" novalidate><label class="p1-news__heading title-2" for="nl">Get the newsletter</label>
+<input id="nl" class="p1-news__field" type="email" placeholder="Your email here" autocomplete="email">
+<button class="p1-news__submit" type="submit" aria-label="Subscribe"><svg class="p1-news__icon p1-news__arrow" viewBox="0 0 52 52" aria-hidden="true"><path d="M32.6974 17.3605L13.6317 17.3605L13.6742 12.5516L40.9109 12.5516L40.9109 39.7883L36.102 39.8308L36.102 20.7651L15.3765 41.4906L11.9719 38.086L32.6974 17.3605Z"/></svg><svg class="p1-news__icon p1-news__check" viewBox="0 0 52 52" aria-hidden="true"><path d="M10 27l11 11 22-24" fill="none" stroke="currentColor" stroke-width="5" style="fill:none"/></svg></button><span class="p1-news__error" role="alert"></span></form><p class="pv-k">Type an address and press the square: the arrow flies out up-right, a check rises in, both swap back after 4s. An empty or malformed address shows the error line instead.</p></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+
+})();
+</script>
+</body>
+</html>
