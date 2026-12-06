@@ -1,0 +1,12 @@
+/* Optional: the source's own faces. Load this AFTER components/bundle.css, and only if you hold a licence for them:
+   Bunch and Aeonik Pro (CoType Foundry) are commercial typefaces. Put the files in this folder: they are git-ignored on purpose; never commit them.
+   --font-display and --font-text already list "Bunch" and "Aeonik Pro" first; this file adds the faces and sets the weights the source uses. */
+@font-face{font-family:"Bunch";src:url(Bunch-Bold.woff2) format("woff2");font-weight:850;font-style:normal;font-display:swap}
+@font-face{font-family:"Bunch";src:url(Bunch-ExtraBold.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Aeonik Pro";src:url(aeonikpro-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Aeonik Pro";src:url(aeonikpro-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --display-weight: 850;
+  --marquee-weight: 800;
+  --display-variation: normal;
+}

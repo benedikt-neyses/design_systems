@@ -1,0 +1,80 @@
+<!-- @dsCard group="Layout" height=720 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gallery</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.gl-scroller{height:720px;overflow-y:auto;padding:0 20px}.gl-pad{padding:20px 0}.gl-scroller .p1-hscroll__pin{height:600px;padding:0}
+.gl-scroller .p1-hscroll__col{width:400px}.gl-scroller .p1-hscroll__intro{width:340px}
+.gl-hint{position:absolute;right:30px;top:80px;padding:8px 14px;border-radius:100px;background:var(--black);color:var(--white);font-size:12px;font-weight:700;z-index:3}
+</style>
+</head>
+<body class="p1-root">
+<div class="gl-scroller" id="sc"><div class="gl-pad"><div class="p1-marquee" style="--marquee-bg:var(--red);--marquee-ink:var(--yellow);--marquee-icon:var(--yellow-light)"><div class="p1-marquee__track"><span class="p1-marquee__item"><span class="marquee">Shared lounges</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8.25 11.25H4.5L9.75 0.75V6.75H13.5L8.25 17.25V11.25Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">Own kitchen & bathroom</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5L15.5 9L9 15.5L2.5 9Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">24/7 security</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8.25 11.25H4.5L9.75 0.75V6.75H13.5L8.25 17.25V11.25Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">Repairs within a day</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5L15.5 9L9 15.5L2.5 9Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">Smart locks</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8.25 11.25H4.5L9.75 0.75V6.75H13.5L8.25 17.25V11.25Z"/></svg></span></div></div></div><section class="p1-hscroll"><div class="p1-hscroll__pin"><div class="p1-hscroll__track">
+<div class="p1-hscroll__intro p1-card" style="--card-bg:var(--coral)"><div class="p1-card__top"><span class="p1-label">All-inclusive</span></div><div class="p1-card__middle"><h3 class="title-1">One room.<br>A whole world.</h3><p class="p1-card__sub subtitle">Your rent covers everything</p><p class="p1-card__desc body" style="margin-top:15px">Bills, internet, repairs and shared-space cleaning are in the price. No surprises.</p></div></div>
+<div class="p1-hscroll__col"><div class="p1-photo " style=""><svg class="" aria-hidden="true" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#d9d4cf"/>
+<path d="M0 0H900V190L640 240H260L0 190Z" fill="#0072e3"/>
+<g stroke="#00489a" stroke-width="10" fill="none"><path d="M0 60H900M0 125H900M120 0L300 240M300 0L380 240M450 0V240M600 0L520 240M780 0L600 240"/></g>
+<g fill="#fff"><ellipse cx="200" cy="80" rx="34" ry="16"/><ellipse cx="450" cy="70" rx="34" ry="16"/><ellipse cx="700" cy="80" rx="34" ry="16"/><ellipse cx="330" cy="160" rx="22" ry="10"/><ellipse cx="570" cy="160" rx="22" ry="10"/><ellipse cx="450" cy="205" rx="16" ry="7"/></g>
+<path d="M0 190L260 240V470L0 600Z" fill="#00aa3c"/>
+<path d="M900 190L640 240V470L900 600Z" fill="#ff6100"/>
+<path d="M260 240H640V470H260Z" fill="#00aa3c"/>
+<path d="M420 240H560V470H420Z" fill="#0072e3"/>
+<rect x="455" y="300" width="70" height="170" fill="#2a2a2a"/>
+<path d="M0 600L260 470H640L900 600Z" fill="#c9c3bc"/>
+<g fill="#ffb200"><rect x="250" y="430" width="120" height="80"/><rect x="380" y="445" width="90" height="70"/><rect x="560" y="430" width="110" height="80"/></g>
+<g fill="#fff"><rect x="262" y="442" width="96" height="56"/><rect x="572" y="442" width="86" height="56"/></g>
+<g fill="#3a5bc7"><ellipse cx="310" cy="430" rx="42" ry="9"/><ellipse cx="615" cy="430" rx="40" ry="9"/></g>
+<path d="M720 470c-10-70 0-140 40-190M740 470c10-60 40-110 90-130M730 470c-30-50-70-80-120-80" stroke="#0b6b2e" stroke-width="8" fill="none"/>
+<g fill="#16a34a"><ellipse cx="760" cy="290" rx="40" ry="16" transform="rotate(-50 760 290)"/><ellipse cx="830" cy="340" rx="44" ry="16" transform="rotate(-20 830 340)"/><ellipse cx="615" cy="390" rx="40" ry="15" transform="rotate(20 615 390)"/></g>
+<rect x="705" y="470" width="60" height="50" fill="#0072e3"/>
+</svg></div><div class="p1-features" style="--card-bg:var(--lilac)"><h3 class="title-3">Shared spaces</h3><p class="p1-features__sub subtitle">Open 24/7</p><ul class="p1-features__list"><li class="list">Gym</li><li class="list">Laundry room</li><li class="list">Lounges and study rooms</li></ul></div></div><div class="p1-hscroll__col"><div class="p1-features" style="--card-bg:var(--orange-light)"><h3 class="title-3">Security</h3><p class="p1-features__sub subtitle">Day and night</p><ul class="p1-features__list"><li class="list">24/7 camera watch</li><li class="list">Night patrol</li><li class="list">Electronic front door</li><li class="list">Phone key</li></ul></div><div class="p1-photo " style=""><svg class="" aria-hidden="true" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+<rect width="400" height="600" fill="#1f1f1f"/>
+<path d="M0 0H170V600H0Z" fill="#eee7df"/>
+<rect x="30" y="80" width="60" height="90" fill="#ab54f7"/><rect x="100" y="110" width="50" height="70" fill="#ffdb08"/>
+<path d="M0 420H170V600H0Z" fill="#ffdb08"/>
+<rect x="170" y="0" width="230" height="600" fill="#4a4a4a"/>
+<rect x="180" y="250" width="150" height="110" rx="55" fill="#111"/>
+<circle cx="235" cy="305" r="58" fill="#1a1a1a"/><circle cx="235" cy="305" r="44" fill="#2c2c2c"/>
+<g fill="#7fd3ff"><circle cx="220" cy="290" r="3"/><circle cx="235" cy="285" r="3"/><circle cx="250" cy="290" r="3"/><circle cx="220" cy="305" r="3"/><circle cx="235" cy="300" r="3"/><circle cx="250" cy="305" r="3"/><circle cx="228" cy="320" r="3"/><circle cx="244" cy="320" r="3"/></g>
+</svg></div></div><div class="p1-hscroll__col"><div class="p1-photo " style=""><svg class="" aria-hidden="true" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+<rect width="400" height="600" fill="#ece6df"/>
+<rect width="400" height="40" fill="#ab54f7"/>
+<rect x="60" y="110" width="70" height="100" fill="#ab54f7"/><rect x="72" y="124" width="46" height="60" fill="#ffdb08"/>
+<rect x="150" y="100" width="60" height="85" fill="#ffdb08"/><circle cx="180" cy="140" r="18" fill="#0072e3"/>
+<path d="M0 330H330V420H0Z" fill="#fff"/><path d="M0 410H330V460H0Z" fill="#5c5c5c"/>
+<rect x="0" y="300" width="120" height="40" rx="10" fill="#0072e3"/>
+<path d="M0 460H400V600H0Z" fill="#c8c0b7"/>
+<rect x="300" y="250" width="100" height="350" fill="#2b2b2b"/>
+<circle cx="330" cy="330" r="34" fill="#1a1a1a"/><circle cx="330" cy="330" r="22" fill="#3a3a3a"/>
+<g fill="#7fd3ff"><circle cx="322" cy="322" r="2.5"/><circle cx="334" cy="318" r="2.5"/><circle cx="340" cy="330" r="2.5"/><circle cx="324" cy="336" r="2.5"/></g>
+<path d="M150 600c0-60 30-110 80-130l30 130Z" fill="#ffdb08"/>
+</svg></div><div class="p1-features" style="--card-bg:var(--yellow-light)"><h3 class="title-3">Support</h3><p class="p1-features__sub subtitle">Someone always answers</p><ul class="p1-features__list"><li class="list">24/7 resident help</li><li class="list">Move-in help</li><li class="list">Repairs within a day</li></ul></div></div><div class="p1-hscroll__col"><div class="p1-features" style="--card-bg:var(--green-light)"><h3 class="title-3">Smart living</h3><p class="p1-features__sub subtitle">Made for everyday ease</p><ul class="p1-features__list"><li class="list">Phone key</li><li class="list">Book shared rooms</li><li class="list">Report a repair</li></ul></div><div class="p1-photo " style=""><svg class="" aria-hidden="true" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#b9b6b2"/>
+<path d="M0 0H600V120L360 0Z" fill="#ececec"/><path d="M420 0L600 90V0Z" fill="#fff"/>
+<g stroke="#a5a19c" stroke-width="2"><path d="M0 200H600M0 300H600M0 400H600M0 500H600M100 120V600M220 120V600M340 120V600M460 120V600"/></g>
+<rect x="180" y="250" width="240" height="120" fill="#ff6100"/>
+<g fill="#ea3737"><circle cx="210" cy="280" r="12"/><circle cx="300" cy="300" r="12"/></g>
+<g fill="#0072e3"><circle cx="260" cy="340" r="10"/><circle cx="380" cy="280" r="10"/></g>
+<g fill="#ffdb08"><circle cx="350" cy="330" r="11"/><circle cx="240" cy="270" r="8"/></g>
+<g fill="#00aa3c"><rect x="190" y="210" width="34" height="34"/><rect x="380" y="384" width="34" height="34"/></g>
+<g fill="#ffb200"><rect x="300" y="384" width="34" height="34"/><rect x="430" y="270" width="34" height="34"/></g>
+<g fill="#ea3737"><rect x="140" y="300" width="34" height="34"/><rect x="290" y="206" width="34" height="34"/></g>
+<g fill="#222"><circle cx="120" cy="430" r="16"/><circle cx="480" cy="190" r="16"/><circle cx="500" cy="460" r="16"/><circle cx="150" cy="180" r="16"/><circle cx="330" cy="480" r="16"/></g>
+</svg></div></div></div></div></section><div class="gl-pad"><div class="p1-marquee" style="--marquee-bg:var(--blue);--marquee-ink:var(--green-light);--marquee-icon:var(--green-light)" data-reverse><div class="p1-marquee__track"><span class="p1-marquee__item"><span class="marquee">Hot water, always</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8.25 11.25H4.5L9.75 0.75V6.75H13.5L8.25 17.25V11.25Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">E-bike parking</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5L15.5 9L9 15.5L2.5 9Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">Lifts in every block</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8.25 11.25H4.5L9.75 0.75V6.75H13.5L8.25 17.25V11.25Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">Fast Wi-Fi</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5L15.5 9L9 15.5L2.5 9Z"/></svg></span><span class="p1-marquee__item"><span class="marquee">Rooftop terrace</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8.25 11.25H4.5L9.75 0.75V6.75H13.5L8.25 17.25V11.25Z"/></svg></span></div></div><p class="pv-k" style="margin-top:20px">End of the pinned section.</p></div></div>
+<div class="gl-hint">Scroll inside this card ↓ the row moves sideways</div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+var s=document.querySelector('.p1-hscroll'); s.__p1h=false; P.hscroll(s,{scroller:document.getElementById('sc'),extra:200});
+})();
+</script>
+</body>
+</html>

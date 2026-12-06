@@ -1,0 +1,25 @@
+<!-- @dsCard group="Footer" height=460 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PaintGrid</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.pg-stage{height:300px}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv"><p class="pv-k">Click a box to paint it, or hold and sweep. Six colours are seeded evenly with a little jitter; the set rotates on every rebuild.</p><div class="pg-stage"><div class="p1-paint" data-paint data-boxes="8"></div></div><div><button class="p1-cta" type="button" id="rb" data-no-fill><span>Rebuild</span></button></div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+document.getElementById('rb').addEventListener('click',function(){P.paint(document.querySelector('.pg-stage .p1-paint'));});
+})();
+</script>
+</body>
+</html>

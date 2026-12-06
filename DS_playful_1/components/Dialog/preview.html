@@ -1,0 +1,25 @@
+<!-- @dsCard group="Forms" height=420 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dialog</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.dg-ground{display:grid;place-items:center;height:420px;background:var(--blue)}
+</style>
+</head>
+<body class="p1-root">
+<div class="dg-ground"><div class="p1-dialog" role="dialog" aria-labelledby="dgt"><button class="p1-dialog__close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke-width="2.4"/></svg></button><h2 class="p1-dialog__title title-1" id="dgt">We use cookies!</h2><p class="p1-dialog__body">Some keep the site working, others help us see what you like. Pick what you are happy with; you can change it later in the footer.</p><div class="p1-dialog__actions"><button class="p1-pill p1-pill--solid">Accept all</button><button class="p1-pill">Reject all</button><button class="p1-pill">Choose</button></div></div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+
+})();
+</script>
+</body>
+</html>

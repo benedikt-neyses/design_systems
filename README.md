@@ -11,6 +11,7 @@ A collection of design systems, each one taken from a website I like. Every syst
 | [DS_modern_1](DS_modern_1/) | [heronaiapp.com](https://heronaiapp.com/) | Architecture software: warm paper, ruler ticks, isometric drawings | `m1-` · `Modern1` | [Open](https://claude.ai/artifact/TH5rsxo7w9uwawDgTnhMRm) |
 | [DS_retro_1](DS_retro_1/) | [angellist.com/2023](https://www.angellist.com/2023) | Year in review: teal-black, one accent per section, bracketed actions | `r1-` · `Retro1` | [Open](https://claude.ai/artifact/94Ht3zZny3DSx2Ci5bRTXp) |
 | [DS_modern_tabs_1](DS_modern_tabs_1/) | [mosbyfiles.com](https://www.mosbyfiles.com/) | Case files: coloured folder tabs, stacked folders, paper dossiers | `mt1-` · `ModernTabs1` | [Open](https://claude.ai/artifact/LhDHUPtJjrGicpuSCRT3SH) |
+| [DS_playful_1](DS_playful_1/) | [units.gr](https://units.gr/en/homepage/) | Student homes: flat colour cards on sand, numbered colour tiles, colour-wave buttons, paintable grid | `p1-` · `Playful1` | [Open](https://claude.ai/artifact/7n4rHC73tbURH13yWKGqxk) |
 
 The live reference shows every token, type style and component running with its real motion. Start there to pick a system.
 

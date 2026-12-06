@@ -1,0 +1,47 @@
+<!-- @dsCard group="Foundations" height=780 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Typography</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.ty-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end}
+.ty-split{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px}
+.ty-text{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:40px;padding-top:28px;border-top:1px solid}
+.ty-pair{display:grid;grid-template-columns:1fr 1fr;gap:22.5px}
+.ty-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:30px;border-radius:var(--radius-card)}
+.ty-glyph{font-family:var(--font-display);font-weight:800;font-variation-settings:var(--display-variation);font-size:120px;line-height:.9;margin:8px 0 6px}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv" style="gap:34px">
+<div class="ty-grid">
+<div><p class="pv-k">display-hero · 72 / 1 · on photos</p><p class="display-hero">Home, but louder.</p></div>
+<div class="ty-split"><div><p class="pv-k">title-1 · 33 / 1</p><p class="title-1">Where the day<br>just works</p></div>
+<div><p class="pv-k">title-2 · 25.5 / 1</p><p class="title-2">For people</p></div>
+<div><p class="pv-k">title-3 · 22 / 1.1</p><p class="title-3">Security</p></div>
+<div><p class="pv-k">marquee · 15 / 1.1</p><p class="marquee">Own kitchen &amp; bathroom</p></div></div>
+</div>
+<div class="ty-text">
+<div><p class="pv-k">lead · 24 / 1.1 bold</p><p class="lead">All-inclusive rooms with everything you need to live, study and meet people.</p></div>
+<div><p class="pv-k">subtitle · 16 bold</p><p class="subtitle">Your rent covers everything</p>
+<p class="pv-k" style="margin-top:18px">body · 15 / 1.2</p><p class="body">Wake up, walk out, you are there. Campus, classes and nights out are all close by. Every block is picked to fit how you live.</p></div>
+<div><p class="pv-k">list · 16 / 1.8, over a rule</p><p class="list" style="border-bottom:1px solid">24/7 resident support</p><p class="list" style="border-bottom:1px solid">Help moving in</p>
+<p class="pv-k" style="margin-top:18px">label · 14 &nbsp; nav · 12 bold &nbsp; caption · 12</p><div class="pv-row" style="align-items:center;gap:16px"><span class="p1-label">Locations</span><span class="nav">Homes</span><span class="caption">Own desk</span><span class="button">Book a room</span></div></div>
+</div>
+<div class="ty-pair"><div class="ty-card" style="background:var(--yellow)"><span class="p1-label">Display</span><span class="ty-glyph">Aa</span><span class="title-3">Bricolage Grotesque 800 · opsz 96</span><span class="caption">Stand-in for Bunch. Sentence case, tight, statements end in a full stop.</span></div>
+<div class="ty-card" style="background:var(--lilac)"><span class="p1-label">Text</span><span class="ty-glyph" style="font-family:var(--font-text);font-weight:400">Aa</span><span class="title-3" style="font-family:var(--font-text);font-weight:700">Figtree 400 · 700</span><span class="caption">Stand-in for Aeonik Pro. Regular for reading, bold for one line that labels.</span></div></div>
+</div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+
+})();
+</script>
+</body>
+</html>

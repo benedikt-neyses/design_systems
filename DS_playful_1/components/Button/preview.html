@@ -1,0 +1,31 @@
+<!-- @dsCard group="Actions" height=520 width=1440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Button</title>
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css">
+<script src="../bundle.js"></script>
+<style>
+body{margin:0;min-height:100vh}
+.pv{padding:40px;display:flex;flex-direction:column;gap:28px}
+.pv-k{font-family:var(--font-text);font-size:12px;line-height:16px;color:var(--black);opacity:.55;margin:0 0 10px}
+.pv-row{display:flex;flex-wrap:wrap;gap:22.5px;align-items:flex-start}
+.pv-col{display:flex;flex-direction:column;min-width:0}
+.bt-grid{display:flex;flex-direction:column;gap:30px}.bt-ground{display:flex;gap:22.5px;align-items:center;padding:30px;border-radius:var(--radius-card);background:var(--red)}
+.bt-black{padding:16px;border-radius:var(--radius-tile);background:var(--black)}
+</style>
+</head>
+<body class="p1-root">
+<div class="pv">
+<div class="bt-grid">
+<div><p class="pv-k">CTA pill. Hover: three colour layers flood up with a wobbly edge, the last one stays (data-fill, default purple).</p><div class="pv-row" style="align-items:center"><a class="p1-cta" href="#"><span>Book a room</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a><a class="p1-cta" href="#" data-fill="yellow"><span>See the rooms</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a><a class="p1-cta" href="#" data-fill="green-light"><span>Join the community</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a><span class="bt-forced"><a class="p1-cta" href="#" data-fill="coral"><span>Filled state</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a></span></div></div>
+<div><p class="pv-k">On photos and colour, the CTA stays black. Light and outline variants for black grounds and quiet spots.</p><div class="bt-ground"><a class="p1-cta" href="#"><span>Book a room</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a><div class="bt-black"><a class="p1-cta p1-cta--light" href="#" data-fill="yellow"><span>Read more</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a></div><a class="p1-cta p1-cta--outline" href="#" data-no-fill><span>Outline</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a><span class="p1-cta" aria-disabled="true" data-no-fill><span>Sold out</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></span></div></div>
+<div><p class="pv-k">Strip bar: one link across the full width.</p><a class="p1-strip" href="#"><span>How we live</span><svg class="p1-arrow" viewBox="0 0 18 17" aria-hidden="true"><path d="M10.8705 6.45402L4.27087 6.45402L4.2856 4.78937L13.7137 4.78937L13.7137 14.2175L12.049 14.2322L12.049 7.63253L4.87486 14.8067L3.69634 13.6282L10.8705 6.45402Z"/></svg></a></div>
+</div></div>
+<script>
+(function(){ var P = window.Playful1; if (!P) return;
+P.auto();
+var f=document.querySelector('.bt-forced .p1-cta'); setTimeout(function(){ f.__p1fill && f.__p1fill.open(); }, 400);
+})();
+</script>
+</body>
+</html>
